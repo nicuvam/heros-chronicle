@@ -1,0 +1,39 @@
+#:schema https://longshot.magicbean.dev/schemas/mod.schema.json
+id = "nicuvam/zelda-notes-native"
+name = "Zelda Notes Native"
+version = "1.0.0"
+license = "MIT"
+description = "Zelda Notes on the game's own map: Gold Skulltulas, hearts, chests, grottos and places by age and floor, ticked once done; a pointer that says what an icon is; pins with Navi. For Longshot's stable releases. Code patches. Game version 1.1.1 (v131072) only."
+sourceCode = "https://github.com/nicuvam/zelda-notes-native/tree/stable"
+api = "0.1"
+dependencies = ["! nicuvam/zelda-notes-native-nightly"]
+runtime = "js"
+content = "src/content.ts"
+entry = "src/main.ts"
+permissions = ["content.add", "content.read", "state.read", "input.read", "input.write", "items.read", "ui.hud", "ui.window", "ui.settings", "storage", "gfx.world", "exefs", "hooks.unsafe", "memory.read", "memory.write"]
+requires = ["content.item", "content.read.text", "game.flagChanged", "game.flags.evaluate", "game.flags.get", "game.flags.placement", "game.frame", "game.mapLoaded", "game.paused", "game.state", "game.state.timeOfDay", "game.update", "hooks.listen", "i18n.lang", "i18n.t", "input.action", "input.pad.state", "input.press", "items.checked", "items.granted", "log.debug", "log.info", "log.warn", "memory.read", "memory.write", "player.state", "player.state.position", "settings.changed", "settings.get", "settings.set", "storage.profile.get", "storage.profile.set", "storage.save.get", "storage.save.loaded", "storage.save.set", "time.after"]
+multiplayer = "all"
+
+[game]
+builds = ["e0f3ccfaf50065ae4ea01eb5aeb13b1a45da3348"]
+
+[[settings]]
+id = "show"
+type = "toggle"
+label = "Zelda Notes Native icons on the map"
+default = true
+help = "Turns the mod's icons on the map on or off. Off: the game's own map. Pick which icons on the mod's own page."
+
+[[settings]]
+id = "toggle_show"
+type = "keybind"
+label = "Switch the icons on / off"
+default = "F7"
+help = "Turns the mod's map icons on or off."
+
+[[settings]]
+id = "pins_key"
+type = "keybind"
+label = "Show / hide the pin list"
+default = "F6"
+help = "Shows or hides your pin list while you play."

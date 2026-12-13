@@ -1,0 +1,22 @@
+format = 1
+
+[[site]]
+name = "pageSetup"
+doc = "A map screen's page setup (f_834012c0, x0 the UIMapMenuScreen): the minimap's and the pause map's, as a page is set up"
+at = "entry"
+shape = "event"
+thread = "worker"
+args = ["x0:ptr:screen"]
+signature_offset = 0x40
+signature = "f94a1008 390002df/ffc003ff"   # (ldr x8, [x0, #0x1420]; strb wzr, [x22, *])
+builds.e0f3ccfa = { fn = "f_834012c0" }
+
+[[site]]
+name = "iconUpdate"
+doc = "A map's icon update (f_80222cf0, x0 its icons object), each frame the map is drawn"
+at = "entry"
+shape = "event"
+thread = "worker"
+args = ["x0:ptr:icons"]
+signature = "b9437008 7100011f/ffc003ff 5400000b/ff00001f"   # (ldr w8, [x0, #0x370]; cmp w8, *; b.lt *)
+builds.e0f3ccfa = { fn = "f_80222cf0" }

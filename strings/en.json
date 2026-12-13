@@ -1,0 +1,2814 @@
+{
+  "hud": {
+    "pointer": "Zelda Notes Native pointer",
+    "panel": "Zelda Notes Native panel",
+    "pins": "Zelda Notes Native pins",
+    "notice": "Zelda Notes Native notice"
+  },
+  "icons": {
+    "on": {
+      "t": "The map awakens!",
+      "l": "Hyrule's secrets are back on it"
+    },
+    "off": {
+      "t": "Back to the old map",
+      "l": "Only what the game itself knows"
+    }
+  },
+  "map": {
+    "skull": "Gold Skulltula",
+    "heart": "Piece of Heart",
+    "chest": "Chest",
+    "notCollected": "Not collected yet",
+    "closed": "Not opened yet",
+    "opened": "Opened",
+    "found": "Found",
+    "notFound": "Not found yet",
+    "contains": "Contains: {item}",
+    "unknown": "contents not known",
+    "place": "Place",
+    "places": {
+      "0": "Dungeon room",
+      "1": "Happy Mask Shop",
+      "3": "Gerudo Training Ground",
+      "4": "Bombchu Shop",
+      "5": "Dampé's race",
+      "6": "Frogs",
+      "7": "Horseback archery",
+      "8": "Cucco hunt",
+      "9": "Horse race",
+      "11": "Great Fairy Fountain",
+      "13": "Kokiri Shop",
+      "14": "Goron Shop",
+      "15": "Zora Shop",
+      "16": "Potion Shop",
+      "17": "Potion Shop",
+      "18": "Bazaar",
+      "19": "Bazaar",
+      "20": "Shooting Gallery",
+      "21": "Shooting Gallery",
+      "22": "Bombchu Bowling",
+      "23": "Treasure Chest Game",
+      "24": "House of Skulltula",
+      "26": "Dampé's Grave-Digging Tour",
+      "27": "Diving game",
+      "28": "Fishing Pond",
+      "29": "Granny's Potion Shop",
+      "30": "Poe Collector",
+      "31": "Skull Kid",
+      "32": "Running Man",
+      "33": "Deku Scrub stage",
+      "34": "Magic Bean Seller",
+      "35": "Carpenter",
+      "36": "Carpenter",
+      "37": "Carpenter",
+      "38": "Carpenter"
+    },
+    "grotto": "Grotto",
+    "nothingInside": "Nothing to collect found inside",
+    "allDone": "All done",
+    "doneOf": "{done} of {all} done",
+    "areaTotal": {
+      "skull": "{area}: {found} of {total} Gold Skulltulas",
+      "heart": "{area}: {found} of {total} pieces of heart"
+    },
+    "kinds": {
+      "cow": "Cow",
+      "gossip": "Gossip Stone",
+      "spirit": "Fairy Spirit",
+      "fairies": "Fairies",
+      "fountain": "Fairy fountain",
+      "stage": "Deku Scrubs' stage (show them masks)",
+      "bugs": "Bugs in the grass",
+      "fish": "Fish"
+    },
+    "where": {
+      "kokiriBridge": "In the nook by the bridge to Hyrule Field, reached from the Lost Woods (past this map's edge)"
+    },
+    "thing": {
+      "scrub": "Business Scrub",
+      "cow": "Cow",
+      "gossip": "Gossip Stone",
+      "bean": "Magic Bean Spot",
+      "poe": "Big Poe",
+      "song": "Song",
+      "warp": "Warp pad",
+      "container": "Heart Container",
+      "thought": "Fairy Thought",
+      "silver": "Silver Rupee",
+      "gift": "Gifts"
+    },
+    "thingState": {
+      "bean": {
+        "0": "Not planted yet",
+        "1": "Planted"
+      },
+      "poe": {
+        "0": "Not defeated yet",
+        "1": "Defeated"
+      },
+      "song": {
+        "0": "Not learned yet",
+        "1": "Learned"
+      },
+      "warp": {
+        "0": "Its song not learned yet",
+        "1": "Usable: play its song"
+      },
+      "container": {
+        "0": "Not taken yet",
+        "1": "Taken"
+      },
+      "thought": {
+        "0": "Not read yet",
+        "1": "Read"
+      },
+      "gift": {
+        "0": "Not all received yet",
+        "1": "All received"
+      }
+    },
+    "items": {
+      "Epona": "Epona"
+    },
+    "grave": "Grave",
+    "masks": {
+      "skullMask": "Skull Mask",
+      "truthMask": "Mask of Truth"
+    },
+    "shopClosed": "Not open yet",
+    "soldOut": "sold out",
+    "needs": "Needs: {item}",
+    "age": {
+      "1": "Young Link",
+      "2": "Adult Link",
+      "3": "Young or adult Link"
+    },
+    "pin": "Pin",
+    "unpin": "Unpin",
+    "regions": {
+      "0": "Bottom of the Well",
+      "1": "Death Mountain Crater",
+      "2": "Death Mountain Trail",
+      "3": "Desert Colossus",
+      "4": "Dodongo's Cavern",
+      "5": "Fire Temple",
+      "6": "Forest Temple",
+      "7": "Ganon's Castle",
+      "8": "Gerudo Valley",
+      "9": "Gerudo's Fortress",
+      "10": "Goron City",
+      "11": "Graveyard",
+      "12": "Haunted Wasteland",
+      "14": "Hyrule Castle",
+      "15": "Hyrule Field",
+      "16": "Ice Cavern",
+      "17": "Inside Jabu-Jabu's Belly",
+      "18": "Inside the Deku Tree",
+      "19": "Kakariko Village",
+      "20": "Kokiri Forest",
+      "21": "Lake Hylia",
+      "22": "Lon Lon Ranch",
+      "23": "Lost Woods",
+      "24": "Market",
+      "25": "Sacred Forest Meadow",
+      "27": "Shadow Temple",
+      "28": "Spirit Temple",
+      "29": "Water Temple",
+      "30": "Zora's Domain",
+      "31": "Zora's Fountain",
+      "32": "Zora's River"
+    },
+    "metres": "{n} m",
+    "notice": {
+      "near": {
+        "t": "Hey! Listen!",
+        "l": "{name} is close by"
+      },
+      "reached": {
+        "t": "You made it!",
+        "l": "{name}"
+      },
+      "done": {
+        "t": "Well done!",
+        "l": "{name}"
+      }
+    },
+    "or": " or ",
+    "nightOnly": "Night only",
+    "stillNeeds": "Still needs: {item}",
+    "only": {
+      "1": "Young Link only",
+      "2": "Adult Link only"
+    },
+    "orFewest": "or what Link has fewest of",
+    "chestFewest": "What Link has fewest of: bombs, Deku Nuts, magic, arrows or Deku Seeds",
+    "instead": "If Link has the {has}: {item}"
+  },
+  "notes": {
+    "G1": {
+      "n": "Gold Skulltula - Locked Room",
+      "h": "On the back-left wall of the first locked room.",
+      "r": "Small Key"
+    },
+    "G2": {
+      "n": "Gold Skulltula - Hidden Path",
+      "h": "Along the hidden path in the second locked room.",
+      "r": "Lens of Truth, Deku Stick"
+    },
+    "G3": {
+      "n": "Gold Skulltula - Like Like Room",
+      "h": "On the east wall of the Like Like room.",
+      "r": "Lens of Truth"
+    },
+    "G7": {
+      "n": "Gold Skulltula - Bug Hole",
+      "h": "In the bug hole by the warp pad.",
+      "r": "Bugs in a bottle, Bolero of Fire"
+    },
+    "G8": {
+      "n": "Gold Skulltula - Entrance Crate",
+      "h": "Break the far crate in the crater's entranceway."
+    },
+    "G9": {
+      "n": "Gold Skulltula - Cracked Wall",
+      "h": "Bomb the cracked wall on the trail between Kakariko and Dodongo's Cavern.",
+      "r": "Bombs"
+    },
+    "G10": {
+      "n": "Gold Skulltula - Outside Goron City",
+      "h": "Smash the cliffside rock outside Goron City.",
+      "r": "Megaton Hammer"
+    },
+    "G11": {
+      "n": "Gold Skulltula - Summit",
+      "h": "Smash the rock near Biggoron at the top of the trail.",
+      "r": "Megaton Hammer"
+    },
+    "G12": {
+      "n": "Gold Skulltula - Dodongo's Cavern Bug Hole",
+      "h": "In the bug hole just outside Dodongo's Cavern. Clear the boulder with a Bomb Flower.",
+      "r": "Bugs in a bottle"
+    },
+    "G13": {
+      "n": "Gold Skulltula - Rock Wall",
+      "h": "On the rock wall north of the Spirit Temple. Only at night."
+    },
+    "G14": {
+      "n": "Gold Skulltula - Bean Ride",
+      "h": "Ride the Magic Bean flower to the second rock. Only at night.",
+      "r": "Magic Bean"
+    },
+    "G15": {
+      "n": "Gold Skulltula - Bug Hole",
+      "h": "In the bug hole left of the Spirit Temple entrance.",
+      "r": "Bugs in a bottle, Requiem of Spirit"
+    },
+    "G16": {
+      "n": "Gold Skulltula - Block Room",
+      "h": "In the side chamber of the block room.",
+      "r": "Bombs"
+    },
+    "G17": {
+      "n": "Gold Skulltula - Side Room",
+      "h": "In the side room behind a cracked wall.",
+      "r": "Bombs"
+    },
+    "G18": {
+      "n": "Gold Skulltula - Scarecrow Ledge",
+      "h": "On the ledge above the Baby Dodongo hallway.",
+      "r": "Scarecrow's Song, Hookshot"
+    },
+    "G19": {
+      "n": "Gold Skulltula - Bridge Room",
+      "h": "In the room beside the suspension bridge.",
+      "r": "Bombs"
+    },
+    "G20": {
+      "n": "Gold Skulltula - Stairs Room",
+      "h": "On the wall of the Bomb Flower staircase room.",
+      "r": "Fairy Slingshot"
+    },
+    "G26": {
+      "n": "Gold Skulltula - Hammer Rock",
+      "h": "Behind the rock in the second flying-tile room.",
+      "r": "Megaton Hammer"
+    },
+    "G27": {
+      "n": "Gold Skulltula - Tile Room",
+      "h": "On the back wall of the first flying-tile room.",
+      "r": "Song of Time"
+    },
+    "G28": {
+      "n": "Gold Skulltula - Boulder Maze",
+      "h": "In the northeast corner of the boulder maze.",
+      "r": "Bombs"
+    },
+    "G29": {
+      "n": "Gold Skulltula - Chest Room",
+      "h": "On the wall of the treasure chest room.",
+      "r": "Hookshot"
+    },
+    "G30": {
+      "n": "Gold Skulltula - Scarecrow Room",
+      "h": "On the upper wall of the Scarecrow room.",
+      "r": "Scarecrow's Song, Hookshot"
+    },
+    "G36": {
+      "n": "Gold Skulltula - Twisted Hall",
+      "h": "In the twisted room outside the boss room."
+    },
+    "G37": {
+      "n": "Gold Skulltula - Garden Ledge",
+      "h": "On the ledge above the garden.",
+      "r": "Hookshot"
+    },
+    "G38": {
+      "n": "Gold Skulltula - Main Hall",
+      "h": "By the north stairs in the main hall.",
+      "r": "Hookshot"
+    },
+    "G39": {
+      "n": "Gold Skulltula - West Garden",
+      "h": "On the balcony of the west garden.",
+      "r": "Scarecrow's Song, Hookshot"
+    },
+    "G40": {
+      "n": "Gold Skulltula - Entrance",
+      "h": "At the top of the vine tree at the entrance.",
+      "r": "Hookshot"
+    },
+    "G46": {
+      "n": "Gold Skulltula - Gate",
+      "h": "By the ruined gate outside Ganon's Castle.",
+      "r": "Hookshot"
+    },
+    "G47": {
+      "n": "Gold Skulltula - Horseback Archery Range",
+      "h": "By the farthest target of the horseback archery range. Only at night.",
+      "r": "Longshot"
+    },
+    "G48": {
+      "n": "Gold Skulltula - West Door",
+      "h": "In the gap by the door on the west side of the fortress. Only at night.",
+      "r": "Gerudo Pass"
+    },
+    "G49": {
+      "n": "Gold Skulltula - Carpenters' Tent",
+      "h": "On the wall behind the carpenters' tent. Only at night."
+    },
+    "G50": {
+      "n": "Gold Skulltula - Carpenters' Camp Arch",
+      "h": "On the arch column at the carpenters' camp. Only at night.",
+      "r": "Hookshot"
+    },
+    "G51": {
+      "n": "Gold Skulltula - Bug Hole",
+      "h": "In the bug hole near the Gerudo guard.",
+      "r": "Bugs in a bottle"
+    },
+    "G52": {
+      "n": "Gold Skulltula - Bridge",
+      "h": "Under the plank bridge at the valley entrance. Only at night.",
+      "r": "Boomerang"
+    },
+    "G53": {
+      "n": "Gold Skulltula - Centerpiece",
+      "h": "On the suspended centerpiece in the middle of the city.",
+      "r": "Hookshot"
+    },
+    "G54": {
+      "n": "Gold Skulltula - Crate",
+      "h": "In a crate on the top floor, past the rock maze.",
+      "r": "Bombs"
+    },
+    "G55": {
+      "n": "Gold Skulltula - Behind Dampé's Hut",
+      "h": "On the fence wall behind Dampé's hut. Only at night.",
+      "r": "Boomerang"
+    },
+    "G56": {
+      "n": "Gold Skulltula - Bug Hole",
+      "h": "In the graveyard bug hole by the tree.",
+      "r": "Bugs in a bottle"
+    },
+    "G57": {
+      "n": "Gold Skulltula - Temple",
+      "h": "In the lower chamber of the abandoned temple in the desert."
+    },
+    "G58": {
+      "n": "Gold Skulltula - Courtyard Tree",
+      "h": "Roll into the tree in the first courtyard outside Hyrule Castle."
+    },
+    "G59": {
+      "n": "Gold Skulltula - Storm Grotto",
+      "h": "Play the Song of Storms near the castle to open a hole, then bomb the wall inside.",
+      "r": "Song of Storms, Boomerang, Bombs"
+    },
+    "G60": {
+      "n": "Gold Skulltula - Lake Grotto",
+      "h": "Bomb open the hole west of the Lake Hylia entrance.",
+      "r": "Bombs, Hookshot"
+    },
+    "G61": {
+      "n": "Gold Skulltula - Wetland Grotto",
+      "h": "Bomb open the hole in the southeast wetland and look inside.",
+      "r": "Bombs"
+    },
+    "G62": {
+      "n": "Gold Skulltula - Lone Tree",
+      "h": "In the lone tree west of the Kokiri Forest entrance."
+    },
+    "G63": {
+      "n": "Gold Skulltula - Blade Room",
+      "h": "On the wall left of the door in the spinning blade room.",
+      "r": "Hookshot"
+    },
+    "G64": {
+      "n": "Gold Skulltula - Compass Room",
+      "h": "On the ice column in the compass room.",
+      "r": "Hookshot"
+    },
+    "G65": {
+      "n": "Gold Skulltula - Block Room",
+      "h": "On the wall above the west block room.",
+      "r": "Hookshot"
+    },
+    "G69": {
+      "n": "Gold Skulltula - Map Room",
+      "h": "On the vines across from the map chest."
+    },
+    "G70": {
+      "n": "Gold Skulltula - Octo Hallway",
+      "h": "In the hallway toward Big Octo."
+    },
+    "G71": {
+      "n": "Gold Skulltula - Main Room",
+      "h": "On the north wall of the main room.",
+      "r": "Boomerang"
+    },
+    "G72": {
+      "n": "Gold Skulltula - Boss Door",
+      "h": "On the column outside the boss room.",
+      "r": "Boomerang or Fairy Slingshot"
+    },
+    "G77": {
+      "n": "Gold Skulltula - Basement Bars",
+      "h": "Behind the bars left of the switch.",
+      "r": "Fairy Slingshot"
+    },
+    "G78": {
+      "n": "Gold Skulltula - Larva Room",
+      "h": "On the vines in the side room off the Gohma larva room.",
+      "r": "Deku Stick, Fairy Slingshot"
+    },
+    "G79": {
+      "n": "Gold Skulltula - Basement Vines",
+      "h": "On the vine wall after dropping through the web.",
+      "r": "Fairy Slingshot"
+    },
+    "G80": {
+      "n": "Gold Skulltula - Compass Room",
+      "h": "On the wall of the compass room."
+    },
+    "G85": {
+      "n": "Gold Skulltula - Impa's House Roof",
+      "h": "On the wall by the roof of Impa's house.",
+      "r": "Hookshot"
+    },
+    "G86": {
+      "n": "Gold Skulltula - Construction Site",
+      "h": "On the construction site wall by the Cucco pen. Only at night."
+    },
+    "G87": {
+      "n": "Gold Skulltula - House of Skulltula Door",
+      "h": "On the wall left of the House of Skulltula's door. Only at night."
+    },
+    "G88": {
+      "n": "Gold Skulltula - Town Tree",
+      "h": "In the tree in the middle of town, near the foreman's son. Only at night."
+    },
+    "G89": {
+      "n": "Gold Skulltula - Death Mountain Gate",
+      "h": "Behind the house next to the Death Mountain gate. Only at night."
+    },
+    "G90": {
+      "n": "Gold Skulltula - Watchtower",
+      "h": "On the side of the watchtower. Only at night.",
+      "r": "Fairy Slingshot"
+    },
+    "G91": {
+      "n": "Gold Skulltula - House of Twins",
+      "h": "On the wall behind the House of Twins. Only at night.",
+      "r": "Hookshot"
+    },
+    "G92": {
+      "n": "Gold Skulltula - Know-It-All House",
+      "h": "On the tree trunk behind the Know-It-All Brothers' house. Only at night."
+    },
+    "G93": {
+      "n": "Gold Skulltula - Shop Bug Hole",
+      "h": "In the soft-soil bug hole behind the Kokiri Shop. Release bugs to draw it out.",
+      "r": "Bugs in a bottle"
+    },
+    "G94": {
+      "n": "Gold Skulltula - Laboratory Tank",
+      "h": "In a crate at the bottom of the laboratory's dive tank.",
+      "r": "Iron Boots, Zora Tunic, Hookshot"
+    },
+    "G95": {
+      "n": "Gold Skulltula - Hidden Cave",
+      "h": "In the hidden cave past the hole guarded by Tektites."
+    },
+    "G96": {
+      "n": "Gold Skulltula - Island Tree",
+      "h": "At the top of the tree on the central island. Only at night.",
+      "r": "Longshot"
+    },
+    "G97": {
+      "n": "Gold Skulltula - Laboratory Bug Hole",
+      "h": "In the bug hole by the Lakeside Laboratory door.",
+      "r": "Bugs in a bottle"
+    },
+    "G98": {
+      "n": "Gold Skulltula - Laboratory Back Wall",
+      "h": "On the back wall by the laboratory bridge. Only at night.",
+      "r": "Boomerang"
+    },
+    "G99": {
+      "n": "Gold Skulltula - Tree",
+      "h": "In the tree behind Malon's house."
+    },
+    "G100": {
+      "n": "Gold Skulltula - Tower",
+      "h": "On the vines of the ruined tower. Only at night.",
+      "r": "Boomerang"
+    },
+    "G101": {
+      "n": "Gold Skulltula - House Window",
+      "h": "On the front window of Malon's house. Only at night.",
+      "r": "Fairy Slingshot or Boomerang"
+    },
+    "G102": {
+      "n": "Gold Skulltula - Scrub Bug Hole",
+      "h": "In the bug hole in the Deku Scrub clearing.",
+      "r": "Bugs in a bottle"
+    },
+    "G103": {
+      "n": "Gold Skulltula - Bug Hole",
+      "h": "In a soft-soil bug hole in the Lost Woods.",
+      "r": "Bugs in a bottle"
+    },
+    "G105": {
+      "n": "Gold Skulltula - Storage House",
+      "h": "Break the crate in the storage house in Castle Town."
+    },
+    "G106": {
+      "n": "Gold Skulltula - Maze Wall",
+      "h": "On the wall above the Moblin maze.",
+      "r": "Hookshot"
+    },
+    "G107": {
+      "n": "Gold Skulltula - Skull Vase Room",
+      "h": "In the spinning skull vase room.",
+      "r": "Bombs"
+    },
+    "G108": {
+      "n": "Gold Skulltula - Docks",
+      "h": "Left of the Scarecrow at the docks.",
+      "r": "Scarecrow's Song, Longshot"
+    },
+    "G109": {
+      "n": "Gold Skulltula - Fan Room",
+      "h": "On the wall of the bottomless pit in the fan room.",
+      "r": "Hover Boots, Iron Boots, Longshot"
+    },
+    "G110": {
+      "n": "Gold Skulltula - Crusher Room",
+      "h": "In the northeast corner of the spike crusher room.",
+      "r": "Longshot"
+    },
+    "G111": {
+      "n": "Gold Skulltula - Scythe Room",
+      "h": "On the back wall of the invisible scythe room."
+    },
+    "G117": {
+      "n": "Gold Skulltula - Boulder Room",
+      "h": "In the northwest nook of the rolling boulder room.",
+      "r": "Song of Time"
+    },
+    "G118": {
+      "n": "Gold Skulltula - Silver Diamond Room",
+      "h": "In the silver diamond room.",
+      "r": "Boomerang"
+    },
+    "G119": {
+      "n": "Gold Skulltula - Statue Base",
+      "h": "At the base of the statue in the Colossus room."
+    },
+    "G120": {
+      "n": "Gold Skulltula - Scarecrow Ledge",
+      "h": "On the ledge by the Scarecrow in the Colossus room.",
+      "r": "Scarecrow's Song, Hookshot"
+    },
+    "G121": {
+      "n": "Gold Skulltula - Hallway",
+      "h": "Above the door in the hallway.",
+      "r": "Boomerang"
+    },
+    "G127": {
+      "n": "Gold Skulltula - Under the Tower",
+      "h": "Under the central tower, past the gate.",
+      "r": "Iron Boots, Hookshot"
+    },
+    "G128": {
+      "n": "Gold Skulltula - Waterfall",
+      "h": "Behind the waterfall in the boss key hallway.",
+      "r": "Longshot"
+    },
+    "G129": {
+      "n": "Gold Skulltula - Bombable Wall",
+      "h": "Behind a bombable wall.",
+      "r": "Iron Boots, Bombs"
+    },
+    "G130": {
+      "n": "Gold Skulltula - River",
+      "h": "At an underwater bend of the whirlpool river.",
+      "r": "Longshot"
+    },
+    "G131": {
+      "n": "Gold Skulltula - Tower Ceiling",
+      "h": "In a ceiling corner of the central tower.",
+      "r": "Longshot"
+    },
+    "G137": {
+      "n": "Gold Skulltula - Waterfall",
+      "h": "At the top of the waterfall, left of the diving game.",
+      "r": "Hookshot"
+    },
+    "G138": {
+      "n": "Gold Skulltula - Cave",
+      "h": "On the top vines of the hidden Skulltula cave. Only at night.",
+      "r": "Silver Gauntlets, Lens of Truth"
+    },
+    "G139": {
+      "n": "Gold Skulltula - Ruins",
+      "h": "On the wall across from the ramp by the ruins. Only at night.",
+      "r": "Boomerang"
+    },
+    "G140": {
+      "n": "Gold Skulltula - Golden Tree",
+      "h": "In the tree outside the Great Fairy Fountain."
+    },
+    "G141": {
+      "n": "Gold Skulltula - Bean Ride",
+      "h": "Ride the Magic Bean flower in the middle of the river. Only at night.",
+      "r": "Magic Bean, Hookshot"
+    },
+    "G142": {
+      "n": "Gold Skulltula - Zora's Domain Entrance",
+      "h": "On the northwest wall by the Zora's Domain entrance. Only at night.",
+      "r": "Hookshot"
+    },
+    "G143": {
+      "n": "Gold Skulltula - Bug Hole",
+      "h": "In the bug hole by the Magic Bean seller. New in the remake.",
+      "r": "Bugs in a bottle"
+    },
+    "G144": {
+      "n": "Gold Skulltula - Pillar",
+      "h": "Behind the stone column at the end of the river. Only at night."
+    },
+    "H1": {
+      "n": "Piece of Heart - Cliff",
+      "h": "Climb down the netting on the cliff straight ahead as you enter the crater from the trail."
+    },
+    "H2": {
+      "n": "Piece of Heart - Volcano",
+      "h": "Plant a Magic Bean by the warp pad as Young Link, then ride the flower as Adult Link to the piece in the smoke.",
+      "r": "Magic Bean, Bolero of Fire"
+    },
+    "H3": {
+      "n": "Piece of Heart - Business Scrub",
+      "h": "Buy it from the Business Scrub on the lower ledge on the left.",
+      "r": "100 Rupees"
+    },
+    "H4": {
+      "n": "Piece of Heart - Above Dodongo's Cavern",
+      "h": "In an opening above the Dodongo's Cavern entrance. Ride the Magic Bean flower planted just outside.",
+      "r": "Magic Bean"
+    },
+    "H5": {
+      "n": "Piece of Heart - Rock Arch",
+      "h": "On the rock arch near the Spirit Temple. Plant a Magic Bean as Young Link and ride the flower as Adult Link.",
+      "r": "Magic Bean, Requiem of Spirit"
+    },
+    "H6": {
+      "n": "Piece of Heart - Horseback Archery",
+      "h": "Score 1,000 points or more in the Gerudo horseback archery game.",
+      "r": "Epona, Fairy Bow"
+    },
+    "H7": {
+      "n": "Piece of Heart - Rooftop",
+      "h": "In a chest on the fortress's highest roof.",
+      "r": "Longshot, or Hookshot with the Scarecrow's Song"
+    },
+    "H8": {
+      "n": "Piece of Heart - Waterfall",
+      "h": "Behind the waterfall: drop to the ledge below and follow the path north."
+    },
+    "H9": {
+      "n": "Piece of Heart - Ledge",
+      "h": "On a small ledge on the far cliff, left of the bridge. Glide over with a Cucco.",
+      "r": "Cucco"
+    },
+    "H10": {
+      "n": "Piece of Heart - Spinning Pot",
+      "h": "Light the torches around the big pot, then drop a lit bomb into it from above to stop it on the right face.",
+      "r": "Bombs or a Bomb Flower"
+    },
+    "H11": {
+      "n": "Piece of Heart - Dampé's Race",
+      "h": "Race Dampé through his tomb again and finish in under a minute."
+    },
+    "H12": {
+      "n": "Piece of Heart - Grave",
+      "h": "Pull back the southernmost tombstone in the right-hand row at night and drop in. The chest is right there, with no song or enemies needed."
+    },
+    "H13": {
+      "n": "Piece of Heart - Ledge",
+      "h": "On the high ruins in the graveyard. Plant a Magic Bean in the soil there as Young Link and ride the flower as Adult Link.",
+      "r": "Magic Bean"
+    },
+    "H14": {
+      "n": "Piece of Heart - Dampé's Gravedigging",
+      "h": "At night, pay Dampé to dig in the graveyard's soft soil until he turns up something hard.",
+      "r": "10 Rupees per dig"
+    },
+    "H15": {
+      "n": "Piece of Heart - Hidden Chest",
+      "h": "A chest under large rocks near the Gerudo Valley arch. Read the Fairy Note as Adult Link, then collect it as Young Link.",
+      "r": "Fairy Note"
+    },
+    "H16": {
+      "n": "Piece of Heart - Business Scrub",
+      "h": "Blow open the hidden hole just outside Castle Town and buy it from the Business Scrub. As an adult, he will have already sold the Piece of Heart. A Fairy Note on the tree gives the password, which can be used to buy the Piece of Heart as Young Link.",
+      "r": "Bombs, 100 Rupees Adult Link, then"
+    },
+    "H17": {
+      "n": "Piece of Heart - House of Skulltula",
+      "h": "Reward for bringing 50 Gold Skulltula Tokens to the cursed family in the House of Skulltula.",
+      "r": "50 Gold Skulltula Tokens"
+    },
+    "H18": {
+      "n": "Piece of Heart - Potion Shop Roof",
+      "h": "Talk to the man sitting on the blue roof by the windmill. Glide over with a Cucco, or Hookshot onto the vines.",
+      "r": "Cucco or Hookshot"
+    },
+    "H19": {
+      "n": "Piece of Heart - Rooftop",
+      "h": "On the rooftop where Kaepora Gaebora drops you after flying you down from Death Mountain."
+    },
+    "H20": {
+      "n": "Piece of Heart - Windmill",
+      "h": "On the ledge inside the windmill, reached from the turning platform.",
+      "r": "Hookshot (from Dampé's race)"
+    },
+    "H21": {
+      "n": "Piece of Heart - Lakeside Laboratory Dive",
+      "h": "Dive to the bottom of the laboratory tank, then talk to the scientist.",
+      "r": "Golden Scale"
+    },
+    "H22": {
+      "n": "Piece of Heart - Laboratory Rooftop",
+      "h": "On top of the laboratory tower. Ride the Magic Bean flower planted outside.",
+      "r": "Magic Bean"
+    },
+    "H23": {
+      "n": "Piece of Heart - Fishing Pond",
+      "h": "Catch a big fish (about 55 cm or more) in the Fishing Pond and show it to the owner.",
+      "r": "20 Rupees"
+    },
+    "H24": {
+      "n": "Piece of Heart - Tower",
+      "h": "Inside the ranch tower: move the crates and crawl through the gap to a hidden room."
+    },
+    "H25": {
+      "n": "Piece of Heart - Skull Kid",
+      "h": "Stand on the stump near the Kokiri Forest entrance and play Saria's Song for the Skull Kid.",
+      "r": "Fairy Ocarina, Saria's Song"
+    },
+    "H26": {
+      "n": "Piece of Heart - Memory Game",
+      "h": "Beat the Skull Kids' ocarina memory game three rounds in a row, near the target tree.",
+      "r": "Fairy Ocarina"
+    },
+    "H27": {
+      "n": "Piece of Heart - Lost Dog",
+      "h": "At night, find the white dog Richard in Castle Town and bring him back to his owner in the back alley."
+    },
+    "H28": {
+      "n": "Piece of Heart - Bombchu Bowling",
+      "h": "One of the Bombchu Bowling Alley prizes.",
+      "r": "Bombchus, 30 Rupees per game"
+    },
+    "H29": {
+      "n": "Piece of Heart - Treasure Chest Shop",
+      "h": "A prize in the Treasure Chest Shop game, open at night. The Lens of Truth makes it easy.",
+      "r": "10 Rupees per game"
+    },
+    "H30": {
+      "n": "Piece of Heart - Torches",
+      "h": "Light every torch around the waterfall to make a chest appear.",
+      "r": "Deku Stick"
+    },
+    "H31": {
+      "n": "Piece of Heart - Floor",
+      "h": "On the bottom of the fountain near the Ice Cavern entrance.",
+      "r": "Iron Boots, Zora Tunic"
+    },
+    "H32": {
+      "n": "Piece of Heart - Ice",
+      "h": "On the farthest of the floating ice platforms in the frozen fountain."
+    },
+    "H33": {
+      "n": "Piece of Heart - Platform",
+      "h": "On a raised platform partway up the river. Glide there with the Cucco from the Hyrule Field end.",
+      "r": "Cucco"
+    },
+    "H34": {
+      "n": "Piece of Heart - Waterfall",
+      "h": "On a high ledge near the waterfall at the top of the river. Carry the Cucco up and glide across.",
+      "r": "Cucco"
+    },
+    "H35": {
+      "n": "Piece of Heart - Frogs (Song of Storms)",
+      "h": "Play the Song of Storms to the frogs on the log.",
+      "r": "Song of Storms"
+    },
+    "H36": {
+      "n": "Piece of Heart - Frogs Ocarina Game",
+      "h": "Win the frogs' ocarina game after growing all five frogs with your songs.",
+      "r": "All the songs you've learned"
+    },
+    "P1": {
+      "n": "Great Fairy of Wisdom",
+      "h": "Behind a large boulder.",
+      "x": {
+        "1": {
+          "n": "Double Magic",
+          "h": "Play Zelda's Lullaby at the Great Fairy's fountain and speak to her."
+        }
+      }
+    },
+    "P2": {
+      "n": "Great Fairy of Din",
+      "h": "Behind a bombable wall.",
+      "x": {
+        "1": {
+          "n": "Din's Fire",
+          "h": "Play Zelda's Lullaby at the Great Fairy's fountain and speak to her."
+        }
+      }
+    },
+    "P3": {
+      "n": "Great Fairy of Nayru",
+      "h": "Behind a bombable wall.",
+      "x": {
+        "1": {
+          "n": "Nayru's Love",
+          "h": "Play Zelda's Lullaby at the Great Fairy's fountain and speak to her."
+        }
+      }
+    },
+    "P4": {
+      "n": "Great Fairy of Courage",
+      "h": "Behind the giant pillar, lifted with the Golden Gauntlets.",
+      "x": {
+        "1": {
+          "n": "Double Defense",
+          "h": "Play Zelda's Lullaby at the Great Fairy's fountain and speak to her."
+        }
+      }
+    },
+    "P5": {
+      "n": "Gerudo Proving Grounds",
+      "h": "The Gerudo's training ground, by its attendant."
+    },
+    "P6": {
+      "n": "Horseback Archery",
+      "h": "Shoot targets from Epona at the Gerudo's Fortress range.",
+      "x": {
+        "1": {
+          "n": "Quiver Upgrade",
+          "h": "Earn the high-score reward in horseback archery."
+        }
+      }
+    },
+    "P7": {
+      "n": "Running Man",
+      "h": "Race him across Hyrule Field."
+    },
+    "P8": {
+      "n": "Goron Shop",
+      "h": "Sells bombs and Goron Tunics."
+    },
+    "P9": {
+      "n": "Dampé's Race",
+      "h": "Race Dampé's ghost through his grave."
+    },
+    "P10": {
+      "n": "Grave-Digging Tour",
+      "h": "Dampé's Heart-Pounding Grave-Digging Tour."
+    },
+    "P11": {
+      "n": "Great Fairy of Power",
+      "h": "Through the crawlspace behind a bombable wall.",
+      "x": {
+        "1": {
+          "n": "Magic Meter",
+          "h": "Play Zelda's Lullaby at the Great Fairy's fountain and speak to her."
+        }
+      }
+    },
+    "P12": {
+      "n": "Kakariko Shooting Gallery",
+      "h": "Kakariko's shooting gallery, played with the Bow.",
+      "x": {
+        "1": {
+          "n": "Quiver Upgrade",
+          "h": "Win the adult's Shooting Gallery game."
+        }
+      }
+    },
+    "P13": {
+      "n": "Granny's Potion Shop",
+      "h": "Granny brews potions behind the Kakariko Potion Shop.",
+      "x": {
+        "1": {
+          "n": "Odd Potion",
+          "h": "Deliver the Odd Mushroom to the potion maker before time runs out."
+        }
+      }
+    },
+    "P14": {
+      "n": "Kakariko Bazaar",
+      "h": "Kakariko's general store."
+    },
+    "P15": {
+      "n": "Kakariko Potion Shop",
+      "h": "Kakariko's potion shop."
+    },
+    "P16": {
+      "n": "House of Skulltula",
+      "h": "Bring Gold Skulltula Tokens here to lift the family's curse, for rewards.",
+      "x": {
+        "1": {
+          "n": "Stone of Agony",
+          "h": "Bring 20 Gold Skulltula Tokens to the family."
+        },
+        "2": {
+          "n": "Giant's Wallet",
+          "h": "Bring 30 Gold Skulltula Tokens to the family."
+        },
+        "3": {
+          "n": "Adult's Wallet",
+          "h": "Bring 10 Gold Skulltula Tokens to the family."
+        }
+      }
+    },
+    "P17": {
+      "n": "Kokiri Shop",
+      "h": "Sells Deku Shields, Deku Nuts, Deku Sticks and more."
+    },
+    "P18": {
+      "n": "Fishing Pond",
+      "h": "Lake Hylia's fishing pond.",
+      "x": {
+        "1": {
+          "n": "Golden Scale",
+          "h": "Catch a sufficiently large fish as an adult and show it to the Fishing-Pond Man."
+        }
+      }
+    },
+    "P19": {
+      "n": "Horse Race",
+      "h": "Race Ingo around Lon Lon Ranch."
+    },
+    "P20": {
+      "n": "Super Cucco Game",
+      "h": "Find Talon's Super Cuccos among the others.",
+      "x": {
+        "1": {
+          "n": "Bottle - Talon",
+          "h": "Win Talon's Super Cucco minigame at Lon Lon Ranch for the first time to receive a bottle of milk. Subsequent rewards refill an existing bottle."
+        }
+      }
+    },
+    "P21": {
+      "n": "Forest Stage",
+      "h": "The Deku Scrubs' stage, through a hole in the ground.",
+      "x": {
+        "1": {
+          "n": "Deku Nut Capacity Upgrade",
+          "h": "Wear the Mask of Truth for the Forest Stage audience."
+        },
+        "2": {
+          "n": "Deku Stick Capacity Upgrade",
+          "h": "Wear the Skull Mask for the Forest Stage audience."
+        }
+      }
+    },
+    "P22": {
+      "n": "Skull Kid",
+      "h": "Plays the ocarina on a stump in the Lost Woods."
+    },
+    "P23": {
+      "n": "Ghost Shop",
+      "h": "The Poe Collector buys Poes and Big Poes in bottles.",
+      "x": {
+        "1": {
+          "n": "Bottle - Poe Collector",
+          "h": "An empty bottle rewarded by the Poe Collector through the Big Poe exchange."
+        }
+      }
+    },
+    "P24": {
+      "n": "Happy Mask Shop",
+      "h": "Lends masks to sell for the shop."
+    },
+    "P25": {
+      "n": "Potion Shop",
+      "h": "The Market's potion shop.",
+      "x": {
+        "1": {
+          "n": "Bottle - Market",
+          "h": "Receive an empty bottle during the Market bottle tutorial."
+        }
+      }
+    },
+    "P26": {
+      "n": "Treasure Chest Game",
+      "h": "Pick the right chests to win a Piece of Heart."
+    },
+    "P27": {
+      "n": "Shooting Gallery",
+      "h": "The Market's shooting gallery, played with the Slingshot.",
+      "x": {
+        "1": {
+          "n": "Deku Seed Bag Upgrade",
+          "h": "Win the child's Shooting Gallery game."
+        }
+      }
+    },
+    "P28": {
+      "n": "Bazaar",
+      "h": "The Market's general store."
+    },
+    "P29": {
+      "n": "Bombchu Bowling Alley",
+      "h": "Bowl Bombchus through the targets for prizes.",
+      "x": {
+        "1": {
+          "n": "Bomb Bag Upgrade",
+          "h": "Win the Bomb Bag prize at Bombchu Bowling."
+        }
+      }
+    },
+    "P30": {
+      "n": "Bombchu Shop",
+      "h": "Sells Bombchus."
+    },
+    "P31": {
+      "n": "Zora Shop",
+      "h": "Sells fish, arrows and Zora Tunics."
+    },
+    "P32": {
+      "n": "Diving Game",
+      "h": "Dive for the rupees a Zora throws in.",
+      "x": {
+        "1": {
+          "n": "Silver Scale",
+          "h": "Win the Diving Game to earn the Silver Scale."
+        }
+      }
+    },
+    "P33": {
+      "n": "Great Fairy of Farore",
+      "h": "Behind a bombable wall.",
+      "x": {
+        "1": {
+          "n": "Farore's Wind",
+          "h": "Play Zelda's Lullaby at the Great Fairy's fountain and speak to her."
+        }
+      }
+    },
+    "P34": {
+      "n": "Bean Seller",
+      "h": "Sells Magic Beans.",
+      "x": {
+        "1": {
+          "n": "Magic Beans",
+          "h": "Buy Magic Beans from the bean seller."
+        }
+      }
+    },
+    "P35": {
+      "n": "Gossip Quest Rumor #65 - Frogs",
+      "h": "Play songs for the frogs on the log."
+    },
+    "C1": {
+      "n": "Large Chest - Dungeon Map"
+    },
+    "C2": {
+      "n": "Large Chest - Lens of Truth"
+    },
+    "C3": {
+      "n": "Chest - Blue Rupee"
+    },
+    "C4": {
+      "n": "Chest - Blue Rupee"
+    },
+    "C5": {
+      "n": "Chest - Small Key"
+    },
+    "C6": {
+      "n": "Chest - Red Rupee"
+    },
+    "C7": {
+      "n": "Chest - Deku Shield",
+      "h": "Holds something else if you already have one."
+    },
+    "C8": {
+      "n": "Chest - Blue Rupee"
+    },
+    "C9": {
+      "n": "Chest - Red Rupee"
+    },
+    "C10": {
+      "n": "Large Chest - Compass"
+    },
+    "C11": {
+      "n": "Chest - Business Scrub Seed"
+    },
+    "C12": {
+      "n": "Invisible Chest - Purple Rupee",
+      "r": "Lens of Truth"
+    },
+    "C18": {
+      "n": "Chest - Purple Rupee"
+    },
+    "C19": {
+      "n": "Chest - Business Scrub Seed"
+    },
+    "C20": {
+      "n": "Chest - Business Scrub Seed"
+    },
+    "C21": {
+      "n": "Chest - Purple Rupee"
+    },
+    "C22": {
+      "n": "Large Chest - Silver Gauntlets"
+    },
+    "C23": {
+      "n": "Large Chest - Mirror Shield"
+    },
+    "C24": {
+      "n": "Chest - Blue Rupee"
+    },
+    "C25": {
+      "n": "Large Chest - Dungeon Map"
+    },
+    "C26": {
+      "n": "Chest - Red Rupee"
+    },
+    "C27": {
+      "n": "Large Chest - Compass"
+    },
+    "C28": {
+      "n": "Chest - Deku Shield",
+      "h": "Holds something else if you already have one."
+    },
+    "C29": {
+      "n": "Chest - Deku Shield",
+      "h": "Holds something else if you already have one."
+    },
+    "C30": {
+      "n": "Chest - Business Scrub Seed"
+    },
+    "C31": {
+      "n": "Large Chest - Bomb Bag"
+    },
+    "C32": {
+      "n": "Chest - Business Scrub Seed"
+    },
+    "C33": {
+      "n": "Boss Key Chest"
+    },
+    "C34": {
+      "n": "Chest - Red Rupee"
+    },
+    "C35": {
+      "n": "Chest - Small Key"
+    },
+    "C36": {
+      "n": "Chest - Small Key"
+    },
+    "C37": {
+      "n": "Chest - Small Key"
+    },
+    "C38": {
+      "n": "Chest - Small Key"
+    },
+    "C39": {
+      "n": "Chest - Small Key"
+    },
+    "C40": {
+      "n": "Chest - Small Key"
+    },
+    "C41": {
+      "n": "Chest - Small Key"
+    },
+    "C42": {
+      "n": "Large Chest - Compass"
+    },
+    "C43": {
+      "n": "Large Chest - Dungeon Map"
+    },
+    "C44": {
+      "n": "Chest - Small Key"
+    },
+    "C45": {
+      "n": "Chest - Purple Rupee"
+    },
+    "C46": {
+      "n": "Chest - Red Rupee"
+    },
+    "C47": {
+      "n": "Chest - Red Rupee"
+    },
+    "C48": {
+      "n": "Large Chest - Megaton Hammer"
+    },
+    "C62": {
+      "n": "Chest - 10 Arrows"
+    },
+    "C63": {
+      "n": "Chest - Small Key"
+    },
+    "C64": {
+      "n": "Large Chest - Dungeon Map"
+    },
+    "C65": {
+      "n": "Chest"
+    },
+    "C66": {
+      "n": "Chest - Small Key"
+    },
+    "C67": {
+      "n": "Chest - Small Key"
+    },
+    "C68": {
+      "n": "Large Chest - Fairy Bow"
+    },
+    "C69": {
+      "n": "Chest - Small Key"
+    },
+    "C70": {
+      "n": "Large Chest - Compass"
+    },
+    "C71": {
+      "n": "Chest - Purple Rupee"
+    },
+    "C72": {
+      "n": "Chest - Small Key"
+    },
+    "C73": {
+      "n": "Boss Key Chest"
+    },
+    "C87": {
+      "n": "Chest - Red Rupee"
+    },
+    "C91": {
+      "n": "Chest - Ice Arrow",
+      "h": "Inside the Gerudo Training Ground. Shown at the entrance because this dungeon does not yet have map artwork."
+    },
+    "C128": {
+      "n": "Chest - Green Rupee"
+    },
+    "C129": {
+      "n": "Chest - Red Rupee",
+      "h": "Requires the Lens of Truth to see."
+    },
+    "C130": {
+      "n": "Chest - Business Scrub Seed"
+    },
+    "C131": {
+      "n": "Chest - Red Rupee"
+    },
+    "C132": {
+      "n": "Chest - Red Rupee",
+      "h": "Requires the Lens of Truth to see."
+    },
+    "C133": {
+      "n": "Chest - Green Rupee"
+    },
+    "C134": {
+      "n": "Chest - Purple Rupee"
+    },
+    "C135": {
+      "n": "Chest - Red Rupee"
+    },
+    "C136": {
+      "n": "Chest - Blue Rupee"
+    },
+    "C137": {
+      "n": "Chest - Blue Rupee"
+    },
+    "C138": {
+      "n": "Chest - Purple Rupee"
+    },
+    "C139": {
+      "n": "Chest - Hylian Shield",
+      "h": "Contains a substitute reward if the equipment is already owned."
+    },
+    "C140": {
+      "n": "Chest - Hookshot",
+      "h": "Inside Dampé's grave. Shown at the mapped race entrance because the interior is not drawn on the overworld map."
+    },
+    "C143": {
+      "n": "Chest - Business Scrub Seed"
+    },
+    "C144": {
+      "n": "Chest - Purple Rupee"
+    },
+    "C145": {
+      "n": "Chest - Red Rupee"
+    },
+    "C146": {
+      "n": "Chest - Red Rupee"
+    },
+    "C147": {
+      "n": "Large Chest - Compass"
+    },
+    "C148": {
+      "n": "Chest - Red Rupee"
+    },
+    "C149": {
+      "n": "Serenade of Water",
+      "h": "Learn this warp song from Sheik in the Ice Cavern after obtaining the Iron Boots."
+    },
+    "C150": {
+      "n": "Large Chest - Dungeon Map"
+    },
+    "C156": {
+      "n": "Chest - Golden Gauntlets",
+      "h": "Inside Ganon's Castle. Shown at the entrance because this dungeon does not yet have map artwork."
+    },
+    "C164": {
+      "n": "Large Chest - Dungeon Map"
+    },
+    "C165": {
+      "n": "Chest - Red Rupee"
+    },
+    "C166": {
+      "n": "Large Chest - Compass"
+    },
+    "C167": {
+      "n": "Large Chest - Boomerang"
+    },
+    "C172": {
+      "n": "Chest - Three Deku Sticks"
+    },
+    "C173": {
+      "n": "Large Chest - Dungeon Map"
+    },
+    "C174": {
+      "n": "Large Chest - Fairy Slingshot"
+    },
+    "C175": {
+      "n": "Chest - Three Deku Nuts"
+    },
+    "C176": {
+      "n": "Large Chest - Compass"
+    },
+    "C177": {
+      "n": "Chest - Three Deku Nuts"
+    },
+    "C186": {
+      "n": "Chest - Blue Rupee"
+    },
+    "C187": {
+      "n": "Chest - Purple Rupee"
+    },
+    "C188": {
+      "n": "Chest - Purple Rupee"
+    },
+    "C189": {
+      "n": "Chest - Green Rupee"
+    },
+    "C190": {
+      "n": "Chest - Purple Rupee"
+    },
+    "C191": {
+      "n": "Chest - Green Rupee"
+    },
+    "C192": {
+      "n": "Chest - Blue Rupee"
+    },
+    "C193": {
+      "n": "Chest - Blue Rupee"
+    },
+    "C194": {
+      "n": "Chest - Blue Rupee"
+    },
+    "C195": {
+      "n": "Chest - Kokiri Sword"
+    },
+    "C196": {
+      "n": "Chest - Red Rupee"
+    },
+    "C197": {
+      "n": "Chest - Red Rupee"
+    },
+    "C198": {
+      "n": "Chest - Business Scrub Seed"
+    },
+    "C199": {
+      "n": "Chest - Purple Rupee"
+    },
+    "C200": {
+      "n": "Chest - Business Scrub Seed"
+    },
+    "C201": {
+      "n": "Chest - Large Magic Jar"
+    },
+    "C202": {
+      "n": "Chest - Small Key"
+    },
+    "C203": {
+      "n": "Boss Key Chest"
+    },
+    "C204": {
+      "n": "Invisible Chest - Business Scrub Seed",
+      "r": "Lens of Truth"
+    },
+    "C205": {
+      "n": "Chest - Green Rupee"
+    },
+    "C206": {
+      "n": "Invisible Chest - Small Key",
+      "r": "Lens of Truth"
+    },
+    "C207": {
+      "n": "Chest - Red Rupee"
+    },
+    "C208": {
+      "n": "Chest - Red Rupee"
+    },
+    "C209": {
+      "n": "Invisible Chest - Red Rupee",
+      "r": "Lens of Truth"
+    },
+    "C210": {
+      "n": "Chest - Small Key"
+    },
+    "C211": {
+      "n": "Chest - Small Key"
+    },
+    "C212": {
+      "n": "Large Chest - Compass"
+    },
+    "C213": {
+      "n": "Large Chest - Hover Boots"
+    },
+    "C214": {
+      "n": "Large Chest - Dungeon Map"
+    },
+    "C236": {
+      "n": "Chest - Small Key"
+    },
+    "C237": {
+      "n": "Chest - Small Key"
+    },
+    "C238": {
+      "n": "Chest - Deku Shield",
+      "h": "Holds something else if you already have one."
+    },
+    "C239": {
+      "n": "Large Chest - Compass"
+    },
+    "C240": {
+      "n": "Large Chest - Dungeon Map"
+    },
+    "C241": {
+      "n": "Chest - Five Bombchus"
+    },
+    "C242": {
+      "n": "Chest - Five Bombs"
+    },
+    "C243": {
+      "n": "Chest - Small Key"
+    },
+    "C244": {
+      "n": "Chest - Small Key"
+    },
+    "C245": {
+      "n": "Invisible Chest - Red Rupee",
+      "r": "Lens of Truth"
+    },
+    "C246": {
+      "n": "Invisible Chest - Red Rupee",
+      "r": "Lens of Truth"
+    },
+    "C247": {
+      "n": "Chest - Small Key"
+    },
+    "C248": {
+      "n": "Boss Key Chest"
+    },
+    "C249": {
+      "n": "Chest - Five Bombs"
+    },
+    "C268": {
+      "n": "Chest - Red Rupee"
+    },
+    "C269": {
+      "n": "Chest - Small Key"
+    },
+    "C270": {
+      "n": "Chest - Small Key"
+    },
+    "C271": {
+      "n": "Boss Key Chest"
+    },
+    "C272": {
+      "n": "Large Chest - Compass"
+    },
+    "C273": {
+      "n": "Chest - Small Key"
+    },
+    "C274": {
+      "n": "Chest - Small Key"
+    },
+    "C275": {
+      "n": "Large Chest - Dungeon Map"
+    },
+    "C276": {
+      "n": "Large Chest - Longshot"
+    },
+    "C283": {
+      "n": "Chest - Purple Rupee"
+    },
+    "C284": {
+      "n": "Chest - Business Scrub Seed"
+    },
+    "Q2": {
+      "in": {
+        "gossip": {
+          "h": "Play the ocarina here for a Fairy Spirit."
+        }
+      }
+    },
+    "Q4": {
+      "in": {
+        "cow": {
+          "h": "Play Epona's Song for milk."
+        },
+        "gossip": {
+          "h": "Play the ocarina here for a Fairy Spirit."
+        }
+      }
+    },
+    "Q14": {
+      "in": {
+        "gossip": {
+          "h": "Play the ocarina here for a Fairy Spirit."
+        }
+      }
+    },
+    "Q16": {
+      "in": {
+        "gossip": {
+          "h": "Play the ocarina here for a Fairy Spirit."
+        }
+      }
+    },
+    "Q17": {
+      "in": {
+        "cow": {
+          "h": "Play Epona's Song for milk."
+        },
+        "gossip": {
+          "h": "Play the ocarina here for a Fairy Spirit."
+        }
+      }
+    },
+    "Q20": {
+      "in": {
+        "gossip": {
+          "h": "Play the ocarina here for a Fairy Spirit."
+        }
+      }
+    },
+    "Q23": {
+      "in": {
+        "gossip": {
+          "h": "Play the ocarina here for a Fairy Spirit."
+        }
+      }
+    },
+    "Q24": {
+      "in": {
+        "gossip": {
+          "h": "Play the ocarina here for a Fairy Spirit."
+        }
+      }
+    },
+    "Q33": {
+      "in": {
+        "gossip": {
+          "h": "Play the ocarina here for a Fairy Spirit."
+        }
+      }
+    },
+    "Q35": {
+      "in": {
+        "gossip": {
+          "h": "Play the ocarina here for a Fairy Spirit."
+        }
+      }
+    },
+    "Q37": {
+      "in": {
+        "gossip": {
+          "h": "Play the ocarina here for a Fairy Spirit."
+        }
+      }
+    },
+    "R1": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R2": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R3": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R4": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R5": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "B1": {
+      "n": "Business Scrub",
+      "h": "Sells: Green Potion, Small Magic Jar, Business Scrub Seed."
+    },
+    "T1": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "V1": {
+      "n": "Warp Pad - Bolero of Fire",
+      "h": "Play the Bolero of Fire to warp here."
+    },
+    "N1": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "M1": {
+      "n": "Magic Bean Spot",
+      "h": "Plant a Magic Bean here as a child; as an adult it grows into a platform to ride. Release Bugs here to find a Gold Skulltula."
+    },
+    "S1": {
+      "n": "Bolero of Fire",
+      "h": "Learn this warp song from Sheik in Death Mountain Crater."
+    },
+    "B2": {
+      "n": "Business Scrub",
+      "h": "Sells: Piece of Heart."
+    },
+    "N2": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "M2": {
+      "n": "Magic Bean Spot",
+      "h": "Plant a Magic Bean here as a child; as an adult it grows into a platform to ride. Release Bugs here to find a Gold Skulltula."
+    },
+    "U1": {
+      "x": {
+        "1": {
+          "n": "Biggoron's Sword",
+          "h": "Complete Biggoron's trading sequence to receive the repaired sword."
+        },
+        "2": {
+          "n": "Claim Check",
+          "h": "Deliver the eye drops to Biggoron before time runs out."
+        },
+        "3": {
+          "n": "Prescription",
+          "h": "Bring the broken sword to Biggoron."
+        }
+      }
+    },
+    "T2": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "V2": {
+      "n": "Warp Pad - Requiem of Spirit",
+      "h": "Play the Requiem of Spirit to warp here."
+    },
+    "N3": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "M3": {
+      "n": "Magic Bean Spot",
+      "h": "Plant a Magic Bean here as a child; as an adult it grows into a platform to ride. Release Bugs here to find a Gold Skulltula."
+    },
+    "T3": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "S2": {
+      "n": "Requiem of Spirit",
+      "h": "Learn this warp song from Sheik after leaving the Spirit Temple."
+    },
+    "K1": {
+      "n": "Heart Container - King Dodongo",
+      "h": "Appears after you defeat King Dodongo."
+    },
+    "N4": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "B3": {
+      "n": "Business Scrub"
+    },
+    "K2": {
+      "n": "Heart Container - Volvagia",
+      "h": "Appears after you defeat Volvagia."
+    },
+    "T4": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "K3": {
+      "n": "Heart Container - Phantom Ganon",
+      "h": "Appears after you defeat Phantom Ganon."
+    },
+    "T6": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "W1": {
+      "n": "Cow",
+      "h": "Play Epona's Song for milk."
+    },
+    "U2": {
+      "x": {
+        "1": {
+          "n": "Gerudo Membership Card",
+          "h": "Rescue the imprisoned carpenters to receive the Gerudo Membership Card."
+        }
+      }
+    },
+    "N5": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "M4": {
+      "n": "Magic Bean Spot",
+      "h": "Plant a Magic Bean here as a child; as an adult it grows into a platform to ride. Release Bugs here to find a Gold Skulltula."
+    },
+    "U3": {
+      "x": {
+        "1": {
+          "n": "Broken Goron's Sword",
+          "h": "Trade the Poacher's Saw to the carpenter."
+        }
+      }
+    },
+    "W2": {
+      "n": "Cow",
+      "h": "Play Epona's Song for milk."
+    },
+    "N6": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "N7": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "U4": {
+      "x": {
+        "1": {
+          "n": "Giant's Knife",
+          "h": "Buy this sword from Medigoron."
+        }
+      }
+    },
+    "U5": {
+      "x": {
+        "1": {
+          "n": "Goron Tunic",
+          "h": "Stop the rolling Goron and speak to him about the Gorons and the Fire Temple."
+        }
+      }
+    },
+    "U6": {
+      "x": {
+        "1": {
+          "n": "Bomb Bag Upgrade",
+          "h": "Stop the rolling Goron in the correct place with a bomb. The reward upgrades your Bomb Bag."
+        }
+      }
+    },
+    "U7": {
+      "x": {
+        "1": {
+          "n": "Goron's Bracelet",
+          "h": "Play Saria's Song for Darunia to receive the bracelet."
+        }
+      }
+    },
+    "V3": {
+      "n": "Warp Pad - Nocturne of Shadow",
+      "h": "Play the Nocturne of Shadow to warp here."
+    },
+    "N8": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "T8": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "M5": {
+      "n": "Magic Bean Spot",
+      "h": "Plant a Magic Bean here as a child; as an adult it grows into a platform to ride. Release Bugs here to find a Gold Skulltula."
+    },
+    "S3": {
+      "n": "Sun's Song",
+      "h": "Enter the Royal Family's Tomb and read the inscription to learn this song. Shown at the tomb entrance because the interior is not drawn on the overworld map."
+    },
+    "N9": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "N10": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "S4": {
+      "n": "Zelda's Lullaby",
+      "h": "Impa teaches this song after meeting Princess Zelda."
+    },
+    "T9": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "E1": {
+      "n": "Big Poe - West of the Ranch",
+      "h": "Along the outside of Lon Lon Ranch's western wall, roughly level with the ranch's water tower. Ride Epona and jump the spot to make it appear, then shoot it down and bottle it. Sell it to the Poe Collector in Castle Town.",
+      "r": "Epona, Fairy Bow, an empty bottle"
+    },
+    "E2": {
+      "n": "Big Poe - East of the Ranch",
+      "h": "By a glowing overturned trunk on the east side of Lon Lon Ranch. Approach from the south. Ride Epona and jump the spot to make it appear, then shoot it down and bottle it. Sell it to the Poe Collector in Castle Town.",
+      "r": "Epona, Fairy Bow, an empty bottle"
+    },
+    "E3": {
+      "n": "Big Poe - Hill South of Kokiri Forest",
+      "h": "On the hillside just south of the path into Kokiri Forest. Ride Epona and jump the spot to make it appear, then shoot it down and bottle it. Sell it to the Poe Collector in Castle Town.",
+      "r": "Epona, Fairy Bow, an empty bottle"
+    },
+    "E4": {
+      "n": "Big Poe - South of the Ranch",
+      "h": "South of Lon Lon Ranch, between the ranch fence and the Deku Scrub woods, by a ghostly branch with a lantern. Ride Epona and jump the spot to make it appear, then shoot it down and bottle it. Sell it to the Poe Collector in Castle Town.",
+      "r": "Epona, Fairy Bow, an empty bottle"
+    },
+    "E5": {
+      "n": "Big Poe - Ranch Road",
+      "h": "Farther along the Lon Lon Ranch road, near the ranch entrance, by the fence with a purple lantern. Ride Epona and jump the spot to make it appear, then shoot it down and bottle it. Sell it to the Poe Collector in Castle Town.",
+      "r": "Epona, Fairy Bow, an empty bottle"
+    },
+    "T10": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "E6": {
+      "n": "Big Poe - Southwest of the Ranch",
+      "h": "Where the dry southwestern part of Hyrule Field meets the grassland, near the ruined tower at Lon Lon Ranch. Ride Epona and jump the spot to make it appear, then shoot it down and bottle it. Sell it to the Poe Collector in Castle Town.",
+      "r": "Epona, Fairy Bow, an empty bottle"
+    },
+    "E7": {
+      "n": "Big Poe - Gerudo Valley Incline",
+      "h": "East of Gerudo Valley, by the low glowing wall on the incline to its entrance. Birds circle nearby. Ride Epona and jump the spot to make it appear, then shoot it down and bottle it. Sell it to the Poe Collector in Castle Town.",
+      "r": "Epona, Fairy Bow, an empty bottle"
+    },
+    "E8": {
+      "n": "Big Poe - Lake Hylia Wetlands",
+      "h": "East of the Lake Hylia entrance, by a fallen tree near the wetlands. Ride Epona and jump the spot to make it appear, then shoot it down and bottle it. Sell it to the Poe Collector in Castle Town.",
+      "r": "Epona, Fairy Bow, an empty bottle"
+    },
+    "E9": {
+      "n": "Big Poe - Castle Moat",
+      "h": "Along the moat, just right of the Castle Town exit. Ride Epona and jump the spot to make it appear, then shoot it down and bottle it. Sell it to the Poe Collector in Castle Town.",
+      "r": "Epona, Fairy Bow, an empty bottle"
+    },
+    "E10": {
+      "n": "Big Poe - Castle Road Sign",
+      "h": "Behind the stone Hyrule sign just outside Castle Town, on the road to Lon Lon Ranch. Ride Epona and jump the spot to make it appear, then shoot it down and bottle it. Sell it to the Poe Collector in Castle Town.",
+      "r": "Epona, Fairy Bow, an empty bottle"
+    },
+    "T11": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "T12": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "T13": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "T14": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi: \"I love to make pretty rupee arrangements! Most especially when I put them floating inside of puddles or down inside holes in the ground... I don't mind if somebody takes them after I've made my arrangement. I had my fun with the rupees, so let someone else enjoy them!\""
+    },
+    "T15": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "T16": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "T17": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "U8": {
+      "x": {
+        "1": {
+          "n": "Ocarina of Time",
+          "h": "Recover the ocarina left by Zelda in the water outside the castle town."
+        }
+      }
+    },
+    "S5": {
+      "n": "Song of Time",
+      "h": "Recover the Ocarina of Time to learn the song from Zelda's message."
+    },
+    "T18": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "R26": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R27": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R28": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R29": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R30": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R31": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R32": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R33": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R34": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R35": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "S6": {
+      "n": "Serenade of Water",
+      "h": "Learn this warp song from Sheik in the Ice Cavern after obtaining the Iron Boots."
+    },
+    "B4": {
+      "n": "Business Scrub"
+    },
+    "K4": {
+      "n": "Heart Container - Barinade",
+      "h": "Appears after you defeat Barinade."
+    },
+    "K5": {
+      "n": "Heart Container - Gohma",
+      "h": "Appears after you defeat Gohma."
+    },
+    "W3": {
+      "n": "Cow",
+      "h": "Play Epona's Song for milk."
+    },
+    "U9": {
+      "x": {
+        "1": {
+          "n": "Cojiro",
+          "h": "Return the awakened Pocket Cucco to the Cucco Lady."
+        },
+        "2": {
+          "n": "Pocket Egg",
+          "h": "Speak to the Cucco Lady as an adult."
+        }
+      }
+    },
+    "S7": {
+      "n": "Song of Storms",
+      "h": "Show your ocarina to the music man inside the windmill as an adult."
+    },
+    "S8": {
+      "n": "Nocturne of Shadow",
+      "h": "Learn this warp song from Sheik after the burning-village event in Kakariko Village."
+    },
+    "U10": {
+      "x": {
+        "1": {
+          "n": "Bottle - Cucco Lady",
+          "h": "Complete the Cucco Lady's Cucco-catching minigame again after the first Red Rupee reward to receive an empty bottle."
+        }
+      }
+    },
+    "W4": {
+      "n": "Cow - Link's House",
+      "h": "Malon's reward for winning Epona. Play Epona's Song for milk."
+    },
+    "N11": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "N12": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "N13": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "B5": {
+      "n": "Business Scrub",
+      "h": "Sells: Deku Stick upgrade."
+    },
+    "N14": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "M6": {
+      "n": "Magic Bean Spot",
+      "h": "Plant a Magic Bean here as a child; as an adult it grows into a platform to ride. Release Bugs here to find a Gold Skulltula."
+    },
+    "U11": {
+      "x": {
+        "1": {
+          "n": "Fairy Ocarina",
+          "h": "Receive this ocarina from Saria when leaving Kokiri Forest."
+        }
+      }
+    },
+    "V4": {
+      "n": "Warp Pad - Serenade of Water",
+      "h": "Play the Serenade of Water to warp here."
+    },
+    "N15": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "N16": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "M7": {
+      "n": "Magic Bean Spot",
+      "h": "Plant a Magic Bean here as a child; as an adult it grows into a platform to ride. Release Bugs here to find a Gold Skulltula."
+    },
+    "U12": {
+      "x": {
+        "1": {
+          "n": "World's Finest Eye Drops",
+          "h": "Deliver the Eyeball Frog to the Lakeside Laboratory."
+        }
+      }
+    },
+    "U13": {
+      "x": {
+        "1": {
+          "n": "Fire Arrows",
+          "h": "Shoot the rising sun from the stone platform at Lake Hylia."
+        }
+      }
+    },
+    "T19": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "S9": {
+      "n": "Scarecrow's Song",
+      "h": "Play your own tune for the scarecrow at Lake Hylia as a child, then play it again as an adult."
+    },
+    "U14": {
+      "x": {
+        "1": {
+          "n": "Bottle - Letter",
+          "h": "A bottle containing a letter, found underwater in Lake Hylia."
+        }
+      }
+    },
+    "W5": {
+      "n": "Cow",
+      "h": "Play Epona's Song for milk."
+    },
+    "W6": {
+      "n": "Cow",
+      "h": "Play Epona's Song for milk."
+    },
+    "T20": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "T21": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "S10": {
+      "n": "Epona's Song",
+      "h": "Show Malon your ocarina at Lon Lon Ranch to learn her song."
+    },
+    "M8": {
+      "n": "Magic Bean Spot",
+      "h": "Plant a Magic Bean here as a child; as an adult it grows into a platform to ride. Release Bugs here to find a Gold Skulltula."
+    },
+    "M9": {
+      "n": "Magic Bean Spot",
+      "h": "Plant a Magic Bean here as a child; as an adult it grows into a platform to ride. Release Bugs here to find a Gold Skulltula."
+    },
+    "U15": {
+      "x": {
+        "1": {
+          "n": "Odd Mushroom",
+          "h": "Show Cojiro to the man in the Lost Woods."
+        }
+      }
+    },
+    "U16": {
+      "x": {
+        "1": {
+          "n": "Poacher's Saw",
+          "h": "Take the Odd Potion back to the Lost Woods."
+        }
+      }
+    },
+    "B7": {
+      "n": "Business Scrub",
+      "h": "Sells: Recovery Hearts, Small Magic Jar."
+    },
+    "B8": {
+      "n": "Business Scrub"
+    },
+    "U17": {
+      "x": {
+        "1": {
+          "n": "Deku Seed Bag Upgrade",
+          "h": "Score three perfect hits on the target in the Lost Woods to earn the seed-bag upgrade."
+        }
+      }
+    },
+    "V5": {
+      "n": "Warp Pad - Prelude of Light",
+      "h": "Inside the Temple of Time. Play the Prelude of Light to warp here."
+    },
+    "N17": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "N18": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "N19": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "N20": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "U18": {
+      "x": {
+        "1": {
+          "n": "Light Arrows",
+          "h": "Return to the Temple of Time after awakening the sages. Shown at the Temple of Time entrance; the item is obtained inside."
+        }
+      }
+    },
+    "S11": {
+      "n": "Prelude of Light",
+      "h": "Return to the Temple of Time and learn this warp song from Sheik. Shown at the Temple of Time entrance; the lesson takes place inside."
+    },
+    "U19": {
+      "x": {
+        "1": {
+          "n": "Master Sword",
+          "h": "Draw the Master Sword from its pedestal inside the Temple of Time. Shown at the Temple of Time entrance; the item is obtained inside."
+        }
+      }
+    },
+    "V6": {
+      "n": "Warp Pad - Minuet of Forest",
+      "h": "Play the Minuet of Forest to warp here."
+    },
+    "N21": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "N22": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "N23": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "S12": {
+      "n": "Minuet of Forest",
+      "h": "Learn this warp song from Sheik in the Sacred Forest Meadow."
+    },
+    "S13": {
+      "n": "Saria's Song",
+      "h": "Learn this song from Saria in the Sacred Forest Meadow."
+    },
+    "K6": {
+      "n": "Heart Container - Bongo Bongo",
+      "h": "Appears after you defeat Bongo Bongo."
+    },
+    "B9": {
+      "n": "Business Scrub",
+      "h": "Sells: Green Potion, Small Magic Jar, Business Scrub Seed."
+    },
+    "R56": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R57": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R58": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R59": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R60": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "T22": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "R61": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R62": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R63": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R64": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R65": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R66": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R67": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R68": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R69": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R70": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R71": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R72": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R73": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R74": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R75": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R76": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R77": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R78": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R79": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R80": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "K7": {
+      "n": "Heart Container - Twinrova",
+      "h": "Appears after you defeat Twinrova."
+    },
+    "R81": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R82": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R83": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R84": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "R85": {
+      "n": "Silver Rupee",
+      "h": "Collect all five in this room to open the way."
+    },
+    "T23": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "K8": {
+      "n": "Heart Container - Morpha",
+      "h": "Appears after you defeat Morpha."
+    },
+    "N25": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "U20": {
+      "x": {
+        "1": {
+          "n": "Zora Tunic",
+          "h": "Thaw King Zora with Blue Fire and speak to him."
+        },
+        "2": {
+          "n": "Eyeball Frog",
+          "h": "Show the Prescription to the thawed King Zora."
+        }
+      }
+    },
+    "N26": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "N27": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "N28": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "N29": {
+      "n": "Gossip Stone",
+      "h": "Play the ocarina here for a Fairy Spirit."
+    },
+    "M10": {
+      "n": "Magic Bean Spot",
+      "h": "Plant a Magic Bean here as a child; as an adult it grows into a platform to ride. Release Bugs here to find a Gold Skulltula."
+    },
+    "T24": {
+      "n": "Fairy Thought",
+      "h": "Read the fairy's thoughts at this spot with Navi."
+    },
+    "B10": {
+      "n": "Business Scrub",
+      "h": "Sells: Piece of Heart."
+    },
+    "B12": {
+      "n": "Business Scrub",
+      "h": "Sells: Deku Seeds, Small Magic Jar."
+    },
+    "B13": {
+      "n": "Business Scrub",
+      "h": "Sells: Deku Nuts, Bugs, Business Scrub Seed."
+    },
+    "B14": {
+      "n": "Business Scrub",
+      "h": "Sells: Bombs, Bombchus."
+    },
+    "B15": {
+      "n": "Business Scrub",
+      "h": "Sells: Deku Nut upgrade."
+    },
+    "B16": {
+      "n": "Business Scrub",
+      "h": "Sells: Arrows, Small Magic Jar."
+    }
+  },
+  "page": {
+    "preset": {
+      "l": "Preset",
+      "h": "A ready-made set of icons. Vanilla: the game's own map. Collectibles: the Skulltulas and hearts you still need. Everything: every icon. 100% helper: only what's left to do. Change anything below and it becomes Custom.",
+      "vanilla": "Vanilla",
+      "collectibles": "Collectibles",
+      "everything": "Everything",
+      "helper": "100% helper",
+      "custom": "Custom"
+    },
+    "section": {
+      "collectibles": "Collectibles",
+      "treasure": "Treasure",
+      "places": "Places",
+      "people": "People and gifts",
+      "map": "Map",
+      "pins": "Pins"
+    },
+    "sectionOn": "{on} of {all} on",
+    "choices": {
+      "read": {
+        "2": "Off",
+        "1": "Still to read",
+        "0": "All"
+      },
+      "prizes": {
+        "2": "Off",
+        "3": "Like the game",
+        "1": "Prizes left",
+        "0": "All"
+      },
+      "collect": {
+        "2": "Off",
+        "3": "Like the game",
+        "1": "Still to collect",
+        "0": "All"
+      },
+      "defeat": {
+        "2": "Off",
+        "1": "Still to defeat",
+        "0": "All",
+        "3": "Like the game"
+      },
+      "plant": {
+        "2": "Off",
+        "1": "Still to plant",
+        "0": "All"
+      },
+      "open": {
+        "2": "Off",
+        "3": "Like the game",
+        "1": "Still to open",
+        "0": "All"
+      },
+      "clear": {
+        "2": "Off",
+        "1": "Still to clear",
+        "0": "All"
+      },
+      "learn": {
+        "2": "Off",
+        "1": "Still to learn",
+        "0": "All"
+      },
+      "get": {
+        "2": "Off",
+        "1": "Still to get",
+        "0": "All"
+      },
+      "buy": {
+        "2": "Off",
+        "1": "Still to buy",
+        "0": "All"
+      },
+      "minimap": {
+        "0": "Same as the map",
+        "1": "Still to do",
+        "2": "Pinned only",
+        "3": "Off",
+        "4": "Like the game"
+      },
+      "navi": {
+        "0": "Off",
+        "1": "Attention 1",
+        "2": "Attention 2",
+        "3": "Attention 3",
+        "4": "Attention 4",
+        "5": "Attention 5",
+        "6": "Notice 1",
+        "7": "Notice 2",
+        "8": "Happy 1",
+        "9": "Happy 2",
+        "10": "Enthusiastic 1",
+        "11": "Enthusiastic 2",
+        "12": "Enthusiastic 3",
+        "13": "Enthusiastic 4",
+        "14": "Surprised 1",
+        "15": "Surprised 2",
+        "16": "Surprised 3",
+        "17": "Surprised 4",
+        "18": "Impressed 1",
+        "19": "Impressed 2",
+        "20": "Impressed, long 1",
+        "21": "Impressed, long 2",
+        "22": "Disappointed 1",
+        "23": "Disappointed 2",
+        "24": "Sad 1",
+        "25": "Sad 2",
+        "26": "Angry 1",
+        "27": "Angry 2"
+      },
+      "tablets": {
+        "2": "Off",
+        "3": "Like the game",
+        "0": "On"
+      },
+      "pinhints": {
+        "0": "Off",
+        "1": "When near",
+        "2": "When arriving",
+        "3": "Both"
+      },
+      "marks": {
+        "0": "Both maps",
+        "1": "Map only",
+        "2": "Minimap only",
+        "3": "Off"
+      }
+    },
+    "opt": {
+      "hide_done": {
+        "l": "Hide all done",
+        "h": "Hides what you've already collected or done; places keep their own choice."
+      },
+      "skulls": {
+        "l": "Gold Skulltulas",
+        "h": "Like the game: only the game's ticks on the ones you've collected. Still to collect: only the ones you haven't."
+      },
+      "hearts": {
+        "l": "Pieces of heart",
+        "h": "Like the game: only the game's ticks on the ones you've collected. Still to collect: only the ones you haven't."
+      },
+      "containers": {
+        "l": "Heart containers",
+        "h": "Each boss's heart container. Still to collect: only the ones you haven't taken."
+      },
+      "poes": {
+        "l": "Big Poes",
+        "h": "Where the Big Poes of Hyrule Field appear. Still to defeat: only the ones you haven't caught."
+      },
+      "beans": {
+        "l": "Magic bean spots",
+        "h": "Soft soil for magic beans. Still to plant: only spots without a bean."
+      },
+      "thoughts": {
+        "l": "Fairy Thoughts",
+        "h": "Where Navi has something to tell you. Still to read: only the ones you haven't read."
+      },
+      "silvers": {
+        "l": "Silver rupees",
+        "h": "The silver rupees in the dungeons. Still to collect: only the ones you haven't taken."
+      },
+      "chests": {
+        "l": "Chests",
+        "h": "Every chest, dungeons included. Like the game: the game's own, shown with a dungeon's compass. Still to open: only closed ones."
+      },
+      "grottos": {
+        "l": "Grottos",
+        "h": "Grotto entrances; point at one to see what's inside. Still to clear: only grottos with something left to do."
+      },
+      "songs": {
+        "l": "Songs",
+        "h": "Where Link learns each song. Still to learn: only songs Link doesn't know yet."
+      },
+      "warps": {
+        "l": "Warp pads",
+        "h": "Where the warp songs take Link."
+      },
+      "fairies": {
+        "l": "Great Fairy fountains",
+        "h": "The Great Fairies' fountains. Like the game: only the ones you've found. Prizes left: only those with a gift you haven't had."
+      },
+      "shops": {
+        "l": "Shops",
+        "h": "Shops and other places to buy things. Like the game: only the ones you've found. Prizes left: only shops with something to buy once (a mask, a tunic, the beans)."
+      },
+      "minigames": {
+        "l": "Minigames",
+        "h": "Shooting galleries, races, fishing and other games. Like the game: only the ones you've found. Prizes left: only games with a prize you haven't won."
+      },
+      "others": {
+        "l": "Other places",
+        "h": "A few more places worth a visit. Like the game: only the ones you've found. Prizes left: only places with something left to get."
+      },
+      "gifts": {
+        "l": "People with gifts",
+        "h": "People who give Link something; point at one to see what. Still to get: only people with a gift left for you."
+      },
+      "scrubs": {
+        "l": "Business Scrubs",
+        "h": "Business Scrubs; point at one to see what it sells. Still to buy: only scrubs with something to sell you once."
+      },
+      "cows": {
+        "l": "Cows",
+        "h": "Cows that give milk."
+      },
+      "gossips": {
+        "l": "Gossip stones",
+        "h": "Gossip stones."
+      },
+      "hints": {
+        "l": "Zelda Notes hints",
+        "h": "A tip on how to get each thing, on the map's info panel."
+      },
+      "mouse": {
+        "l": "Mouse on the map",
+        "h": "Point at an icon on the paused map to read about it, click it to pin it."
+      },
+      "pins_hud": {
+        "l": "Pin list",
+        "h": "Your pins at the bottom left while you play, with the way to them."
+      },
+      "pins_marker": {
+        "l": "Pin marker",
+        "h": "A marker over a pin when you're close."
+      },
+      "pin_marks": {
+        "l": "Pin marks",
+        "h": "A glow and Navi on each pinned icon: on the paused map, on the minimap while you play, on both, or on neither."
+      },
+      "pins_auto": {
+        "l": "Remove pins when reached",
+        "h": "A pin goes away once you reach it or get it."
+      },
+      "pins_many": {
+        "l": "Up to five pins",
+        "h": "Off: one pin at a time."
+      },
+      "this_age": {
+        "l": "This age only",
+        "h": "Hides what only the other age can get."
+      },
+      "minimap": {
+        "l": "Minimap",
+        "h": "What the minimap shows of these icons: the same as the map, only what the game itself shows there, only what's still to do, only your pins, or none."
+      },
+      "totals": {
+        "l": "Collected / total",
+        "h": "On the world map and each area's title: how many Gold Skulltulas and pieces of heart you have of how many, as the game shows once it is beaten."
+      },
+      "navi_near": {
+        "l": "Navi near a pin",
+        "h": "What Navi says when you come close to a pin. You hear each one as you pick it."
+      },
+      "navi_arrive": {
+        "l": "Navi at a pin",
+        "h": "What Navi says when you reach a pin. You hear each one as you pick it."
+      },
+      "bosses": {
+        "l": "Boss rooms",
+        "h": "The boss room on a dungeon's map. Like the game: with the dungeon's compass. Still to defeat: only bosses you haven't beaten, compass or not."
+      },
+      "tablets": {
+        "l": "Water Temple tablets",
+        "h": "The three spots in the Water Temple where Zelda's Lullaby changes the water level. Like the game: with the compass."
+      },
+      "pin_hints": {
+        "l": "Hints at a pin",
+        "h": "Shows a pin's Zelda Notes tip in its notice: when you come close, when you arrive, or both."
+      }
+    }
+  },
+  "rules": {
+    "AdultWallet": "Adult's Wallet",
+    "BlastOrSmash": "Bombs or the Megaton Hammer",
+    "Bombchus": "Bombchus",
+    "Bombs": "Bomb Bag",
+    "Boomerang": "Boomerang",
+    "Bottle": "a bottle",
+    "Bow": "Fairy Bow",
+    "ClaimCheck": "Biggoron Receipt",
+    "DekuTreeCleared": "the Great Deku Tree cleared",
+    "DinsFireItem": "Din's Fire",
+    "Explosives": "Bombs or Bombchus",
+    "FireMedallion": "Fire Medallion",
+    "ForestMedallion": "Forest Medallion",
+    "GerudoCard": "Gerudo Pass",
+    "GoldenScale": "Golden Scale",
+    "GoronTunic": "Goron Tunic",
+    "GoronsBracelet": "Goron Bracelet",
+    "GoronsRuby": "Goron's Ruby",
+    "Hammer": "Megaton Hammer",
+    "Hookshot": "Hookshot",
+    "HoverBoots": "Hover Boots",
+    "IronBoots": "Iron Boots",
+    "KingZoraMoved": "King Zora moved (show him Ruto's Letter)",
+    "KokirisEmerald": "Kokiri's Emerald",
+    "LensItem": "Lenses of Truth",
+    "Longshot": "Longshot",
+    "MagicBean": "Magic Beans",
+    "MagicMeter": "magic",
+    "MasterSword": "Master Sword",
+    "MetZelda": "meeting Zelda",
+    "MirrorShield": "Mirror Shield",
+    "Ocarina": "an ocarina",
+    "Projectile": "a ranged weapon",
+    "RangedGrab": "Boomerang or Hookshot",
+    "ShadowMedallion": "Shadow Medallion",
+    "SilverScale": "Silver Scale",
+    "Slingshot": "Fairy Slingshot",
+    "Song_Bolero": "Bolero of Fire",
+    "Song_EponasSong": "Epona's Song",
+    "Song_Requiem": "Requiem of Spirit",
+    "Song_SariasSong": "Saria's Song",
+    "Song_Scarecrow": "Scarecrow's Song",
+    "Song_SongOfStorms": "Song of Storms",
+    "Song_SongOfTime": "Song of Time",
+    "Song_SunsSong": "Sun's Song",
+    "Song_ZeldasLullaby": "Zelda's Lullaby",
+    "SpiritMedallion": "Spirit Medallion",
+    "Sticks": "Deku Sticks",
+    "Sticks_or_Fire": "Deku Sticks or Din's Fire",
+    "Strength1": "Goron Bracelet",
+    "Strength2": "Silver Gauntlets",
+    "StunScrub": "a weapon or Deku Nuts",
+    "TalonAwake": "Talon woken up",
+    "Tokens": "{n} Gold Skulltula tokens",
+    "WaterMedallion": "Water Medallion",
+    "WaterTempleCleared": "the Water Temple cleared",
+    "WeirdEgg": "Weird Egg",
+    "ZoraTunic": "Zora Tunic",
+    "ZorasSapphire": "Zora's Sapphire"
+  }
+}

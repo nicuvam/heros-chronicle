@@ -1,0 +1,46 @@
+# Third-party notices
+
+The code of this mod is its own (`LICENSE`). Its data, its Fairy Thought picture and its mouse prompt build on the works
+below.
+
+## Zelda Notes
+
+https://github.com/Diefrttt/zelda-notes (v0.5.4): its notes, hints and map positions, in `data/` and `strings/`.
+Its map positions come from Zelda Maps (https://zeldamaps.com/).
+`icons/panel/fairy-thought.png` is drawn from its SVG icon `oot/FairyThought.svg`.
+The panel's other pictures are the mod's own.
+
+```
+MIT License
+
+Copyright (c) 2026 Diefrttt
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## Hyrule Tracker, Clawshot, OoT Randomizer
+
+Which age, time of day and items each check needs, in `data/rules.json` and `data/icons.json`: see
+`data/rules-NOTICE.txt` for their sources and licence.
+
+## Longshot
+
+https://git.magicbean.dev/MagicBeanDev/Longshot (GPL-3.0-or-later): `icons/prompt-mouse.png` is drawn after Longshot's own
+mouse prompt (a key with a mouse cut out of it, its left button lit), so the panel's Pin / Unpin matches Longshot's
+prompts.
