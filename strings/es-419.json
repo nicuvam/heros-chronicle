@@ -177,7 +177,7 @@
       "22": "Rancho Lon Lon",
       "23": "Bosque Perdido",
       "24": "Mercado",
-      "25": "Prado sagrado del bosque",
+      "25": "Santuario del bosque",
       "27": "Templo de las Sombras",
       "28": "Templo del Espíritu",
       "29": "Templo del Agua",
@@ -2270,11 +2270,11 @@
     },
     "S12": {
       "n": "Minueto del bosque",
-      "h": "Sheik te enseña esta canción de teletransporte en el Prado sagrado del bosque."
+      "h": "Sheik te enseña esta canción de teletransporte en el Santuario del bosque."
     },
     "S13": {
       "n": "Canción de Saria",
-      "h": "Saria te enseña esta canción en el Prado sagrado del bosque."
+      "h": "Saria te enseña esta canción en el Santuario del bosque."
     },
     "K6": {
       "n": "Contenedor de corazón - Bongo Bongo",
