@@ -8,7 +8,7 @@ import { choiceOf, isOn, modeOf } from "./options.ts";
 import { canBeDone, gameFlag, isDone, prizeDone, readPlacements } from "./status.ts";
 
 type Icons = [plain: number, done: number];
-export type Seen = { page: string; hiddenHearts: ReadonlySet<string> };
+export type Seen = { page: string };
 
 const bit = (on: boolean): number => (on ? 1 : 0);
 const shows = ([plain, done]: Icons) => plain === 1 || done === 1;
@@ -127,7 +127,7 @@ function collectibleShown(on: MapKind, r: Rec & { kind: Collectible }, seen: See
     return [map[0], 0];
   const m = minimapMode();
   const ticked = (m === MINI_SAME || (m === MINI_PINNED && pinned)) && gameTicksShown(r.kind) &&
-    !badgeOn(seen.page, r.id) && !seen.hiddenHearts.has(r.id) && isDone(r);
+    !badgeOn(seen.page, r.id) && isDone(r);
   return [onMinimap(r, map, pinned)[0], bit(ticked)];
 }
 

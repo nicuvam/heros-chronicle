@@ -108,12 +108,9 @@ function begin(on: MapKind) {
   due.delete(on);
   const page = drawnPage(on), things = page ? thingsOn(page) : [];
   readPlacements(things.flatMap((t) => placementsOf(t.rec)));
-  const answers = answersFor(on, page), hearts = on === "minimap" && gameTicksShown("heart");
-  const icons = page && (answers || hearts) ? gameIcons(page) : [];
-  if (answers)
-    gameShown[on] = { page, entries: entriesOf(icons, (g) => g.shown) };
-  const hiddenHearts = hearts ? entriesOf(icons, (g) => g.kind === "heart" && !g.shown) : NO_ENTRIES;
-  passes.set(on, { seen: { page, hiddenHearts }, things, at: 0, icons: [], ticks: [], entries: new Set() });
+  if (answersFor(on, page))
+    gameShown[on] = { page, entries: entriesOf(page ? gameIcons(page) : [], (g) => g.shown) };
+  passes.set(on, { seen: { page }, things, at: 0, icons: [], ticks: [], entries: new Set() });
 }
 
 function setIfChanged(target: MapLayer, name: string, markers: MapMarkerSpec[], was: string): string | null {
