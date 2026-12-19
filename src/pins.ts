@@ -1,22 +1,23 @@
 import { save } from "longshot/storage";
-import { entryRecord, hasData, onPage, plainEntry, whenData } from "./data.ts";
+import { hasData, whenData } from "./data.ts";
 import { MAX_PINS } from "./limits.ts";
 import { debug, orWarn } from "./log.ts";
 import { isOn, onOpt } from "./options.ts";
 import { signal } from "./signal.ts";
+import { spotOf } from "./things.ts";
 
-export type Pin = { entry: string; page: string; key: string };
+export type Pin = { row: string; page: string; key: string };
 
 const SAVE_KEY = "pins";
 const pinsChanged = signal();
 let pins: Pin[] = [];
 let dropped = 0;
 
-const pinOf = (page: string, entry: string): Pin => ({ entry, page, key: `${page}|${entry}` });
+const pinOf = (page: string, row: string): Pin => ({ row, page, key: `${page}|${row}` });
 const pinLimit = () => (isOn("pins_many") ? MAX_PINS : 1);
 
 function persist() {
-  const kept = pins.map((p) => [p.page, p.entry]);
+  const kept = pins.map((p) => [p.page, p.row]);
   orWarn("the pins can't be kept with the save", () => save.set(SAVE_KEY, kept));
   pinsChanged.emit();
 }
@@ -44,8 +45,8 @@ function load() {
   pins = [];
   dropped = 0;
   for (const x of savedPins())
-    if (Array.isArray(x) && typeof x[0] === "string" && typeof x[1] === "string" && onPage(x[0], x[1]))
-      keepOnce(pinOf(x[0], plainEntry(x[0], x[1])));
+    if (Array.isArray(x) && typeof x[0] === "string" && typeof x[1] === "string" && spotOf(x[0], x[1]))
+      keepOnce(pinOf(x[0], x[1]));
     else {
       dropped++;
       debug(`the pin ${x} is no longer on its page: dropped`);
@@ -54,15 +55,15 @@ function load() {
   pinsChanged.emit();
 }
 
-export function togglePin(entry: string, page: string) {
-  const i = pins.findIndex((p) => p.entry === entry && p.page === page);
+export function togglePin(row: string, page: string) {
+  const i = pins.findIndex((p) => p.row === row && p.page === page);
   if (i >= 0) {
     pins.splice(i, 1);
-    debug(`unpinned ${entry} (${page}): ${pins.length} pinned`);
+    debug(`unpinned ${row} (${page}): ${pins.length} pinned`);
   } else {
-    pins.push(pinOf(page, entry));
+    pins.push(pinOf(page, row));
     keepLatest(pinLimit());
-    debug(`pinned ${entry} (${page}): ${pins.length} pinned`);
+    debug(`pinned ${row} (${page}): ${pins.length} pinned`);
   }
   persist();
 }
@@ -76,12 +77,12 @@ export function currentPins(): readonly Pin[] {
   return pins;
 }
 
-export function isPinned(entry: string, page: string): boolean {
-  return pins.some((p) => p.entry === entry && p.page === page);
+export function isPinned(row: string, page: string): boolean {
+  return pins.some((p) => p.row === row && p.page === page);
 }
 
 export function pinnedOn(page: string): string[] {
-  return pins.filter((p) => p.page === page).map((p) => p.entry);
+  return pins.filter((p) => p.page === page).map((p) => p.row);
 }
 
 export function droppedPins(): number {
@@ -97,7 +98,7 @@ export function onPins(listener: () => void) {
 }
 
 export function pinnedIds(): Set<string> {
-  return new Set(pins.flatMap((p) => entryRecord(p.entry)?.id ?? []));
+  return new Set(pins.map((p) => p.row));
 }
 
 onOpt("pins_many", () => {

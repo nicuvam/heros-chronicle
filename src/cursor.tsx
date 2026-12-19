@@ -5,13 +5,13 @@ import { every } from "longshot/time";
 import { Canvas, MapAnchor, mount, type Draw } from "longshot/ui";
 import { drawRays } from "./glow.ts";
 import { isUp, onPageChange, onUpChange, pageOn } from "./map-screens.ts";
-import { markerThing } from "./markers.ts";
+import { drawnSpotOf, markedRow } from "./markers.ts";
 import { masterOn } from "./master.ts";
 import { followTexts, forgetPanels, setPromptFace, showPanel } from "./panel.tsx";
 import { isPinned, pinnedOn, togglePin } from "./pins.ts";
-import { gameIconEntry, onFloor, type Spot } from "./things.ts";
+import { gameIconRow, onFloor, type Spot } from "./things.ts";
 
-type Target = { entry: string; page: string; spot: Spot };
+type Target = { row: string; page: string; spot: Spot };
 
 const RAYS_PX = 96, RAYS_BREATH_GROWS_PX = 5, RAYS_BREATHS_PER_S = 1.2;
 const HALF_BREATH_S = 1 / (2 * RAYS_BREATHS_PER_S), RAYS_GROWN = 1 + RAYS_BREATH_GROWS_PX / RAYS_PX;
@@ -20,19 +20,20 @@ const raysAt = (scale: number) => ({ size: { width: RAYS_PX, height: RAYS_PX }, 
 const RAYS_RESTING = raysAt(1), RAYS_BREATHED_IN = raysAt(RAYS_GROWN);
 const drawLight = (d: Draw) => drawRays(d, RAYS_PX / 2, RAYS_PX / 2, RAYS_PX);
 let on = false;
+let pauseCameUp = false;
 let hovered: Target | null = null;
 let breathedIn = false;
 let breathing: Subscription | null = null;
 
 function targetOf(t: MapTarget): Target | null {
-  if (t.target === "marker" && t.layer !== null && t.id !== null) {
-    const found = markerThing(t.layer, t.id);
-    return found ? { entry: found.thing.entry, page: found.page, spot: found.thing } : null;
+  if (t.target === "marker") {
+    const page = pageOn("pause"), row = markedRow(t.data), spot = row ? drawnSpotOf(page, row) : null;
+    return row && spot ? { row, page, spot } : null;
   }
   const g = t.target === "game" ? t.game : null;
-  const entry = g ? gameIconEntry(g) : undefined;
-  return g && entry ? { entry, page: g.at.page, spot: { xz: [g.at.xz[0], g.at.xz[1]], floor: g.floor ?? undefined } }
-    : null;
+  const row = g ? gameIconRow(g) : undefined;
+  return g && row ? { row: row.id, page: g.at.page,
+    spot: { xz: [g.at.xz[0], g.at.xz[1]], floor: g.floor ?? undefined } } : null;
 }
 
 function Light(props: { at: Target | null; breathedIn: boolean }) {
@@ -60,7 +61,7 @@ function breathe(shown: boolean) {
   }) : null;
 }
 
-const sameTarget = (a: Target | null, b: Target | null) => a === b || (!!a && !!b && a.entry === b.entry &&
+const sameTarget = (a: Target | null, b: Target | null) => a === b || (!!a && !!b && a.row === b.row &&
   a.page === b.page && a.spot.xz[0] === b.spot.xz[0] && a.spot.xz[1] === b.spot.xz[1] && a.spot.floor === b.spot.floor);
 
 function hover(next: Target | null) {
@@ -81,10 +82,14 @@ export function updateCursor() {
   }
   if (!on || !isUp("pause"))
     return;
+  if (pauseCameUp) {
+    pauseCameUp = false;
+    return;
+  }
   setPromptFace(pad.device() === "keyboard" ? "mouse" : null);
   followTexts();
-  const page = pageOn("pause"), entry = hovered?.entry ?? pinnedOn(page).at(-1) ?? null;
-  showPanel(entry, page, entry !== null && isPinned(entry, page));
+  const page = pageOn("pause"), row = hovered?.row ?? pinnedOn(page).at(-1) ?? null;
+  showPanel(row, page, row !== null && isPinned(row, page));
 }
 
 export function stopCursor() {
@@ -101,7 +106,7 @@ focused.on((t) => {
 chosen.on((t) => {
   const target = on ? targetOf(t) : null;
   if (target)
-    togglePin(target.entry, target.page);
+    togglePin(target.row, target.page);
 });
 function leavePage(kind: MapKind) {
   if (kind !== "pause")
@@ -115,4 +120,6 @@ onPageChange(leavePage);
 onUpChange((kind) => {
   if (!isUp(kind))
     leavePage(kind);
+  else if (kind === "pause")
+    pauseCameUp = true;
 });

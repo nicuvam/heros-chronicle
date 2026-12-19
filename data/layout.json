@@ -1,0 +1,266 @@
+{
+ "build": "ke57warnxmeuz27k6d4d",
+ "kinds": {
+  "skull": {
+   "setting": "skulls"
+  },
+  "heart": {
+   "setting": "hearts"
+  },
+  "chest": {
+   "setting": "chests",
+   "done": 1
+  },
+  "grotto": {
+   "setting": "grottos",
+   "done": 1
+  },
+  "scrub": {
+   "setting": "scrubs",
+   "done": 1
+  },
+  "cow": {
+   "setting": "cows"
+  },
+  "gossip": {
+   "setting": "gossips"
+  },
+  "bean": {
+   "setting": "beans",
+   "done": 1
+  },
+  "poe": {
+   "setting": "poes",
+   "done": 1
+  },
+  "song": {
+   "setting": "songs",
+   "done": 1
+  },
+  "warp": {
+   "setting": "warps"
+  },
+  "container": {
+   "setting": "containers",
+   "done": 1
+  },
+  "thought": {
+   "setting": "thoughts",
+   "done": 1
+  },
+  "silver": {
+   "setting": "silvers",
+   "done": 1
+  },
+  "gift": {
+   "setting": "gifts",
+   "done": 1
+  },
+  "place": {
+   "done": 1
+  }
+ },
+ "categories": {
+  "fairy": "fairies",
+  "shop": "shops",
+  "minigame": "minigames",
+  "other": "others"
+ },
+ "placeIcons": {
+  "1": "MapIconShopMask_00",
+  "3": "MapIconTraining_00",
+  "4": "MapIconShopBombchu_00",
+  "5": "MapIconMiniGameDampe_01",
+  "6": "MapIconMiniGameFrog_00",
+  "7": "MapIconMiniGameArchery_00",
+  "8": "MapIconMiniGameCocco_00",
+  "9": "MapIconMiniGameEpona_00",
+  "11": "MapIconGreatFairy_00",
+  "13": "MapIconKokiriShop_00",
+  "14": "MapIconGoronShop_00",
+  "15": "MapIconZolaShop_00",
+  "16": "MapIconShopMedicine_00",
+  "17": "MapIconShopMedicine_00",
+  "18": "MapIconShopGeneral_00",
+  "19": "MapIconShopGeneral_00",
+  "20": "MapIconMiniGameTarget_00",
+  "21": "MapIconMiniGameTarget_00",
+  "22": "MapIconMiniGameBowling_00",
+  "23": "MapIconShopTreasure_00",
+  "24": "MapIconSign_00",
+  "26": "MapIconMiniGameDampe_00",
+  "27": "MapIconMiniGameDiving_00",
+  "28": "MapIconMiniGameFishing_00",
+  "29": "MapIconObaba_00",
+  "30": "MapIconGhostShop_00",
+  "31": "MapIconSkullKid_00",
+  "32": "MapIconRunningRace_00",
+  "33": "MapIconSurfaceFair_00",
+  "34": "MapIconMagicBean_00",
+  "35": "MapIconCarpenter_00",
+  "36": "MapIconCarpenter_01",
+  "37": "MapIconCarpenter_02",
+  "38": "MapIconCarpenter_03"
+ },
+ "ages": {
+  "young": 1,
+  "adult": 2,
+  "both": 3
+ },
+ "bosses": {
+  "InsideTheDekuTree": "HaveDefeatedEnemy_Enemy_DungeonBoss_Gohma",
+  "DodongoCavern": "HaveDefeatedEnemy_Enemy_DungeonBoss_Dodongo",
+  "InsideJabuJabuBelly": "HaveDefeatedEnemy_Enemy_DungeonBoss_Barinade",
+  "ForestTemple": "HaveDefeatedEnemy_Enemy_DungeonBoss_PhantomGanon",
+  "FireTemple": "HaveDefeatedEnemy_Enemy_DungeonBoss_Volvagia",
+  "WaterTemple": "HaveDefeatedEnemy_Enemy_DungeonBoss_Morpha",
+  "ShadowTemple": "HaveDefeatedEnemy_Enemy_DungeonBoss_BongoBongo",
+  "SpiritTemple": "HaveDefeatedEnemy_Enemy_DungeonBoss_Twinrova"
+ },
+ "compassOf": {
+  "DesertColossus": "SpiritTemple"
+ },
+ "game": {
+  "pouch": "ActorMsg/PouchContent.msbt",
+  "npc": "ActorMsg/Npc.msbt",
+  "nameSuffix": "_Name",
+  "rupee": "Obj_Rupee_",
+  "drop": "Drop__DropActor",
+  "checkActor": "Drop__CheckActor",
+  "substitute": "Drop__DropActor_Substitute",
+  "roomIndex": "DefaultDungeonRoomIndex",
+  "shopItemIndex": "ShopItemIndex",
+  "stockItems": [
+   "ScrubBusiness_ShopItemActorName0",
+   "ScrubBusiness_ShopItemActorName1",
+   "ScrubBusiness_ShopItemActorName2"
+  ],
+  "ware": "^Shop_(?!Board_)",
+  "opened": "IsTreasureBoxOpen.",
+  "heartPiece": "Obj_Heart_Piece",
+  "heartContainer": "Obj_Heart_Container",
+  "fenceId": "PoeBig_FenceID",
+  "poes": {
+   "fence": "PoeBigInfoData.FenceId",
+   "bottle": "PoeBigInfoData.BottleType",
+   "sold": "PoeBigInfoData.IsCompleted",
+   "empty": "Empty"
+  },
+  "compass": [
+   "DungeonInfo.",
+   ".IsGetCompass"
+  ],
+  "dungeonMap": [
+   "DungeonInfo.",
+   ".IsGetMap"
+  ]
+ },
+ "layout": {
+  "pausePx": 1300,
+  "groupPx": 24,
+  "nudgePx": 28,
+  "placePx": 40,
+  "bossPx": 55,
+  "nudgeEpsilonPx": 0.01,
+  "sameSpot": 0.01,
+  "nudges": 4,
+  "rings": 10,
+  "ringWays": 12,
+  "largestBestSquare": 6,
+  "badgePx": [
+   23.5,
+   31.7
+  ],
+  "badgeStepPx": [
+   24,
+   -2.5
+  ],
+  "squarePx": {
+   "GoronCity": 42
+  },
+  "squares": {
+   "GoronCity_Adult": {
+    "at": "@GoronCity_Adult:Obj_TBox_A_01:3",
+    "by": [
+     7.153349,
+     -5.739573
+    ]
+   },
+   "GoronCity_Child": {
+    "at": "@GoronCity_Child:Obj_TBox_A_01:3",
+    "by": [
+     7.153349,
+     -5.739573
+    ]
+   },
+   "KokiriForest_Adult": {
+    "at": "@KokiriForest_Adult:Obj_TBox_A_01:1",
+    "by": [
+     80.483273,
+     -20.494553
+    ]
+   },
+   "KokiriForest_Child": {
+    "at": "@KokiriForest_Child:Obj_TBox_A_01:1",
+    "by": [
+     80.483273,
+     -20.494553
+    ]
+   }
+  },
+  "bossIconAwayPx": 29.0,
+  "containerBesideBossPx": [
+   36.0,
+   -2.0
+  ],
+  "areaMargin": 15.0,
+  "areaExtra": {
+   "LonLonRanch": [
+    0,
+    0,
+    0,
+    12
+   ]
+  },
+  "offPage": 20.0,
+  "warpAnchorNear": 100.0,
+  "anchored": [
+   "warp",
+   "song",
+   "gift"
+  ],
+  "split": {
+   "HyruleField": [
+    "LakeHylia",
+    "LonLonRanch"
+   ]
+  },
+  "grouped": [
+   "bean",
+   "chest",
+   "cow",
+   "gossip",
+   "heart",
+   "scrub",
+   "silver",
+   "skull",
+   "thought"
+  ],
+  "atGameSpot": [
+   "container",
+   "heart",
+   "skull"
+  ],
+  "placeKinds": [
+   "grotto",
+   "place",
+   "warp"
+  ],
+  "tallied": [
+   "skull",
+   "heart",
+   "thought"
+  ],
+  "soldNear": 0.5
+ }
+}

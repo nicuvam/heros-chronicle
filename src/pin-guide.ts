@@ -1,19 +1,20 @@
 import type { Age, GameState } from "longshot";
 import { project } from "longshot/ui";
 import { cached } from "./cached.ts";
-import { ARROW_SHEET, entryPlace, entryRecord, floorAt, levelKey, levelName, PAGES, type Rec, whenData } from
-  "./data.ts";
+import { ARROW_SHEET, floorAt, levelKey, levelName, PAGES, row as rowOf, type Row, whenData } from "./data.ts";
 import { describe } from "./describe.ts";
 import { hudSize } from "./hud.ts";
 import type { Picture } from "./pictures.tsx";
 import { pageOn } from "./map-screens.ts";
 import { onPins, type Pin } from "./pins.ts";
-import { regionName, textOrEmpty } from "./texts.ts";
+import { areaNameOf } from "./names.ts";
+import { textOrEmpty } from "./texts.ts";
+import { spotOf } from "./things.ts";
 
 type Position = { x: number; y: number; z: number };
 export type Guide = { arrow: number; words: string; showsArea: boolean; distance: number; floorDelta: number };
 export type Info = Picture & { key: string; page: string; title: string; world: number[] | null; level: string;
-  rec?: Rec; arriveWithin: number; away: Guide };
+  row?: Row; arriveWithin: number; away: Guide };
 type LevelForm = { ours: string; base: string; age: Age | null };
 
 const DIRECTIONS = ARROW_SHEET.directions;
@@ -39,27 +40,27 @@ let linkPage = "", linkPageAt = -PAGE_CHECK_FRAMES;
 export const hasHeight = (world: number[]) => !Number.isNaN(world[1]);
 const ageless = (level: string) => levelKey(level).replace(/_(child|adult)$/, "");
 
-function levelOf(p: Pin, rec: Rec | undefined): string {
+function levelOf(p: Pin, row: Row | undefined): string {
   const pageLevel = PAGES[p.page]?.lv;
-  if (rec?.spots?.[p.page])
+  if (row?.spots?.[p.page])
     return pageLevel ?? p.page;
-  const sameLevelAsPage = !!pageLevel && ageless(pageLevel) === ageless(rec?.lv ?? "");
-  return rec?.lv && !sameLevelAsPage ? rec.lv : pageLevel ?? rec?.lv ?? p.page;
+  const sameLevelAsPage = !!pageLevel && ageless(pageLevel) === ageless(row?.lv ?? "");
+  return row?.lv && !sameLevelAsPage ? row.lv : pageLevel ?? row?.lv ?? p.page;
 }
 
 export const hasInfo = (p: Pin) => info.has(p.key);
 
 export function infoOf(p: Pin): Info {
   return cached(info, p.key, () => {
-    const first = describe(p.entry, p.page)[0];
-    const rec = entryRecord(p.entry);
-    const xz = entryPlace(p.page, p.entry);
-    const here = rec?.spots?.[p.page];
-    const world = here ?? rec?.w ?? (xz ? [xz[0], NaN, xz[1]] : null);
+    const first = describe(p.row, p.page)[0];
+    const row = rowOf(p.row);
+    const xz = spotOf(p.page, p.row)?.xz;
+    const here = row?.spots?.[p.page];
+    const world = here ?? row?.w ?? (xz ? [xz[0], NaN, xz[1]] : null);
     return { key: p.key, page: p.page, title: first?.text ?? "?", pic: first?.pic, icon: first?.icon, img: first?.img,
-      map: first?.map, world, level: levelOf(p, rec), rec,
-      arriveWithin: here || rec?.w ? ARRIVE_AT_SPOT_M : ARRIVE_AT_PLACE_M,
-      away: { ...NO_GUIDE, words: regionName(p.page), showsArea: true } };
+      map: first?.map, world, level: levelOf(p, row), row,
+      arriveWithin: here || row?.w ? ARRIVE_AT_SPOT_M : ARRIVE_AT_PLACE_M,
+      away: { ...NO_GUIDE, words: areaNameOf(p.page), showsArea: true } };
   });
 }
 

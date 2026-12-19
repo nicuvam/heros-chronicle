@@ -1,0 +1,2622 @@
+{
+ "rows": {
+  "skulltula.bottom_of_the_well.west_inner_room": {
+   "age": 1
+  },
+  "skulltula.bottom_of_the_well.east_inner_room": {
+   "age": 1
+  },
+  "skulltula.bottom_of_the_well.like_like_cage": {
+   "age": 1
+  },
+  "skulltula.death_mountain_crater.bug_patch": {
+   "age": 1
+  },
+  "skulltula.death_mountain_crater.in_a_crate": {
+   "age": 1
+  },
+  "skulltula.death_mountain_trail.near_kakariko": {
+   "age": 3
+  },
+  "skulltula.death_mountain_trail.boulder_above_dodongo_cavern": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.death_mountain_trail.falling_rocks_path": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.death_mountain_trail.bug_patch": {
+   "age": 1
+  },
+  "skulltula.desert_colossus.wall_near_the_temple_entrance_under_the_birds": {
+   "age": 3,
+   "night": 1
+  },
+  "skulltula.desert_colossus.rock_reached_by_the_magic_bean": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.desert_colossus.bug_patch": {
+   "age": 1
+  },
+  "skulltula.dodongo_cavern.back_room": {
+   "age": 1
+  },
+  "skulltula.dodongo_cavern.side_room_near_the_lower_lizalfos": {
+   "age": 1
+  },
+  "skulltula.dodongo_cavern.scarecrow": {
+   "age": 2
+  },
+  "skulltula.dodongo_cavern.two_dodongo_room_upper_floor": {
+   "age": 1
+  },
+  "skulltula.dodongo_cavern.vines_above_the_staircase": {
+   "age": 1
+  },
+  "skulltula.fire_temple.boss_key_loop": {
+   "age": 2
+  },
+  "skulltula.fire_temple.song_of_time_room": {
+   "age": 2
+  },
+  "skulltula.fire_temple.boulder_maze": {
+   "age": 2
+  },
+  "skulltula.fire_temple.up_high_via_the_scarecrow": {
+   "age": 2
+  },
+  "skulltula.fire_temple.scarecrow_climb": {
+   "age": 2
+  },
+  "skulltula.forest_temple.basement": {
+   "age": 2
+  },
+  "skulltula.forest_temple.ground_level_island_courtyard": {
+   "age": 2
+  },
+  "skulltula.forest_temple.hall": {
+   "age": 2
+  },
+  "skulltula.forest_temple.raised_island_courtyard": {
+   "age": 2
+  },
+  "skulltula.forest_temple.first_room": {
+   "age": 2
+  },
+  "skulltula.ganon_castle.in_front_of_ganondorfs_castle": {
+   "age": 2
+  },
+  "skulltula.gerudo_fortress.shooting_gallery": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.gerudo_fortress.rock_wall_east_of_the_fortress": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.gerudo_valley.behind_the_tent": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.gerudo_valley.great_stone_arch": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.gerudo_valley.bug_patch_under_the_bridge": {
+   "age": 1
+  },
+  "skulltula.gerudo_valley.small_bridge": {
+   "age": 1,
+   "night": 1
+  },
+  "skulltula.goron_city.central_platform": {
+   "age": 2
+  },
+  "skulltula.goron_city.boulder_maze": {
+   "age": 1
+  },
+  "skulltula.graveyard.wall_behind_dampes_hut": {
+   "age": 1,
+   "night": 1
+  },
+  "skulltula.graveyard.bug_patch": {
+   "age": 1
+  },
+  "skulltula.hounted_wasteland.small_building_in_the_desert": {
+   "age": 2
+  },
+  "skulltula.hyrule_castle.song_of_storms_grotto": {
+   "age": 1
+  },
+  "skulltula.hyrule_castle.in_a_tree": {
+   "age": 1
+  },
+  "skulltula.hyrule_field.bomb_grotto_between_the_trees": {
+   "age": 3
+  },
+  "skulltula.hyrule_field.southeast_marsh_grotto": {
+   "age": 2
+  },
+  "skulltula.hyrule_field.tree_southeast_of_lon_lon_ranch": {
+   "age": 3
+  },
+  "skulltula.ice_cavern.spinning_scythe_room": {
+   "age": 2
+  },
+  "skulltula.ice_cavern.compass_room": {
+   "age": 2
+  },
+  "skulltula.ice_cavern.pushable_block_room": {
+   "age": 2
+  },
+  "skulltula.inside_jabu_jabu_belly.water_switch_room": {
+   "age": 1
+  },
+  "skulltula.inside_jabu_jabu_belly.hall_basement_upper": {
+   "age": 1
+  },
+  "skulltula.inside_jabu_jabu_belly.hall_basement_lower": {
+   "age": 1
+  },
+  "skulltula.inside_jabu_jabu_belly.near_the_boss": {
+   "age": 1
+  },
+  "skulltula.inside_the_deku_tree.basement_grate": {
+   "age": 1
+  },
+  "skulltula.inside_the_deku_tree.vines_behind_the_web_gohma_larva_room": {
+   "age": 1
+  },
+  "skulltula.inside_the_deku_tree.basement_vines": {
+   "age": 1
+  },
+  "skulltula.inside_the_deku_tree.compass_room": {
+   "age": 1
+  },
+  "skulltula.kakariko_village.above_impas_house": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.kakariko_village.house_under_construction": {
+   "age": 1,
+   "night": 1
+  },
+  "skulltula.kakariko_village.skulltula_house": {
+   "age": 1,
+   "night": 1
+  },
+  "skulltula.kakariko_village.in_a_tree": {
+   "age": 1,
+   "night": 1
+  },
+  "skulltula.kakariko_village.house_wall_near_the_death_mountain_gate": {
+   "age": 1,
+   "night": 1
+  },
+  "skulltula.kakariko_village.watchtower": {
+   "age": 1,
+   "night": 1
+  },
+  "skulltula.kokiri_forest.twins_house": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.kokiri_forest.bug_patch": {
+   "age": 1
+  },
+  "skulltula.kokiri_forest.know_it_all_brothers_house": {
+   "age": 1,
+   "night": 1
+  },
+  "skulltula.lake_hylia.crate_at_the_bottom_of_the_lab_pool": {
+   "age": 2
+  },
+  "skulltula.lake_hylia.pipe_on_the_southwest_islet_of_the_lake": {
+   "age": 1
+  },
+  "skulltula.lake_hylia.tree_on_lake_hylias_central_island": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.lake_hylia.lab_bug_patch_lake_hylia": {
+   "age": 1
+  },
+  "skulltula.lake_hylia.lab_back_wall_lake_hylia": {
+   "age": 1,
+   "night": 1
+  },
+  "skulltula.lon_lon_ranch.tree_next_to_the_super_cuccos_building_lon_lon": {
+   "age": 1
+  },
+  "skulltula.lon_lon_ranch.southwest_ruins_lon_lon": {
+   "age": 3,
+   "night": 1
+  },
+  "skulltula.lon_lon_ranch.talons_house_window_lon_lon": {
+   "age": 1,
+   "night": 1
+  },
+  "skulltula.lost_wood.bean_platform_near_the_theater": {
+   "age": 1,
+   "night": 1
+  },
+  "skulltula.lost_wood.bug_patch_near_the_bridge": {
+   "age": 1
+  },
+  "skulltula.lost_wood.bug_patch_near_the_theater": {
+   "age": 1
+  },
+  "skull.lost_wood.group_1": {
+   "age": 1
+  },
+  "skulltula.market.guard_house": {
+   "age": 1
+  },
+  "skulltula.sacred_forest_meadow.wall_above_the_maze": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.shadow_temple.three_giant_pots": {
+   "age": 2
+  },
+  "skulltula.shadow_temple.near_the_ship": {
+   "age": 2
+  },
+  "skulltula.shadow_temple.fan_corridor": {
+   "age": 2
+  },
+  "skulltula.shadow_temple.falling_spikes_room": {
+   "age": 2
+  },
+  "skulltula.shadow_temple.like_like_room": {
+   "age": 2
+  },
+  "skulltula.spirit_temple.boulder_room": {
+   "age": 2
+  },
+  "skulltula.spirit_temple.grating": {
+   "age": 1
+  },
+  "skulltula.spirit_temple.sun_room_floor": {
+   "age": 3
+  },
+  "skulltula.spirit_temple.hall": {
+   "age": 2
+  },
+  "skulltula.spirit_temple.corridor_after_the_sun_block_room": {
+   "age": 3
+  },
+  "skulltula.water_temple.behind_the_grate": {
+   "age": 2
+  },
+  "skulltula.water_temple.near_the_boss_key_chest": {
+   "age": 2
+  },
+  "skulltula.water_temple.blue_room_bombable_wall": {
+   "age": 2
+  },
+  "skulltula.water_temple.river": {
+   "age": 2
+  },
+  "skulltula.water_temple.central_pillar": {
+   "age": 2
+  },
+  "skulltula.zora_domain.frozen_waterfall": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.zora_fountain.hidden_grotto": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.zora_fountain.above_the_trunk": {
+   "age": 1,
+   "night": 1
+  },
+  "skulltula.zora_fountain.in_a_tree": {
+   "age": 1
+  },
+  "skulltula.zora_river.near_the_high_grottos": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.zora_river.above_the_bridge": {
+   "age": 2,
+   "night": 1
+  },
+  "skulltula.zora_river.bug_patch_near_the_bean_seller": {
+   "age": 1
+  },
+  "skulltula.zora_river.behind_the_rocks_at_the_rivers_end": {
+   "age": 1,
+   "night": 1
+  },
+  "heart.death_mountain_crater.crater_grate_alcove": {
+   "age": 3
+  },
+  "heart.death_mountain_crater.on_the_volcano": {
+   "age": 2
+  },
+  "heart.death_mountain_crater.crater_business_scrub": {
+   "age": 1
+  },
+  "heart.death_mountain_trail.above_dodongo_cavern": {
+   "age": 2
+  },
+  "heart.desert_colossus.on_the_arch": {
+   "age": 2
+  },
+  "heart.gerudo_fortress.horseback_archery": {
+   "age": 2
+  },
+  "heart.gerudo_fortress.fortress_rooftop_chest": {
+   "age": 2
+  },
+  "heart.gerudo_valley.waterfall": {
+   "age": 3
+  },
+  "heart.gerudo_valley.cliff_chest": {
+   "age": 3
+  },
+  "heart.goron_city.spinning_pot": {
+   "age": 1
+  },
+  "heart.graveyard.dampes_race": {
+   "age": 2
+  },
+  "heart.graveyard.heart_piece_grave_chest": {
+   "age": 3
+  },
+  "heart.graveyard.ledge_above_the_bean_soil": {
+   "age": 2
+  },
+  "heart.graveyard.dampes_grave_visit": {
+   "age": 1,
+   "night": 1
+  },
+  "heart.hyrule_field.chest_under_the_rock_arch": {
+   "age": 1
+  },
+  "heart.hyrule_field.field_business_scrub": {
+   "age": 1
+  },
+  "heart.kakariko_village.skulltula_house": {
+   "age": 3
+  },
+  "heart.kakariko_village.man_on_the_roof": {
+   "age": 3
+  },
+  "heart.kakariko_village.impas_house": {
+   "age": 3
+  },
+  "heart.kakariko_village.windmill": {
+   "age": 3
+  },
+  "heart.lake_hylia.lab_diving_test": {
+   "age": 3
+  },
+  "heart.lake_hylia.on_the_lab_roof": {
+   "age": 2
+  },
+  "heart.lake_hylia.fishing_pond": {
+   "age": 1
+  },
+  "heart.lon_lon_ranch.in_the_silo": {
+   "age": 1
+  },
+  "heart.lost_wood.skull_kids_ocarina_game": {
+   "age": 1
+  },
+  "heart.lost_wood.skull_kids_gift": {
+   "age": 1
+  },
+  "heart.market.richard_the_lost_dog": {
+   "age": 1,
+   "night": 1
+  },
+  "heart.market.bombchu_bowling": {
+   "age": 1
+  },
+  "heart.market.treasure_chest_game": {
+   "age": 1,
+   "night": 1
+  },
+  "heart.zora_domain.zora_domain_chest": {
+   "age": 1
+  },
+  "heart.zora_fountain.bottom_of_zora_fountain": {
+   "age": 2
+  },
+  "heart.zora_fountain.on_an_iceberg": {
+   "age": 2
+  },
+  "heart.zora_river.near_the_open_grotto": {
+   "age": 3
+  },
+  "heart.zora_river.near_zora_domain": {
+   "age": 3
+  },
+  "heart.zora_river.frogs_in_the_rain": {
+   "age": 1
+  },
+  "heart.zora_river.frogs_the_six_song_chorus": {
+   "age": 1
+  },
+  "place.death_mountain_crater.great_fairy_of_wisdom": {
+   "age": 1,
+   "cat": "fairy",
+   "found": "HavePlayedEvent.Dm_FairyFountain_Wisdom"
+  },
+  "place.death_mountain_trail.great_fairy_of_din": {
+   "age": 1,
+   "cat": "fairy",
+   "found": "HavePlayedEvent.Dm_FairyFountain_Din"
+  },
+  "place.desert_colossus.great_fairy_of_nayru": {
+   "age": 1,
+   "cat": "fairy",
+   "found": "HavePlayedEvent.Dm_FairyFountain_Nayru"
+  },
+  "place.ganon_castle.great_fairy_of_courage": {
+   "age": 2,
+   "cat": "fairy",
+   "found": "HavePlayedEvent.Dm_FairyFountain_Courage"
+  },
+  "place.gerudo_fortress.gerudo_proving_grounds": {
+   "age": 2,
+   "cat": "minigame",
+   "found": "GerudoTrainingGround_MapIcon_Flag"
+  },
+  "place.gerudo_fortress.horseback_archery": {
+   "age": 2,
+   "cat": "minigame",
+   "found": "MiniGame_HorsebackArchery_MapIcon_Flag"
+  },
+  "place.gerudo_valley.running_man": {
+   "age": 2,
+   "cat": "minigame",
+   "found": "HaveTalked_Special.Npc_Hylia_RunningMan_Adult_Talk_Event4"
+  },
+  "place.goron_city.goron_shop": {
+   "age": 1,
+   "cat": "shop",
+   "found": "HaveTalked.Npc_Goron_011_Shop_Child",
+   "shop": [
+    {
+     "pages": [
+      "GoronCity_Adult"
+     ],
+     "keeper": "@GoronCity_Adult:Npc_Goron_011_Shop_Adult",
+     "soldOut": []
+    },
+    {
+     "pages": [
+      "GoronCity_Child"
+     ],
+     "keeper": "@GoronCity_Child:Npc_Goron_011_Shop_Child",
+     "soldOut": []
+    }
+   ]
+  },
+  "place.graveyard.dampes_race": {
+   "age": 2,
+   "cat": "minigame",
+   "found": "UnderTheGrave_MinigameIconON"
+  },
+  "place.graveyard.grave_digging_tour": {
+   "age": 1,
+   "cat": "minigame",
+   "found": "MiniGame_DiggingHole_MinigameIconOn"
+  },
+  "place.hyrule_castle.great_fairy_of_power": {
+   "age": 1,
+   "cat": "fairy",
+   "found": "HavePlayedEvent.Dm_FairyFountain_Power"
+  },
+  "place.kakariko_village.kakariko_shooting_gallery": {
+   "age": 2,
+   "cat": "minigame",
+   "found": "KakarikoVillage_MiniGame_HitTarget_FirstTalk"
+  },
+  "place.kakariko_village.grannys_potion_shop": {
+   "age": 2,
+   "cat": "shop",
+   "found": "KakarikoVillage_ObabaShop_FirstTalk",
+   "shop": [
+    {
+     "pages": [
+      "KakarikoVillage_Adult",
+      "KakarikoVillage_Adult_Alternative"
+     ],
+     "stock": [
+      "Item_Bottle_BluePotion"
+     ]
+    }
+   ]
+  },
+  "place.kakariko_village.kakariko_bazaar": {
+   "age": 2,
+   "cat": "shop",
+   "found": "KakarikoVillage_NandemoShop_FirstTalk",
+   "shop": [
+    {
+     "pages": [
+      "KakarikoVillage_Adult",
+      "KakarikoVillage_Adult_Alternative"
+     ],
+     "keeper": "@KakarikoVillage_Adult:Npc_Hylia_018_Shop_Adult",
+     "soldOut": []
+    }
+   ]
+  },
+  "place.kakariko_village.kakariko_potion_shop": {
+   "age": 2,
+   "cat": "shop",
+   "found": "KakarikoVillage_DrugStore_FirstTalk",
+   "shop": [
+    {
+     "pages": [
+      "KakarikoVillage_Adult",
+      "KakarikoVillage_Adult_Alternative"
+     ],
+     "keeper": "@KakarikoVillage_Adult:Npc_Hylia_020_Shop_Adult",
+     "soldOut": []
+    }
+   ]
+  },
+  "place.kakariko_village.house_of_skulltula": {
+   "age": 1,
+   "cat": "other",
+   "found": "GatheringTokenGold_FirstTalk"
+  },
+  "place.kokiri_forest.kokiri_shop": {
+   "age": 1,
+   "cat": "shop",
+   "found": "HaveTalked.Npc_Kokiri_001_Shop_Child",
+   "shop": [
+    {
+     "pages": [
+      "KokiriForest_Adult"
+     ],
+     "keeper": "@KokiriForest_Adult:Npc_Kokiri_001_Shop_Adult",
+     "soldOut": []
+    },
+    {
+     "pages": [
+      "KokiriForest_Child"
+     ],
+     "when": "Meet_DekuTree_IsAfter_Step02_Exp",
+     "not": false,
+     "exp": true,
+     "keeper": "@KokiriForest_Child:Npc_Kokiri_001_Shop_Child",
+     "soldOut": []
+    },
+    {
+     "pages": [
+      "KokiriForest_Child"
+     ],
+     "when": "Meet_DekuTree_IsAfter_Step02_Exp",
+     "not": true,
+     "exp": true,
+     "keeper": "@KokiriForest_Child:Npc_Kokiri_001_Shop_Child_ShortStock",
+     "soldOut": [
+      "@KokiriForest_Child:Shop_Board_SoldOut:7",
+      "@KokiriForest_Child:Shop_Board_SoldOut:6",
+      "@KokiriForest_Child:Shop_Board_SoldOut:4",
+      "@KokiriForest_Child:Shop_Board_SoldOut:5",
+      "@KokiriForest_Child:Shop_Board_SoldOut:1"
+     ]
+    }
+   ]
+  },
+  "place.lake_hylia.fishing_pond": {
+   "age": 1,
+   "cat": "minigame",
+   "found": "HaveTalked.Npc_Hylia_Fishman_001_Child"
+  },
+  "place.lon_lon_ranch.horse_race": {
+   "age": 2,
+   "cat": "minigame",
+   "found": "MiniGame_Unlock_HorseRace"
+  },
+  "place.lon_lon_ranch.super_cucco_game": {
+   "age": 1,
+   "cat": "minigame",
+   "found": "MiniGame_Unlock_FindOutCucco"
+  },
+  "place.lost_wood.forest_stage": {
+   "age": 1,
+   "cat": "other",
+   "found": "LostWood_ScrubForestStage_SurfaceFairPlayed"
+  },
+  "place.lost_wood.skull_kid": {
+   "age": 1,
+   "cat": "other",
+   "found": "Npc_SkullKid_Child_02_Talked"
+  },
+  "place.market.ghost_shop": {
+   "age": 2,
+   "cat": "shop",
+   "found": "HaveTalked_Special.Npc_Hylia_048_BottleShop_Talk_Event5"
+  },
+  "place.market.happy_mask_shop": {
+   "age": 1,
+   "cat": "shop",
+   "found": "Market_HappyMaskShop_FirstTalk",
+   "shop": [
+    {
+     "pages": [
+      "Market_Child"
+     ],
+     "when": "Npc_Hylia_Soldier_003_GateOpen",
+     "not": false,
+     "exp": false,
+     "keeper": "@Market_Child:Npc_Hylia_023_Shop_Child",
+     "soldOut": []
+    }
+   ]
+  },
+  "place.market.potion_shop": {
+   "age": 1,
+   "cat": "shop",
+   "found": "Market_DrugStore_FirstTalk",
+   "shop": [
+    {
+     "pages": [
+      "Market_Child"
+     ],
+     "keeper": "@Market_Child:Npc_Hylia_020_Shop_Child",
+     "soldOut": []
+    }
+   ]
+  },
+  "place.market.treasure_chest_game": {
+   "age": 1,
+   "cat": "minigame",
+   "found": "Market_MiniGame_ChoiceTreasure_FirstTalk"
+  },
+  "place.market.shooting_gallery": {
+   "age": 1,
+   "cat": "minigame",
+   "found": "Market_MiniGame_HitTarget_FirstTalk"
+  },
+  "place.market.bazaar": {
+   "age": 1,
+   "cat": "shop",
+   "found": "Market_NandemoShop_FirstTalk",
+   "shop": [
+    {
+     "pages": [
+      "Market_Child"
+     ],
+     "keeper": "@Market_Child:Npc_Hylia_018_Shop_Child",
+     "soldOut": []
+    }
+   ]
+  },
+  "place.market.bombchu_bowling_alley": {
+   "age": 1,
+   "cat": "minigame",
+   "found": "Market_MiniGame_BombchuBowling_FirstTalk"
+  },
+  "place.market.bombchu_shop": {
+   "age": 1,
+   "cat": "shop",
+   "found": "Market_BombchuShop_FirstTalk",
+   "shop": [
+    {
+     "pages": [
+      "Market_Child"
+     ],
+     "when": "Get_StoneOfFire_IsCompleted_Exp",
+     "not": false,
+     "exp": true,
+     "keeper": "@Market_Child:Npc_Hylia_021_Shop_Child",
+     "soldOut": []
+    }
+   ]
+  },
+  "place.zora_domain.zora_shop": {
+   "age": 1,
+   "cat": "shop",
+   "found": "HaveTalked.Npc_Zora_011_Shop_Child",
+   "shop": [
+    {
+     "pages": [
+      "ZoraDomain_Adult",
+      "ZoraDomain_Adult_Alternative"
+     ],
+     "keeper": "@ZoraDomain_Adult:Npc_Zora_011_Shop_Adult",
+     "soldOut": []
+    },
+    {
+     "pages": [
+      "ZoraDomain_Child"
+     ],
+     "keeper": "@ZoraDomain_Child:Npc_Zora_011_Shop_Child",
+     "soldOut": []
+    }
+   ]
+  },
+  "place.zora_domain.diving_game": {
+   "age": 1,
+   "cat": "minigame",
+   "found": "MiniGame_Diving_Mapicon"
+  },
+  "place.zora_fountain.great_fairy_of_farore": {
+   "age": 1,
+   "cat": "fairy",
+   "found": "HavePlayedEvent.Dm_FairyFountain_Frore"
+  },
+  "place.zora_river.bean_seller": {
+   "age": 1,
+   "cat": "shop",
+   "found": "MagicBean_Talked"
+  },
+  "place.zora_river.gossip_quest_rumor_65_frogs": {
+   "age": 1,
+   "cat": "other",
+   "found": "HaveTalked_Animal_Frog_Blue"
+  },
+  "chest.bottom_of_the_well.map_chest": {
+   "age": 1
+  },
+  "chest.bottom_of_the_well.lenses_of_truth_chest": {
+   "age": 1
+  },
+  "chest.bottom_of_the_well.chest_down_below_front_center": {
+   "age": 1
+  },
+  "chest.bottom_of_the_well.underwater_chest_front": {
+   "age": 1
+  },
+  "chest.bottom_of_the_well.chest_behind_a_false_wall_bottom_right": {
+   "age": 1
+  },
+  "chest.bottom_of_the_well.chest_behind_a_false_wall_front_left": {
+   "age": 1
+  },
+  "chest.bottom_of_the_well.fire_keese_chest": {
+   "age": 1
+  },
+  "chest.bottom_of_the_well.central_skulltula_chest": {
+   "age": 1
+  },
+  "chest.bottom_of_the_well.chest_behind_a_false_wall_back_left": {
+   "age": 1
+  },
+  "chest.bottom_of_the_well.compass_chest": {
+   "age": 1
+  },
+  "chest.bottom_of_the_well.chest_before_dead_hand": {
+   "age": 1
+  },
+  "chest.bottom_of_the_well.invisible_chest": {
+   "age": 1
+  },
+  "chest.death_mountain_crater.dinolfos_grotto_chest": {
+   "age": 1
+  },
+  "chest.death_mountain_crater.upper_grotto_chest": {
+   "age": 1
+  },
+  "chest.death_mountain_trail.mountain_trail_chest": {
+   "age": 1
+  },
+  "chest.desert_colossus.grotto_chest": {
+   "age": 1
+  },
+  "chest.desert_colossus.silver_gauntlets_chest": {
+   "age": 1
+  },
+  "chest.desert_colossus.mirror_shield_chest": {
+   "age": 1
+  },
+  "chest.dodongo_cavern.hall_alcove_chest": {
+   "age": 1
+  },
+  "chest.dodongo_cavern.map_chest": {
+   "age": 1
+  },
+  "chest.dodongo_cavern.lower_lizalfos_chest": {
+   "age": 1
+  },
+  "chest.dodongo_cavern.compass_chest": {
+   "age": 1
+  },
+  "chest.dodongo_cavern.bomb_flower_platform_chest": {
+   "age": 1
+  },
+  "chest.dodongo_cavern.end_of_bridge_chest": {
+   "age": 1
+  },
+  "chest.dodongo_cavern.upper_lizalfos_chest": {
+   "age": 1
+  },
+  "chest.dodongo_cavern.bomb_bag_chest": {
+   "age": 1
+  },
+  "chest.dodongo_cavern.staircase_niche_chest": {
+   "age": 1
+  },
+  "chest.fire_temple.boss_key_chest": {
+   "age": 2
+  },
+  "chest.fire_temple.flare_dancer_chest": {
+   "age": 2
+  },
+  "chest.fire_temple.chest_near_the_boss": {
+   "age": 2
+  },
+  "chest.fire_temple.big_lava_room_chest_behind_the_cracked_wall": {
+   "age": 2
+  },
+  "chest.fire_temple.big_lava_room_chest_open_lower_door": {
+   "age": 2
+  },
+  "chest.fire_temple.boulder_maze_shortcut_chest": {
+   "age": 2
+  },
+  "chest.fire_temple.highest_goron_chest": {
+   "age": 2
+  },
+  "chest.fire_temple.flame_wall_room_chest": {
+   "age": 2
+  },
+  "chest.fire_temple.boulder_maze_side_room_chest": {
+   "age": 2
+  },
+  "chest.fire_temple.compass_chest_red_room": {
+   "age": 2
+  },
+  "chest.fire_temple.boulder_maze_lower_chest": {
+   "age": 2
+  },
+  "chest.fire_temple.boulder_maze_upper_chest": {
+   "age": 2
+  },
+  "chest.fire_temple.purple_rupee_chest_on_the_three_chest_ledge": {
+   "age": 2
+  },
+  "chest.fire_temple.red_rupee_chest_on_the_three_chest_ledge_away_from_the_pillar": {
+   "age": 2
+  },
+  "chest.fire_temple.red_rupee_chest_on_the_three_chest_ledge_by_the_pillar": {
+   "age": 2
+  },
+  "chest.fire_temple.megaton_hammer_chest": {
+   "age": 2
+  },
+  "chest.forest_temple.basement_chest": {
+   "age": 2
+  },
+  "chest.forest_temple.well_chest": {
+   "age": 2
+  },
+  "chest.forest_temple.raised_island_courtyard_chest": {
+   "age": 2
+  },
+  "chest.forest_temple.falling_ceiling_room_chest": {
+   "age": 2
+  },
+  "chest.forest_temple.first_stalfos_chest": {
+   "age": 2
+  },
+  "chest.forest_temple.floormaster_chest": {
+   "age": 2
+  },
+  "chest.forest_temple.fairy_bow_chest": {
+   "age": 2
+  },
+  "chest.forest_temple.red_poe_chest": {
+   "age": 2
+  },
+  "chest.forest_temple.blue_poe_chest": {
+   "age": 2
+  },
+  "chest.forest_temple.eye_switch_chest": {
+   "age": 2
+  },
+  "chest.forest_temple.first_room_chest": {
+   "age": 2
+  },
+  "chest.forest_temple.boss_key_chest": {
+   "age": 2
+  },
+  "chest.gerudo_fortress.grotto_chest": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.maze_path_final_chest": {
+   "age": 2
+  },
+  "chest.gerudo_valley.song_of_storms_grotto_visible_chest": {
+   "age": 1
+  },
+  "chest.gerudo_valley.song_of_storms_grotto_invisible_chest_adult": {
+   "age": 3
+  },
+  "chest.gerudo_valley.octorok_grotto_chest": {
+   "age": 1
+  },
+  "chest.gerudo_valley.gerudo_valley_chest": {
+   "age": 2
+  },
+  "chest.goron_city.goron_city_grotto_chest_2": {
+   "age": 1
+  },
+  "chest.goron_city.maze_left_chest": {
+   "age": 1
+  },
+  "chest.goron_city.maze_center_side_chest": {
+   "age": 1
+  },
+  "chest.goron_city.maze_center_chest": {
+   "age": 1
+  },
+  "chest.goron_city.maze_right_chest": {
+   "age": 1
+  },
+  "chest.graveyard.shield_grave_chest": {
+   "age": 1
+  },
+  "chest.graveyard.hookshot_chest": {
+   "age": 2
+  },
+  "chest.hounted_wasteland.haunted_wasteland_chest": {
+   "age": 1
+  },
+  "chest.hyrule_field.redead_grotto_chest": {
+   "age": 1
+  },
+  "chest.hyrule_field.north_poe_chest": {
+   "age": 2
+  },
+  "chest.hyrule_field.south_poe_chest": {
+   "age": 2
+  },
+  "chest.ice_cavern.compass_chest": {
+   "age": 2
+  },
+  "chest.ice_cavern.block_ledge_chest": {
+   "age": 2
+  },
+  "chest.ice_cavern.iron_boots_chest": {
+   "age": 2
+  },
+  "chest.ice_cavern.map_chest": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.shadow_trial_golden_gauntlets_chest": {
+   "age": 2
+  },
+  "chest.inside_jabu_jabu_belly.map_chest": {
+   "age": 1
+  },
+  "chest.inside_jabu_jabu_belly.pot_island_chest": {
+   "age": 1
+  },
+  "chest.inside_jabu_jabu_belly.compass_chest": {
+   "age": 1
+  },
+  "chest.inside_jabu_jabu_belly.boomerang_chest": {
+   "age": 1
+  },
+  "chest.inside_the_deku_tree.basement_chest": {
+   "age": 1
+  },
+  "chest.inside_the_deku_tree.map_chest": {
+   "age": 1
+  },
+  "chest.inside_the_deku_tree.fairy_slingshot_chest": {
+   "age": 1
+  },
+  "chest.inside_the_deku_tree.slingshot_room_side_chest": {
+   "age": 1
+  },
+  "chest.inside_the_deku_tree.compass_chest": {
+   "age": 1
+  },
+  "chest.inside_the_deku_tree.compass_room_side_chest": {
+   "age": 1
+  },
+  "chest.kakariko_village.open_grotto_chest": {
+   "age": 1
+  },
+  "chest.kakariko_village.kakariko_windmill_top_chest": {
+   "age": 2
+  },
+  "chest.kokiri_forest.song_of_storms_grotto_chest": {
+   "age": 1
+  },
+  "chest.lost_wood.bridge_chest": {
+   "age": 2,
+   "where": "kokiriBridge",
+   "marks": [
+    "LostWood_Adult"
+   ]
+  },
+  "chest.kokiri_forest.midos_chest_bottom_left": {
+   "age": 1
+  },
+  "chest.kokiri_forest.midos_chest_bottom_right": {
+   "age": 1
+  },
+  "chest.kokiri_forest.midos_chest_top_right": {
+   "age": 1
+  },
+  "chest.kokiri_forest.midos_chest_top_left": {
+   "age": 1
+  },
+  "chest.kokiri_forest.kokiri_sword_chest": {
+   "age": 1
+  },
+  "chest.lake_hylia.grotto_chest": {
+   "age": 1
+  },
+  "chest.hyrule_field.southwest_poe_chest": {
+   "age": 2
+  },
+  "chest.lon_lon_ranch.tower_chest": {
+   "age": 1
+  },
+  "chest.sacred_forest_meadow.wolfos_grotto_chest": {
+   "age": 1
+  },
+  "chest.sacred_forest_meadow.song_of_time_grotto_chest": {
+   "age": 1
+  },
+  "chest.shadow_temple.spiked_walls_room_left_chest": {
+   "age": 2
+  },
+  "chest.shadow_temple.invisible_floormaster_chest": {
+   "age": 2
+  },
+  "chest.shadow_temple.boss_key_chest": {
+   "age": 2
+  },
+  "chest.shadow_temple.wind_hint_chest": {
+   "age": 2
+  },
+  "chest.shadow_temple.chest_guarded_by_enemies_after_the_wind": {
+   "age": 2
+  },
+  "chest.shadow_temple.hidden_chest_after_the_wind": {
+   "age": 2
+  },
+  "chest.shadow_temple.falling_spikes_room_lower_chest": {
+   "age": 2
+  },
+  "chest.shadow_temple.invisible_blades_room_visible_chest": {
+   "age": 2
+  },
+  "chest.shadow_temple.invisible_blades_room_invisible_chest": {
+   "age": 2
+  },
+  "chest.shadow_temple.falling_spikes_room_upper_chest": {
+   "age": 2
+  },
+  "chest.shadow_temple.first_silver_rupees_chest": {
+   "age": 2
+  },
+  "chest.shadow_temple.compass_chest": {
+   "age": 2
+  },
+  "chest.shadow_temple.hover_boots_chest": {
+   "age": 2
+  },
+  "chest.shadow_temple.map_chest": {
+   "age": 2
+  },
+  "chest.spirit_temple.starting_right_chest_as_an_adult": {
+   "age": 3
+  },
+  "chest.spirit_temple.first_torches_chest_as_a_child": {
+   "age": 3
+  },
+  "chest.spirit_temple.bridge_chest_as_a_child": {
+   "age": 3
+  },
+  "chest.spirit_temple.compass_chest": {
+   "age": 3
+  },
+  "chest.spirit_temple.map_chest": {
+   "age": 3
+  },
+  "chest.spirit_temple.north_climb_chest_as_a_child": {
+   "age": 3
+  },
+  "chest.spirit_temple.first_mirror_left_chest": {
+   "age": 3
+  },
+  "chest.spirit_temple.hand_chest_statue_room": {
+   "age": 3
+  },
+  "chest.spirit_temple.chest_near_the_four_armos": {
+   "age": 3
+  },
+  "chest.spirit_temple.corridor_invisible_chest_left": {
+   "age": 3
+  },
+  "chest.spirit_temple.corridor_invisible_chest_right": {
+   "age": 3
+  },
+  "chest.spirit_temple.sun_block_room_chest": {
+   "age": 3
+  },
+  "chest.spirit_temple.boss_key_chest": {
+   "age": 3
+  },
+  "chest.spirit_temple.topmost_chest": {
+   "age": 3
+  },
+  "chest.water_temple.central_pillar_chest": {
+   "age": 2
+  },
+  "chest.water_temple.torches_chest": {
+   "age": 2
+  },
+  "chest.water_temple.dragon_chest": {
+   "age": 2
+  },
+  "chest.water_temple.boss_key_chest": {
+   "age": 2
+  },
+  "chest.water_temple.compass_chest_like_like_room": {
+   "age": 2
+  },
+  "chest.water_temple.central_target_chest_bow": {
+   "age": 2
+  },
+  "chest.water_temple.old_compass_room_key_chest": {
+   "age": 2
+  },
+  "chest.water_temple.map_chest": {
+   "age": 2
+  },
+  "chest.water_temple.longshot_chest": {
+   "age": 2
+  },
+  "chest.zora_fountain.scarecrow_chest": {
+   "age": 2
+  },
+  "chest.zora_river.open_grotto_chest": {
+   "age": 1
+  },
+  "grotto.death_mountain_crater.upper_grotto": {
+   "inside": {
+    "gossip": [
+     "@DeathMountainCrater_Adult:Obj_GossipStone_A_01:1",
+     "@DeathMountainCrater_Child:Obj_GossipStone_A_01:1"
+    ],
+    "spirit": [
+     "@DeathMountainCrater_Adult:Obj_FairySpirit:2",
+     "@DeathMountainCrater_Child:Obj_FairySpirit:2"
+    ]
+   }
+  },
+  "grotto.death_mountain_trail.grotto_1": {
+   "inside": {
+    "Obj_Rupee_Red": [
+     "@DeathMountainTrail_Adult:Obj_Rupee_Red",
+     "@DeathMountainTrail_Child:Obj_Rupee_Red"
+    ],
+    "Obj_Rupee_Blue": [
+     "@DeathMountainTrail_Adult:Obj_Rupee_Blue:1",
+     "@DeathMountainTrail_Adult:Obj_Rupee_Blue:2",
+     "@DeathMountainTrail_Child:Obj_Rupee_Blue:1",
+     "@DeathMountainTrail_Child:Obj_Rupee_Blue:2"
+    ],
+    "Obj_Rupee_Green": [
+     "@DeathMountainTrail_Adult:Obj_Rupee_Green:2",
+     "@DeathMountainTrail_Adult:Obj_Rupee_Green:3",
+     "@DeathMountainTrail_Adult:Obj_Rupee_Green:1",
+     "@DeathMountainTrail_Child:Obj_Rupee_Green:2",
+     "@DeathMountainTrail_Child:Obj_Rupee_Green:3",
+     "@DeathMountainTrail_Child:Obj_Rupee_Green:1"
+    ]
+   }
+  },
+  "grotto.death_mountain_trail.grotto_2": {
+   "inside": {
+    "cow": [
+     "@DeathMountainTrail_Adult:Animal_Cow",
+     "@DeathMountainTrail_Child:Animal_Cow"
+    ],
+    "gossip": [
+     "@DeathMountainTrail_Adult:Obj_GossipStone_A_01:2",
+     "@DeathMountainTrail_Child:Obj_GossipStone_A_01:1"
+    ],
+    "spirit": [
+     "@DeathMountainTrail_Adult:Obj_FairySpirit:3",
+     "@DeathMountainTrail_Child:Obj_FairySpirit:3"
+    ]
+   }
+  },
+  "grotto.graveyard.grotto_1": {
+   "grave": 1,
+   "inside": {
+    "fountain": [
+     "@Graveyard_Adult:EftLoc_FairyFountain_2dVolume_InArea_00",
+     "@Graveyard_Child:EftLoc_FairyFountain_2dVolume_InArea_00"
+    ]
+   }
+  },
+  "grotto.graveyard.shield_grave": {
+   "grave": 1,
+   "inside": {
+    "Obj_Rupee_Green": [
+     "@Graveyard_Adult:Obj_Rupee_Green:5",
+     "@Graveyard_Adult:Obj_Rupee_Green:1",
+     "@Graveyard_Adult:Obj_Rupee_Green:3",
+     "@Graveyard_Adult:Obj_Rupee_Green:4"
+    ]
+   }
+  },
+  "grotto.graveyard.heart_piece_grave": {
+   "grave": 1,
+   "inside": {
+    "Obj_Rupee_Green": [
+     "@Graveyard_Adult:Obj_Rupee_Green:8",
+     "@Graveyard_Adult:Obj_Rupee_Green:7",
+     "@Graveyard_Adult:Obj_Rupee_Green:2",
+     "@Graveyard_Adult:Obj_Rupee_Green:6"
+    ]
+   }
+  },
+  "grotto.graveyard.hookshot": {
+   "grave": 1
+  },
+  "grotto.hyrule_castle.song_of_storms_grotto": {
+   "inside": {
+    "gossip": [
+     "@HyruleCastle:Obj_GossipStone_A_01:1"
+    ],
+    "spirit": [
+     "@HyruleCastle:Obj_FairySpirit:1"
+    ]
+   }
+  },
+  "grotto.hyrule_field.grotto_1": {
+   "inside": {
+    "fountain": [
+     "@HyruleField_Adult:EftLoc_FairyFountain_2dVolume_InArea_00",
+     "@HyruleField_Child:EftLoc_FairyFountain_2dVolume_InArea_00"
+    ]
+   }
+  },
+  "grotto.hyrule_field.fairy_thought": {
+   "inside": {
+    "gossip": [
+     "@HyruleField_Adult:Obj_GossipStone_A_01:3",
+     "@HyruleField_Child:Obj_GossipStone_A_01:4"
+    ],
+    "spirit": [
+     "@HyruleField_Adult:Obj_FairySpirit:3",
+     "@HyruleField_Child:Obj_FairySpirit:2"
+    ]
+   }
+  },
+  "grotto.hyrule_field.grotto_3": {
+   "inside": {
+    "cow": [
+     "@HyruleField_Adult:Animal_Cow:1",
+     "@HyruleField_Child:Animal_Cow:2"
+    ],
+    "gossip": [
+     "@HyruleField_Adult:Obj_GossipStone_A_01:2",
+     "@HyruleField_Child:Obj_GossipStone_A_01:3"
+    ],
+    "spirit": [
+     "@HyruleField_Adult:Obj_FairySpirit:8",
+     "@HyruleField_Child:Obj_FairySpirit:3"
+    ]
+   }
+  },
+  "grotto.hyrule_field.redead_grotto": {
+   "inside": {
+    "bugs": [
+     "@HyruleField_Adult:Land_kokiri_Plant_A_02_DropFixed_03:2",
+     "@HyruleField_Child:Land_kokiri_Plant_A_02_DropFixed_03:4"
+    ]
+   }
+  },
+  "grotto.hyrule_field.grotto_6": {
+   "inside": {
+    "Obj_Rupee_Blue": [
+     "@HyruleField_Adult:Obj_Rupee_Blue:3",
+     "@HyruleField_Adult:Obj_Rupee_Blue:6",
+     "@HyruleField_Adult:Obj_Rupee_Blue:5",
+     "@HyruleField_Adult:Obj_Rupee_Blue:1",
+     "@HyruleField_Child:Obj_Rupee_Blue:3",
+     "@HyruleField_Child:Obj_Rupee_Blue:6",
+     "@HyruleField_Child:Obj_Rupee_Blue:5",
+     "@HyruleField_Child:Obj_Rupee_Blue:2"
+    ],
+    "Obj_Rupee_Green": [
+     "@HyruleField_Adult:Obj_Rupee_Green:3",
+     "@HyruleField_Adult:Obj_Rupee_Green:6",
+     "@HyruleField_Adult:Obj_Rupee_Green:7",
+     "@HyruleField_Child:Obj_Rupee_Green:5",
+     "@HyruleField_Child:Obj_Rupee_Green:11",
+     "@HyruleField_Child:Obj_Rupee_Green:12"
+    ],
+    "gossip": [
+     "@HyruleField_Adult:Obj_GossipStone_A_01:1",
+     "@HyruleField_Child:Obj_GossipStone_A_01:5"
+    ],
+    "spirit": [
+     "@HyruleField_Adult:Obj_FairySpirit:6",
+     "@HyruleField_Child:Obj_FairySpirit:6"
+    ]
+   }
+  },
+  "grotto.hyrule_field.field_business_scrub": {
+   "scrubs": [
+    {
+     "row": "scrub.hyrule_field.business_scrub",
+     "pages": [
+      "HyruleField_Adult"
+     ]
+    },
+    {
+     "row": "scrub.hyrule_field.business_scrub_2",
+     "pages": [
+      "HyruleField_Child"
+     ]
+    }
+   ]
+  },
+  "grotto.hyrule_field.grotto_8": {
+   "inside": {
+    "fish": [
+     "@HyruleField_Adult:Animal_Fish_Blue:2",
+     "@HyruleField_Adult:Animal_Fish_Blue:5",
+     "@HyruleField_Adult:Animal_Fish_Blue:3",
+     "@HyruleField_Adult:Animal_Fish_Blue:1",
+     "@HyruleField_Adult:Animal_Fish_Blue:4",
+     "@HyruleField_Adult:Animal_Fish_Blue:7",
+     "@HyruleField_Adult:Animal_Fish_Blue:11",
+     "@HyruleField_Adult:Animal_Fish_Blue:9",
+     "@HyruleField_Adult:Animal_Fish_Blue:6",
+     "@HyruleField_Adult:Animal_Fish_Blue:8",
+     "@HyruleField_Adult:Animal_Fish_Blue:10",
+     "@HyruleField_Child:Animal_Fish_Blue:11",
+     "@HyruleField_Child:Animal_Fish_Blue:9",
+     "@HyruleField_Child:Animal_Fish_Blue:8",
+     "@HyruleField_Child:Animal_Fish_Blue:7",
+     "@HyruleField_Child:Animal_Fish_Blue:10",
+     "@HyruleField_Child:Animal_Fish_Blue:1",
+     "@HyruleField_Child:Animal_Fish_Blue:3",
+     "@HyruleField_Child:Animal_Fish_Blue:5",
+     "@HyruleField_Child:Animal_Fish_Blue:2",
+     "@HyruleField_Child:Animal_Fish_Blue:6",
+     "@HyruleField_Child:Animal_Fish_Blue:4"
+    ]
+   }
+  },
+  "grotto.kakariko_village.grotto_1": {
+   "inside": {
+    "gossip": [
+     "@KakarikoVillage_Adult:Obj_GossipStone_A_01:1",
+     "@KakarikoVillage_Adult_Alternative:Obj_GossipStone_A_01:1",
+     "@KakarikoVillage_Child:Obj_GossipStone_A_01:2"
+    ],
+    "spirit": [
+     "@KakarikoVillage_Adult:Obj_FairySpirit:1",
+     "@KakarikoVillage_Adult_Alternative:Obj_FairySpirit:1",
+     "@KakarikoVillage_Child:Obj_FairySpirit:1"
+    ]
+   }
+  },
+  "grotto.kakariko_village.open_grotto": {
+   "inside": {
+    "gossip": [
+     "@KakarikoVillage_Adult:Obj_GossipStone_A_01:2",
+     "@KakarikoVillage_Adult_Alternative:Obj_GossipStone_A_01:2",
+     "@KakarikoVillage_Child:Obj_GossipStone_A_01:1"
+    ],
+    "spirit": [
+     "@KakarikoVillage_Adult:Obj_FairySpirit:2",
+     "@KakarikoVillage_Adult_Alternative:Obj_FairySpirit:2",
+     "@KakarikoVillage_Child:Obj_FairySpirit:2"
+    ]
+   }
+  },
+  "grotto.lon_lon_ranch.grotto_1": {
+   "scrubs": [
+    {
+     "row": "scrub.hyrule_field.business_scrub_3"
+    },
+    {
+     "row": "scrub.hyrule_field.business_scrub_4"
+    },
+    {
+     "row": "scrub.hyrule_field.business_scrub_5"
+    }
+   ]
+  },
+  "grotto.lost_wood.nutbag_medium": {
+   "scrubs": [
+    {
+     "row": "scrub.lost_wood.business_scrub_3",
+     "pages": [
+      "LostWood_Adult"
+     ]
+    },
+    {
+     "row": "scrub.lost_wood.business_scrub_4",
+     "pages": [
+      "LostWood_Adult"
+     ]
+    },
+    {
+     "row": "scrub.lost_wood.business_scrub_5",
+     "pages": [
+      "LostWood_Child"
+     ]
+    },
+    {
+     "row": "scrub.lost_wood.business_scrub_6",
+     "pages": [
+      "LostWood_Child"
+     ]
+    }
+   ]
+  },
+  "grotto.lost_wood.grotto_2": {
+   "inside": {
+    "bugs": [
+     "@LostWood_Adult:Obj_Plant_Grass_A_01:1",
+     "@LostWood_Child:Obj_Plant_Grass_A_01:7"
+    ]
+   }
+  },
+  "grotto.lost_wood.stickbag_large": {
+   "inside": {
+    "stage": [
+     "@LostWood_Adult:Enemy_Scrub_ForestStage_Elder",
+     "@LostWood_Child:Enemy_Scrub_ForestStage_Elder"
+    ]
+   }
+  },
+  "grotto.sacred_forest_meadow.grotto_2": {
+   "inside": {
+    "fountain": [
+     "@SacredForestMeadow_Adult:EftLoc_FairyFountain_2dVolume_InArea_00",
+     "@SacredForestMeadow_Child:EftLoc_FairyFountain_2dVolume_InArea_00"
+    ],
+    "fairies": [
+     "@SacredForestMeadow_Adult:Obj_Fairy_HidingHole_FairyFountain:4",
+     "@SacredForestMeadow_Adult:Obj_Fairy_HidingHole_FairyFountain:6",
+     "@SacredForestMeadow_Adult:Obj_Fairy_HidingHole_FairyFountain:2",
+     "@SacredForestMeadow_Adult:Obj_Fairy_HidingHole_FairyFountain:3",
+     "@SacredForestMeadow_Adult:Obj_Fairy_HidingHole_FairyFountain:5",
+     "@SacredForestMeadow_Adult:Obj_Fairy_HidingHole_FairyFountain:8",
+     "@SacredForestMeadow_Adult:Obj_Fairy_HidingHole_FairyFountain:7",
+     "@SacredForestMeadow_Adult:Obj_Fairy_HidingHole_FairyFountain:1",
+     "@SacredForestMeadow_Child:Obj_Fairy_HidingHole_FairyFountain:5",
+     "@SacredForestMeadow_Child:Obj_Fairy_HidingHole_FairyFountain:7",
+     "@SacredForestMeadow_Child:Obj_Fairy_HidingHole_FairyFountain:4",
+     "@SacredForestMeadow_Child:Obj_Fairy_HidingHole_FairyFountain:2",
+     "@SacredForestMeadow_Child:Obj_Fairy_HidingHole_FairyFountain:6",
+     "@SacredForestMeadow_Child:Obj_Fairy_HidingHole_FairyFountain:1",
+     "@SacredForestMeadow_Child:Obj_Fairy_HidingHole_FairyFountain:3",
+     "@SacredForestMeadow_Child:Obj_Fairy_HidingHole_FairyFountain:8"
+    ]
+   }
+  },
+  "grotto.sacred_forest_meadow.song_of_time_grotto": {
+   "inside": {
+    "gossip": [
+     "@SacredForestMeadow_Adult:Obj_GossipStone_A_01:3",
+     "@SacredForestMeadow_Child:Obj_GossipStone_A_01:2"
+    ],
+    "spirit": [
+     "@SacredForestMeadow_Adult:Obj_FairySpirit:3",
+     "@SacredForestMeadow_Child:Obj_FairySpirit:3"
+    ]
+   }
+  },
+  "grotto.zora_domain.grotto_1": {
+   "inside": {
+    "Obj_Rupee_Blue": [
+     "@ZoraDomain_Adult:Obj_Rupee_Blue:5",
+     "@ZoraDomain_Adult:Obj_Rupee_Blue:3",
+     "@ZoraDomain_Adult:Obj_Rupee_Blue:1",
+     "@ZoraDomain_Adult:Obj_Rupee_Blue:2",
+     "@ZoraDomain_Adult:Obj_Rupee_Blue:4",
+     "@ZoraDomain_Adult:Obj_Rupee_Blue:6",
+     "@ZoraDomain_Adult_Alternative:Obj_Rupee_Blue:5",
+     "@ZoraDomain_Adult_Alternative:Obj_Rupee_Blue:3",
+     "@ZoraDomain_Adult_Alternative:Obj_Rupee_Blue:1",
+     "@ZoraDomain_Adult_Alternative:Obj_Rupee_Blue:2",
+     "@ZoraDomain_Adult_Alternative:Obj_Rupee_Blue:4",
+     "@ZoraDomain_Adult_Alternative:Obj_Rupee_Blue:6",
+     "@ZoraDomain_Child:Obj_Rupee_Blue:5",
+     "@ZoraDomain_Child:Obj_Rupee_Blue:3",
+     "@ZoraDomain_Child:Obj_Rupee_Blue:1",
+     "@ZoraDomain_Child:Obj_Rupee_Blue:2",
+     "@ZoraDomain_Child:Obj_Rupee_Blue:4",
+     "@ZoraDomain_Child:Obj_Rupee_Blue:6"
+    ]
+   }
+  },
+  "grotto.zora_river.grotto_1": {
+   "inside": {
+    "gossip": [
+     "@ZoraRiver_Adult:Obj_GossipStone_A_01:2",
+     "@ZoraRiver_Child:Obj_GossipStone_A_01:1"
+    ],
+    "spirit": [
+     "@ZoraRiver_Adult:Obj_FairySpirit:5",
+     "@ZoraRiver_Child:Obj_FairySpirit:2"
+    ]
+   }
+  },
+  "grotto.zora_river.grotto_2": {
+   "inside": {
+    "fountain": [
+     "@ZoraRiver_Adult:EftLoc_FairyFountain_2dVolume_InArea_00",
+     "@ZoraRiver_Child:EftLoc_FairyFountain_2dVolume_InArea_00"
+    ],
+    "fairies": [
+     "@ZoraRiver_Adult:Obj_Fairy_HidingHole_FairyFountain:2",
+     "@ZoraRiver_Adult:Obj_Fairy_HidingHole_FairyFountain:4",
+     "@ZoraRiver_Adult:Obj_Fairy_HidingHole_FairyFountain:7",
+     "@ZoraRiver_Adult:Obj_Fairy_HidingHole_FairyFountain:8",
+     "@ZoraRiver_Adult:Obj_Fairy_HidingHole_FairyFountain:3",
+     "@ZoraRiver_Adult:Obj_Fairy_HidingHole_FairyFountain:5",
+     "@ZoraRiver_Adult:Obj_Fairy_HidingHole_FairyFountain:6",
+     "@ZoraRiver_Adult:Obj_Fairy_HidingHole_FairyFountain:1",
+     "@ZoraRiver_Child:Obj_Fairy_HidingHole_FairyFountain:3",
+     "@ZoraRiver_Child:Obj_Fairy_HidingHole_FairyFountain:4",
+     "@ZoraRiver_Child:Obj_Fairy_HidingHole_FairyFountain:8",
+     "@ZoraRiver_Child:Obj_Fairy_HidingHole_FairyFountain:6",
+     "@ZoraRiver_Child:Obj_Fairy_HidingHole_FairyFountain:2",
+     "@ZoraRiver_Child:Obj_Fairy_HidingHole_FairyFountain:5",
+     "@ZoraRiver_Child:Obj_Fairy_HidingHole_FairyFountain:7",
+     "@ZoraRiver_Child:Obj_Fairy_HidingHole_FairyFountain:1"
+    ]
+   }
+  },
+  "grotto.zora_river.open_grotto": {
+   "inside": {
+    "gossip": [
+     "@ZoraRiver_Adult:Obj_GossipStone_A_01:3",
+     "@ZoraRiver_Child:Obj_GossipStone_A_01:3"
+    ],
+    "spirit": [
+     "@ZoraRiver_Adult:Obj_FairySpirit:2",
+     "@ZoraRiver_Child:Obj_FairySpirit:1"
+    ]
+   }
+  },
+  "silver.bottom_of_the_well.silver_rupee": {
+   "age": 1
+  },
+  "silver.bottom_of_the_well.silver_rupee_2": {
+   "age": 1
+  },
+  "silver.bottom_of_the_well.silver_rupee_3": {
+   "age": 1
+  },
+  "silver.bottom_of_the_well.silver_rupee_4": {
+   "age": 1
+  },
+  "silver.bottom_of_the_well.silver_rupee_5": {
+   "age": 1
+  },
+  "silver.bottom_of_the_well.group_1": {
+   "age": 1
+  },
+  "scrub.bottom_of_the_well.business_scrub": {
+   "age": 1
+  },
+  "thought.bottom_of_the_well.fairy_thought": {
+   "age": 1
+  },
+  "warp.death_mountain_crater.warp_pad_bolero_of_fire": {
+   "age": 3,
+   "usable": "IsGet.Item_Melody_FireBolero",
+   "song": 8
+  },
+  "gossip.death_mountain_crater.gossip_stone": {
+   "age": 3
+  },
+  "bean.death_mountain_crater.magic_bean_planted_crater": {
+   "age": 1
+  },
+  "song.death_mountain_crater.bolero_of_fire": {
+   "age": 2,
+   "song": 8
+  },
+  "scrub.death_mountain_crater.business_scrub": {
+   "age": 1,
+   "talk": "HavePlayedEvent.Enemy_Scrub_Business_Heart_02"
+  },
+  "gossip.death_mountain_trail.gossip_stone": {
+   "age": 3
+  },
+  "bean.death_mountain_trail.magic_bean_planted_death_mountain_trail": {
+   "age": 1
+  },
+  "gift.death_mountain_trail.biggoron_sword": {
+   "age": 2,
+   "by": [
+    -19.25,
+    7.535034,
+    -6.5
+   ]
+  },
+  "thought.death_mountain_trail.fairy_thought": {
+   "age": 1
+  },
+  "warp.desert_colossus.warp_pad_requiem_of_spirit": {
+   "age": 3,
+   "usable": "IsGet.Item_Melody_SpiritRequiem",
+   "song": 10
+  },
+  "gossip.desert_colossus.gossip_stone": {
+   "age": 3
+  },
+  "bean.desert_colossus.magic_bean_planted_colossus": {
+   "age": 1
+  },
+  "thought.desert_colossus.fairy_thought": {
+   "age": 3
+  },
+  "song.desert_colossus.requiem_of_spirit": {
+   "age": 1,
+   "song": 10
+  },
+  "heart.dodongo_cavern.king_dodongo": {
+   "age": 1
+  },
+  "gossip.dodongo_cavern.gossip_stone": {
+   "age": 1
+  },
+  "scrub.dodongo_cavern.business_scrub": {
+   "age": 1,
+   "sells": [
+    {
+     "item": "Shop_DekuNutBundle_01",
+     "fewest": 1
+    },
+    {
+     "item": "Item_Bottle_Bug",
+     "or": {
+      "item": "Shop_DekuStickBundle_Medium",
+      "flags": [
+       "IsGet.Item_Bottle",
+       "IsGet.Item_Bottle_Letter"
+      ],
+      "all": 1
+     }
+    },
+    {
+     "item": "Item_ScrubBusinessSeed"
+    }
+   ]
+  },
+  "heart.fire_temple.volvagia": {
+   "age": 2
+  },
+  "thought.fire_temple.fairy_thought": {
+   "age": 2
+  },
+  "heart.forest_temple.phantom_ganon": {
+   "age": 2
+  },
+  "thought.forest_temple.fairy_thought": {
+   "age": 2
+  },
+  "cow.gerudo_fortress.cow": {
+   "age": 2
+  },
+  "gift.gerudo_fortress.gerudo_membership_card": {
+   "age": 2
+  },
+  "gossip.gerudo_valley.gossip_stone": {
+   "age": 3
+  },
+  "bean.gerudo_valley.magic_bean_planted_gerudo_valley": {
+   "age": 1
+  },
+  "gift.gerudo_valley.broken_goron_sword": {
+   "age": 2
+  },
+  "cow.gerudo_valley.cow": {
+   "age": 1
+  },
+  "gossip.goron_city.gossip_stone": {
+   "age": 3
+  },
+  "gossip.goron_city.gossip_stone_2": {
+   "age": 3,
+   "by": [
+    0.5,
+    0.004738,
+    0.0
+   ]
+  },
+  "gift.goron_city.giants_knife": {
+   "age": 2
+  },
+  "gift.goron_city.goron_tunic": {
+   "age": 2
+  },
+  "gift.goron_city.the_rolling_goron_bomb_bag": {
+   "age": 1
+  },
+  "gift.goron_city.gorons_bracelet": {
+   "age": 1
+  },
+  "warp.graveyard.warp_pad_nocturne_of_shadow": {
+   "age": 3,
+   "usable": "IsGet.Item_Melody_ShadowNocturne",
+   "song": 11
+  },
+  "gossip.graveyard.gossip_stone": {
+   "age": 3
+  },
+  "thought.graveyard.fairy_thought": {
+   "age": 3
+  },
+  "bean.graveyard.magic_bean_planted_graveyard": {
+   "age": 1
+  },
+  "thought.graveyard.group_1": {
+   "age": 3
+  },
+  "song.graveyard.suns_song": {
+   "age": 1,
+   "song": 3
+  },
+  "gossip.hyrule_castle.gossip_stone": {
+   "age": 1
+  },
+  "gossip.hyrule_castle.gossip_stone_2": {
+   "age": 1
+  },
+  "song.hyrule_castle.zeldas_lullaby": {
+   "age": 1,
+   "song": 0,
+   "by": [
+    -0.134531,
+    1.171692,
+    98.391342
+   ]
+  },
+  "thought.hyrule_field.fairy_thought": {
+   "age": 3
+  },
+  "poe.hyrule_field.big_poe_west_of_the_ranch": {
+   "age": 2,
+   "ownPage": 1
+  },
+  "poe.hyrule_field.big_poe_east_of_the_ranch": {
+   "age": 2
+  },
+  "poe.hyrule_field.big_poe_hill_south_of_kokiri_forest": {
+   "age": 2
+  },
+  "poe.hyrule_field.big_poe_south_of_the_ranch": {
+   "age": 2
+  },
+  "poe.hyrule_field.big_poe_ranch_road": {
+   "age": 2
+  },
+  "thought.hyrule_field.fairy_thought_2": {
+   "age": 2
+  },
+  "poe.hyrule_field.big_poe_southwest_of_the_ranch": {
+   "age": 2
+  },
+  "poe.hyrule_field.big_poe_gerudo_valley_incline": {
+   "age": 2
+  },
+  "poe.hyrule_field.big_poe_lake_hylia_wetlands": {
+   "age": 2
+  },
+  "poe.hyrule_field.big_poe_castle_moat": {
+   "age": 2
+  },
+  "poe.hyrule_field.big_poe_castle_road_sign": {
+   "age": 2
+  },
+  "thought.hyrule_field.fairy_thought_3": {
+   "age": 2
+  },
+  "thought.hyrule_field.fairy_thought_4": {
+   "age": 1
+  },
+  "thought.hyrule_field.fairy_thought_5": {
+   "age": 1
+  },
+  "thought.hyrule_field.fairy_thought_6": {
+   "age": 1,
+   "drawn": [
+    -13.951031,
+    0.014444,
+    -17.967816
+   ]
+  },
+  "thought.hyrule_field.fairy_thought_7": {
+   "age": 1
+  },
+  "thought.hyrule_field.fairy_thought_8": {
+   "age": 1
+  },
+  "thought.hyrule_field.fairy_thought_9": {
+   "age": 1
+  },
+  "gift.hyrule_field.ocarina_of_time": {
+   "age": 1
+  },
+  "song.hyrule_field.song_of_time": {
+   "age": 1,
+   "song": 4
+  },
+  "thought.ice_cavern.fairy_thought": {
+   "age": 2
+  },
+  "silver.ice_cavern.silver_rupee": {
+   "age": 2
+  },
+  "silver.ice_cavern.silver_rupee_2": {
+   "age": 2
+  },
+  "silver.ice_cavern.silver_rupee_3": {
+   "age": 2
+  },
+  "silver.ice_cavern.silver_rupee_4": {
+   "age": 2
+  },
+  "silver.ice_cavern.silver_rupee_5": {
+   "age": 2
+  },
+  "silver.ice_cavern.silver_rupee_6": {
+   "age": 2
+  },
+  "silver.ice_cavern.silver_rupee_7": {
+   "age": 2
+  },
+  "silver.ice_cavern.silver_rupee_8": {
+   "age": 2
+  },
+  "silver.ice_cavern.silver_rupee_9": {
+   "age": 2
+  },
+  "silver.ice_cavern.silver_rupee_10": {
+   "age": 2
+  },
+  "song.ice_cavern.serenade_of_water": {
+   "age": 2,
+   "song": 9
+  },
+  "silver.ice_cavern.group_1": {
+   "age": 2
+  },
+  "scrub.inside_jabu_jabu_belly.business_scrub": {
+   "age": 1,
+   "sells": [
+    {
+     "item": "Shop_DekuNutBundle_01",
+     "fewest": 1
+    },
+    {
+     "item": "Item_Bottle_Bug",
+     "or": {
+      "item": "Shop_DekuStickBundle_Medium",
+      "flags": [
+       "IsGet.Item_Bottle",
+       "IsGet.Item_Bottle_Letter"
+      ],
+      "all": 1
+     }
+    },
+    {
+     "item": "Item_ScrubBusinessSeed"
+    }
+   ]
+  },
+  "heart.inside_jabu_jabu_belly.barinade": {
+   "age": 1
+  },
+  "heart.inside_the_deku_tree.gohma": {
+   "age": 1
+  },
+  "cow.kakariko_village.cow": {
+   "age": 3
+  },
+  "gift.kakariko_village.cojiro": {
+   "age": 2
+  },
+  "song.kakariko_village.song_of_storms": {
+   "age": 2,
+   "song": 5
+  },
+  "song.kakariko_village.nocturne_of_shadow": {
+   "age": 2,
+   "song": 11,
+   "by": [
+    1.278387,
+    0.004705,
+    -0.24437
+   ]
+  },
+  "gift.kakariko_village.kakarikos_cucco_lady": {
+   "age": 1
+  },
+  "cow.kokiri_forest.cow_links_house": {
+   "age": 2
+  },
+  "gossip.kokiri_forest.gossip_stone": {
+   "age": 3
+  },
+  "gossip.kokiri_forest.gossip_stone_2": {
+   "age": 3
+  },
+  "gossip.kokiri_forest.gossip_stone_3": {
+   "age": 3
+  },
+  "scrub.kokiri_forest.business_scrub": {
+   "age": 1,
+   "where": "kokiriBridge",
+   "talk": "HavePlayedEvent.Enemy_Scrub_Business_DekuStickPouch_01"
+  },
+  "gossip.kokiri_forest.gossip_stone_4": {
+   "age": 3,
+   "where": "kokiriBridge"
+  },
+  "bean.kokiri_forest.magic_bean_planted_kokiri_forest_behind_the_shop": {
+   "age": 1
+  },
+  "scrub.kokiri_forest.business_scrub_2": {
+   "where": "kokiriBridge",
+   "talk": "HavePlayedEvent.Enemy_Scrub_Business_DekuStickPouch_01"
+  },
+  "gift.kokiri_forest.fairy_ocarina": {
+   "age": 1
+  },
+  "warp.lake_hylia.warp_pad_serenade_of_water": {
+   "age": 3,
+   "usable": "IsGet.Item_Melody_WaterSerenade",
+   "song": 9
+  },
+  "gossip.lake_hylia.gossip_stone": {
+   "age": 3
+  },
+  "gossip.lake_hylia.gossip_stone_2": {
+   "age": 3
+  },
+  "bean.lake_hylia.magic_bean_planted_lake_hylia_lab": {
+   "age": 1
+  },
+  "gift.lake_hylia.specialty_eye_drops": {
+   "age": 2
+  },
+  "gift.lake_hylia.fire_arrows": {
+   "age": 2
+  },
+  "thought.lake_hylia.fairy_thought": {
+   "age": 1
+  },
+  "song.lake_hylia.scarecrows_song": {
+   "age": 1,
+   "song": 6
+  },
+  "gift.lake_hylia.bottle_letter": {
+   "age": 1
+  },
+  "cow.hyrule_field.cow": {
+   "age": 3
+  },
+  "cow.hyrule_field.cow_2": {
+   "age": 3
+  },
+  "thought.lon_lon_ranch.fairy_thought": {
+   "age": 3
+  },
+  "cow.hyrule_field.group_1": {
+   "age": 3
+  },
+  "thought.lon_lon_ranch.fairy_thought_2": {
+   "age": 1
+  },
+  "song.lon_lon_ranch.eponas_song": {
+   "age": 1,
+   "song": 1
+  },
+  "bean.lost_wood.magic_bean_planted_lost_woods_sacred_forest_meadow_stage": {
+   "age": 1
+  },
+  "bean.lost_wood.magic_bean_planted_lost_woods_bridge": {
+   "age": 1
+  },
+  "gift.lost_wood.odd_mushroom": {
+   "age": 2
+  },
+  "gift.lost_wood.poachers_saw": {
+   "age": 2
+  },
+  "scrub.lost_wood.business_scrub": {
+   "age": 1,
+   "talk": "HavePlayedEvent.Enemy_Scrub_Business_Potion",
+   "bottle": {
+    "flags": [
+     "IsGet.Item_Bottle",
+     "IsGet.Item_Bottle_Letter"
+    ],
+    "ref": "@LostWood_Child:Enemy_Scrub_Business:6"
+   }
+  },
+  "scrub.lost_wood.business_scrub_2": {
+   "age": 1,
+   "talk": "HavePlayedEvent.Enemy_Scrub_Business_Item_SellBug",
+   "sells": [
+    {
+     "item": "Shop_DekuNutBundle_01",
+     "fewest": 1
+    },
+    {
+     "item": "Item_Bottle_Bug",
+     "or": {
+      "item": "Shop_DekuStickBundle_Medium",
+      "flags": [
+       "IsGet.Item_Bottle",
+       "IsGet.Item_Bottle_Letter"
+      ],
+      "all": 1
+     }
+    },
+    {
+     "item": "Item_ScrubBusinessSeed"
+    }
+   ]
+  },
+  "gift.lost_wood.lost_woods_the_deku_scrubs_target": {
+   "age": 1
+  },
+  "warp.market.warp_pad_prelude_of_light": {
+   "age": 3,
+   "usable": "IsGet.Item_Melody_LightPrelude",
+   "song": 12
+  },
+  "gossip.market.gossip_stone": {
+   "age": 3
+  },
+  "gossip.market.gossip_stone_2": {
+   "age": 3
+  },
+  "gossip.market.gossip_stone_3": {
+   "age": 3
+  },
+  "gossip.market.gossip_stone_4": {
+   "age": 3
+  },
+  "gift.market.light_arrows": {
+   "age": 2
+  },
+  "song.market.prelude_of_light": {
+   "age": 2,
+   "song": 12
+  },
+  "gossip.market.group_1": {
+   "age": 3
+  },
+  "gift.market.master_sword": {
+   "age": 1
+  },
+  "warp.sacred_forest_meadow.warp_pad_minuet_of_forest": {
+   "age": 3,
+   "usable": "IsGet.Item_Melody_ForestMinuet",
+   "song": 7
+  },
+  "gossip.sacred_forest_meadow.gossip_stone": {
+   "age": 3
+  },
+  "gossip.sacred_forest_meadow.gossip_stone_2": {
+   "age": 3
+  },
+  "gossip.sacred_forest_meadow.gossip_stone_3": {
+   "age": 3
+  },
+  "song.sacred_forest_meadow.minuet_of_forest": {
+   "age": 2,
+   "song": 7
+  },
+  "song.sacred_forest_meadow.sarias_song": {
+   "age": 1,
+   "song": 2
+  },
+  "heart.shadow_temple.bongo_bongo": {
+   "age": 2
+  },
+  "scrub.shadow_temple.business_scrub": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee_2": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee_3": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee_4": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee_5": {
+   "age": 2
+  },
+  "thought.shadow_temple.fairy_thought": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee_6": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee_7": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee_8": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee_9": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee_10": {
+   "age": 2
+  },
+  "silver.shadow_temple.group_1": {
+   "age": 2
+  },
+  "silver.shadow_temple.group_2": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee_11": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee_12": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee_13": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee_14": {
+   "age": 2
+  },
+  "silver.shadow_temple.silver_rupee_15": {
+   "age": 2
+  },
+  "silver.shadow_temple.group_3": {
+   "age": 2
+  },
+  "silver.spirit_temple.silver_rupee": {
+   "age": 3
+  },
+  "silver.spirit_temple.silver_rupee_2": {
+   "age": 3
+  },
+  "silver.spirit_temple.silver_rupee_3": {
+   "age": 3
+  },
+  "silver.spirit_temple.silver_rupee_4": {
+   "age": 3
+  },
+  "silver.spirit_temple.silver_rupee_5": {
+   "age": 3
+  },
+  "silver.spirit_temple.silver_rupee_6": {
+   "age": 3
+  },
+  "silver.spirit_temple.silver_rupee_7": {
+   "age": 3
+  },
+  "silver.spirit_temple.silver_rupee_8": {
+   "age": 3
+  },
+  "silver.spirit_temple.silver_rupee_9": {
+   "age": 3
+  },
+  "silver.spirit_temple.silver_rupee_10": {
+   "age": 3
+  },
+  "silver.spirit_temple.group_1": {
+   "age": 3
+  },
+  "silver.spirit_temple.group_2": {
+   "age": 3
+  },
+  "heart.spirit_temple.twinrova": {
+   "age": 2
+  },
+  "silver.spirit_temple.silver_rupee_11": {
+   "age": 3
+  },
+  "silver.spirit_temple.silver_rupee_12": {
+   "age": 3
+  },
+  "silver.spirit_temple.silver_rupee_13": {
+   "age": 3
+  },
+  "silver.spirit_temple.silver_rupee_14": {
+   "age": 3
+  },
+  "silver.spirit_temple.silver_rupee_15": {
+   "age": 3
+  },
+  "thought.water_temple.fairy_thought": {
+   "age": 2
+  },
+  "heart.water_temple.morpha": {
+   "age": 2
+  },
+  "gossip.zora_domain.gossip_stone": {
+   "age": 1
+  },
+  "gift.zora_domain.zora_tunic": {
+   "age": 2
+  },
+  "gossip.zora_domain.group_1": {
+   "age": 1
+  },
+  "gossip.zora_fountain.gossip_stone": {
+   "age": 3
+  },
+  "gossip.zora_fountain.gossip_stone_2": {
+   "age": 3
+  },
+  "gossip.zora_river.gossip_stone": {
+   "age": 3
+  },
+  "gossip.zora_river.gossip_stone_2": {
+   "age": 3
+  },
+  "bean.zora_river.magic_bean_planted_zora_river": {
+   "age": 1
+  },
+  "thought.zora_river.fairy_thought": {
+   "age": 1
+  },
+  "scrub.hyrule_field.business_scrub": {
+   "age": 1,
+   "talk": "HavePlayedEvent.Enemy_Scrub_Business_Heart_01"
+  },
+  "scrub.hyrule_field.business_scrub_2": {
+   "talk": "HavePlayedEvent.Enemy_Scrub_Business_Heart_01"
+  },
+  "scrub.hyrule_field.business_scrub_3": {
+   "age": 1
+  },
+  "scrub.hyrule_field.business_scrub_4": {
+   "age": 1,
+   "talk": "HavePlayedEvent.Enemy_Scrub_Business_DekuNuts_01"
+  },
+  "scrub.hyrule_field.business_scrub_5": {
+   "age": 1,
+   "talk": "HavePlayedEvent.Enemy_Scrub_Business_Bomb_01"
+  },
+  "scrub.lost_wood.business_scrub_3": {
+   "age": 1,
+   "talk": "HavePlayedEvent.Enemy_Scrub_Business_DekuNutsPouch_01"
+  },
+  "scrub.lost_wood.business_scrub_4": {
+   "age": 1,
+   "talk": "HavePlayedEvent.Enemy_Scrub_Business_Arrow_01"
+  },
+  "scrub.lost_wood.business_scrub_6": {
+   "talk": "HavePlayedEvent.Enemy_Scrub_Business_DekuNutsPouch_01"
+  }
+ },
+ "groups": {
+  "skull.lost_wood.group_1": [
+   "skulltula.lost_wood.bug_patch_near_the_theater",
+   "skulltula.lost_wood.bean_platform_near_the_theater"
+  ],
+  "silver.bottom_of_the_well.group_1": [
+   "silver.bottom_of_the_well.silver_rupee_3",
+   "silver.bottom_of_the_well.silver_rupee_4"
+  ],
+  "silver.gerudo_training_ground.group_1": [
+   "silver.gerudo_training_ground.silver_rupee_6",
+   "silver.gerudo_training_ground.silver_rupee_11"
+  ],
+  "silver.gerudo_training_ground.group_2": [
+   "silver.gerudo_training_ground.silver_rupee_7",
+   "silver.gerudo_training_ground.silver_rupee_15"
+  ],
+  "silver.gerudo_training_ground.group_3": [
+   "silver.gerudo_training_ground.silver_rupee_8",
+   "silver.gerudo_training_ground.silver_rupee_13"
+  ],
+  "silver.gerudo_training_ground.group_4": [
+   "silver.gerudo_training_ground.silver_rupee_9",
+   "silver.gerudo_training_ground.silver_rupee_14"
+  ],
+  "silver.gerudo_training_ground.group_5": [
+   "silver.gerudo_training_ground.silver_rupee_10",
+   "silver.gerudo_training_ground.silver_rupee_12"
+  ],
+  "thought.graveyard.group_1": [
+   "thought.graveyard.fairy_thought_1",
+   "thought.graveyard.fairy_thought"
+  ],
+  "silver.ice_cavern.group_1": [
+   "silver.ice_cavern.silver_rupee_6",
+   "silver.ice_cavern.silver_rupee_8",
+   "silver.ice_cavern.silver_rupee_9"
+  ],
+  "silver.inside_ganon_castle.group_1": [
+   "silver.inside_ganon_castle.silver_rupee_9",
+   "silver.inside_ganon_castle.silver_rupee_10"
+  ],
+  "silver.inside_ganon_castle.group_2": [
+   "silver.inside_ganon_castle.silver_rupee_13",
+   "silver.inside_ganon_castle.silver_rupee_14",
+   "silver.inside_ganon_castle.silver_rupee_15"
+  ],
+  "silver.inside_ganon_castle.group_3": [
+   "silver.inside_ganon_castle.silver_rupee_16",
+   "silver.inside_ganon_castle.silver_rupee_19",
+   "silver.inside_ganon_castle.silver_rupee_20"
+  ],
+  "cow.hyrule_field.group_1": [
+   "cow.hyrule_field.cow",
+   "cow.hyrule_field.cow_2"
+  ],
+  "gossip.market.group_1": [
+   "gossip.market.gossip_stone",
+   "gossip.market.gossip_stone_2",
+   "gossip.market.gossip_stone_4",
+   "gossip.market.gossip_stone_3"
+  ],
+  "silver.shadow_temple.group_1": [
+   "silver.shadow_temple.silver_rupee",
+   "silver.shadow_temple.silver_rupee_2"
+  ],
+  "silver.shadow_temple.group_2": [
+   "silver.shadow_temple.silver_rupee_8",
+   "silver.shadow_temple.silver_rupee_9"
+  ],
+  "silver.shadow_temple.group_3": [
+   "silver.shadow_temple.silver_rupee_11",
+   "silver.shadow_temple.silver_rupee_12"
+  ],
+  "silver.spirit_temple.group_1": [
+   "silver.spirit_temple.silver_rupee",
+   "silver.spirit_temple.silver_rupee_3"
+  ],
+  "silver.spirit_temple.group_2": [
+   "silver.spirit_temple.silver_rupee_4",
+   "silver.spirit_temple.silver_rupee_5"
+  ],
+  "gossip.zora_domain.group_1": [
+   "gossip.zora_domain.gossip_stone_1",
+   "gossip.zora_domain.gossip_stone"
+  ]
+ },
+ "prizes": {
+  "fairy.death_mountain_crater.gift_of_doubled_magic": {
+   "pic": "Item_FairyBless_MPDouble"
+  },
+  "fairy.death_mountain_trail.dins_fire": {
+   "pic": "Item_DinFire"
+  },
+  "fairy.desert_colossus.nayrus_love": {
+   "pic": "Item_NayruLove"
+  },
+  "fairy.ganon_castle.gift_of_halved_damage": {
+   "pic": "Item_FairyBless_DefenseDouble"
+  },
+  "chest.gerudo_training_ground.maze_path_final_chest": {
+   "pic": "Item_Arrow_Ice",
+   "item": "Item_Arrow_Ice"
+  },
+  "minigame.gerudo_fortress.horseback_archery_quiver": {
+   "pic": "Item_Quiver_Large"
+  },
+  "prize.goron_city.adult_goron": {
+   "pic": "Armor_Adult_Goron",
+   "item": "Armor_Adult_Goron",
+   "stock": 1
+  },
+  "fairy.hyrule_castle.gift_of_improved_spin": {
+   "pic": "Item_FairyBless_MP"
+  },
+  "minigame.kakariko_village.kakariko_shooting_gallery": {
+   "pic": "Item_Quiver_Medium"
+  },
+  "trade.kakariko_village.trade_5_of_12_odd_poultice": {
+   "pic": "Item_OddPowder"
+  },
+  "quest.kakariko_village.skulltula_house_10_tokens": {
+   "pic": "Item_Wallet_Medium"
+  },
+  "quest.kakariko_village.skulltula_house_20_tokens": {
+   "pic": "Item_AgonyStone"
+  },
+  "quest.kakariko_village.skulltula_house_30_tokens": {
+   "pic": "Item_Wallet_Large"
+  },
+  "quest.kakariko_village.skulltula_house_40_tokens": {
+   "pic": "Item_Bombchu",
+   "item": "Shop_BombchuBundle_01"
+  },
+  "prize.lake_hylia.golden_scale": {
+   "pic": "Item_Scale_Gold"
+  },
+  "prize.lon_lon_ranch.epona": {
+   "item": "Epona"
+  },
+  "minigame.lon_lon_ranch.talons_super_cuccos": {
+   "pic": "Item_Bottle"
+  },
+  "prize.lost_wood.deku_nut_capacity_upgrade": {
+   "pic": "Item_NutBag_Large"
+  },
+  "prize.lost_wood.deku_stick_capacity_upgrade": {
+   "pic": "Item_StickBag_Large"
+  },
+  "prize.market.bottle_poe_collector": {
+   "pic": "Item_Bottle"
+  },
+  "prize.market.child_mask_spooky": {
+   "pic": "Armor_Child_Mask_Spooky",
+   "item": "Armor_Child_Mask_Spooky",
+   "stock": 1
+  },
+  "prize.market.child_mask_keaton": {
+   "pic": "Armor_Child_Mask_Keaton",
+   "item": "Armor_Child_Mask_Keaton",
+   "stock": 1
+  },
+  "prize.market.child_mask_bunny": {
+   "pic": "Armor_Child_Mask_Bunny",
+   "item": "Armor_Child_Mask_Bunny",
+   "stock": 1
+  },
+  "prize.market.child_mask_skull": {
+   "pic": "Armor_Child_Mask_Skull",
+   "item": "Armor_Child_Mask_Skull",
+   "stock": 1
+  },
+  "prize.market.child_mask_zora": {
+   "pic": "Armor_Child_Mask_Zora",
+   "item": "Armor_Child_Mask_Zora",
+   "stock": 1
+  },
+  "prize.market.child_mask_goron": {
+   "pic": "Armor_Child_Mask_Goron",
+   "item": "Armor_Child_Mask_Goron",
+   "stock": 1
+  },
+  "prize.market.child_mask_gerudo": {
+   "pic": "Armor_Child_Mask_Gerudo",
+   "item": "Armor_Child_Mask_Gerudo",
+   "stock": 1
+  },
+  "trade.market.trade_5_of_8_mask_of_truth": {
+   "pic": "Armor_Child_Mask_Truth",
+   "item": "Armor_Child_Mask_Truth",
+   "stock": 1
+  },
+  "prize.market.bottle": {
+   "pic": "Item_Bottle"
+  },
+  "minigame.market.castle_town_shooting_gallery": {
+   "pic": "Item_BulletBag_Medium"
+  },
+  "minigame.market.bombchu_bowling_level_1": {
+   "pic": "Item_BombBag_Medium"
+  },
+  "prize.zora_domain.adult_zora": {
+   "pic": "Armor_Adult_Zora",
+   "item": "Armor_Adult_Zora",
+   "stock": 1
+  },
+  "prize.zora_domain.silver_scale": {
+   "pic": "Item_Scale_Silver"
+  },
+  "fairy.zora_fountain.farores_wind": {
+   "pic": "Item_FaroreWind"
+  },
+  "bean.zora_river.magic_beans_the_bean_seller": {
+   "pic": "Item_MagicBean"
+  },
+  "heart.hyrule_field.field_business_scrub": {
+   "item": "Obj_Heart_Piece",
+   "stock": 1
+  },
+  "prize.lost_wood.nutbag_medium": {
+   "pic": "Item_NutBag_Medium",
+   "item": "Item_NutBag_Medium",
+   "stock": 1
+  },
+  "prize.lost_wood.stickbag_large": {
+   "pic": "Item_StickBag_Large",
+   "item": "Item_StickBag_Large",
+   "mask": "skullMask"
+  },
+  "prize.lost_wood.nutbag_large": {
+   "pic": "Item_NutBag_Large",
+   "item": "Item_NutBag_Large",
+   "mask": "truthMask"
+  },
+  "trade.death_mountain_trail.trade_12_of_12_biggoron_sword": {
+   "pic": "Weapon_Sword_Biggoron"
+  },
+  "trade.death_mountain_trail.trade_11_of_12_biggoron_receipt": {
+   "pic": "Item_ClaimCheck"
+  },
+  "trade.death_mountain_trail.trade_8_of_12_prescription": {
+   "pic": "Item_Prescription"
+  },
+  "prize.gerudo_fortress.gerudo_membership_card": {
+   "pic": "Item_Token_Gerudo"
+  },
+  "trade.gerudo_valley.trade_7_of_12_broken_goron_sword": {
+   "pic": "Item_BrokenSword"
+  },
+  "prize.goron_city.giants_knife": {
+   "pic": "Weapon_Sword_Giant"
+  },
+  "prize.goron_city.goron_tunic": {
+   "pic": "Armor_Adult_Goron"
+  },
+  "minigame.goron_city.the_rolling_goron_bomb_bag": {
+   "pic": "Item_BombBag_Medium"
+  },
+  "prize.goron_city.gorons_bracelet": {
+   "pic": "Armor_Child_Gauntlet_Goron"
+  },
+  "prize.hyrule_field.ocarina_of_time": {
+   "pic": "Item_Ocarina_Time"
+  },
+  "trade.kakariko_village.trade_3_of_12_cojiro": {
+   "pic": "Item_CojiroCucco"
+  },
+  "trade.kakariko_village.trade_1_of_12_pocket_egg": {
+   "pic": "Item_PocketEgg"
+  },
+  "minigame.kakariko_village.kakarikos_cucco_lady": {
+   "pic": "Item_Bottle"
+  },
+  "prize.kokiri_forest.fairy_ocarina": {
+   "pic": "Item_Ocarina_Fairy"
+  },
+  "trade.lake_hylia.trade_10_of_12_specialty_eye_drops": {
+   "pic": "Item_EyeDrop"
+  },
+  "prize.lake_hylia.fire_arrows": {
+   "pic": "Item_Arrow_Fire"
+  },
+  "prize.lake_hylia.bottle_letter": {
+   "pic": "Item_Bottle_Letter"
+  },
+  "trade.lost_wood.trade_4_of_12_odd_mushroom": {
+   "pic": "Item_OddMushroom"
+  },
+  "trade.lost_wood.trade_6_of_12_poachers_saw": {
+   "pic": "Item_PoacherSaw"
+  },
+  "minigame.lost_wood.lost_woods_the_deku_scrubs_target": {
+   "pic": "Item_BulletBag_Medium"
+  },
+  "prize.market.light_arrows": {
+   "pic": "Item_Arrow_Light"
+  },
+  "prize.market.master_sword": {
+   "pic": "Weapon_Sword_Master"
+  },
+  "prize.zora_domain.zora_tunic": {
+   "pic": "Armor_Adult_Zora"
+  },
+  "trade.zora_domain.trade_9_of_12_eyeball_frog": {
+   "pic": "Item_EyeballFrog"
+  }
+ }
+}

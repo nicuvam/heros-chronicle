@@ -1,0 +1,322 @@
+# Zelda Notes Native's own lines, in the Progress catalogue's format (Longshot's game/crates/progress/README.md): what
+# the catalogue has no line of. Kinds besides the catalogue's: silver, grotto, gossip, thought, scrub, song, cow, warp,
+# gift, place, poe (a Big Poe's spot) and prize (one of a place's, a gift's or a grotto's prizes). Tests: of the
+# catalogue's, bool, min, key, at, not, either (/) and count, a reference only after its word (`key @map:actor:rank`,
+# never inside a flag's name, no +N); and besides them `line ID` (that line, the catalogue's or one here, is done),
+# `exp NAME` (the game's BoolExp NAME is true) and `poe ID` (the Big Poe placed at ID was caught: its PoeBigInfoData
+# element holds a bottle, or was sold). A line is drawn where its test names a placement (`at`, `key`, `poe`); a place
+# on the game's own place icon, the one whose found flag rows.json gives it; a place with nothing to get has no test.
+# id	chapter	place	area	kind	reward	test	needs	effects
+place.death_mountain_crater.great_fairy_of_wisdom	6	DeathMountainCrater	DeathMountainCrater	place	other	count 1 line fairy.death_mountain_crater.gift_of_doubled_magic		
+place.death_mountain_trail.great_fairy_of_din	2	DeathMountainTrail	DeathMountainTrail	place	other	count 1 line fairy.death_mountain_trail.dins_fire		
+place.desert_colossus.great_fairy_of_nayru	9	DesertColossus	DesertColossus	place	other	count 1 line fairy.desert_colossus.nayrus_love		
+place.ganon_castle.great_fairy_of_courage	5	GanonCastle	GanonCastle	place	other	count 1 line fairy.ganon_castle.gift_of_halved_damage		
+place.gerudo_fortress.gerudo_proving_grounds	5	GerudoFortress	GerudoFortress	place	other	count 1 line chest.gerudo_training_ground.maze_path_final_chest		
+place.gerudo_fortress.horseback_archery	5	GerudoFortress	GerudoFortress	place	other	count 2 line minigame.gerudo_fortress.horseback_archery_quiver,line heart.gerudo_fortress.horseback_archery		
+place.gerudo_valley.running_man	0	GerudoValley	GerudoValley	place	other			
+prize.goron_city.adult_goron	2	GoronCity	GoronCity	prize	item	bool IsGet.Armor_Adult_Goron 0		
+place.goron_city.goron_shop	2	GoronCity	GoronCity	place	other	count 1 line prize.goron_city.adult_goron		
+place.graveyard.dampes_race	0	Graveyard	Graveyard	place	other	count 2 line chest.graveyard.hookshot_chest,line heart.graveyard.dampes_race		
+place.graveyard.grave_digging_tour	0	Graveyard	Graveyard	place	other	count 1 line heart.graveyard.dampes_grave_visit		
+place.hyrule_castle.great_fairy_of_power	1	HyruleCastle	HyruleCastle	place	other	count 1 line fairy.hyrule_castle.gift_of_improved_spin		
+place.kakariko_village.kakariko_shooting_gallery	0	KakarikoVillage	KakarikoVillage	place	other	count 1 line minigame.kakariko_village.kakariko_shooting_gallery		
+place.kakariko_village.grannys_potion_shop	0	KakarikoVillage	KakarikoVillage	place	other	count 1 line trade.kakariko_village.trade_5_of_12_odd_poultice		
+place.kakariko_village.kakariko_bazaar	0	KakarikoVillage	KakarikoVillage	place	other			
+place.kakariko_village.kakariko_potion_shop	0	KakarikoVillage	KakarikoVillage	place	other			
+place.kakariko_village.house_of_skulltula	0	KakarikoVillage	KakarikoVillage	place	other	count 5 line quest.kakariko_village.skulltula_house_10_tokens,line quest.kakariko_village.skulltula_house_20_tokens,line quest.kakariko_village.skulltula_house_30_tokens,line quest.kakariko_village.skulltula_house_40_tokens,line heart.kakariko_village.skulltula_house		
+place.kokiri_forest.kokiri_shop	0	KokiriForest	KokiriForest	place	other			
+prize.lake_hylia.golden_scale	0	LakeHylia	LakeHylia	prize	item	bool IsGet.Item_Scale_Gold 0		
+place.lake_hylia.fishing_pond	0	LakeHylia	LakeHylia	place	other	count 2 line prize.lake_hylia.golden_scale,line heart.lake_hylia.fishing_pond		
+prize.lon_lon_ranch.epona	0	LonLonRanch	LonLonRanch	prize	item	exp Get_Epona_IsCompleted_Exp		
+place.lon_lon_ranch.horse_race	0	LonLonRanch	LonLonRanch	place	other	count 1 line prize.lon_lon_ranch.epona		
+place.lon_lon_ranch.super_cucco_game	0	LonLonRanch	LonLonRanch	place	other	count 1 line minigame.lon_lon_ranch.talons_super_cuccos		
+prize.lost_wood.deku_nut_capacity_upgrade	1	LostWood	LostWood	prize	item	bool LostWood_ScrubForestStage_TrueMaskEventLaunched 0		
+prize.lost_wood.deku_stick_capacity_upgrade	1	LostWood	LostWood	prize	item	bool LostWood_ScrubForestStage_SkullMaskEventLaunched 0		
+place.lost_wood.forest_stage	1	LostWood	LostWood	place	other	count 2 line prize.lost_wood.deku_nut_capacity_upgrade,line prize.lost_wood.deku_stick_capacity_upgrade		
+place.lost_wood.skull_kid	1	LostWood	LostWood	place	other	count 1 line heart.lost_wood.skull_kids_ocarina_game		
+prize.market.bottle_poe_collector	0	Market	Market	prize	item	bool Npc_Hylia_048_BottleShop_Full 0		
+place.market.ghost_shop	0	Market	Market	place	other	count 1 line prize.market.bottle_poe_collector		
+prize.market.child_mask_spooky	0	Market	Market	prize	item	bool IsGet.Armor_Child_Mask_Spooky 0		
+prize.market.child_mask_keaton	0	Market	Market	prize	item	bool IsGet.Armor_Child_Mask_Keaton 0		
+prize.market.child_mask_bunny	0	Market	Market	prize	item	bool IsGet.Armor_Child_Mask_Bunny 0		
+prize.market.child_mask_skull	0	Market	Market	prize	item	bool IsGet.Armor_Child_Mask_Skull 0		
+prize.market.child_mask_zora	0	Market	Market	prize	item	bool IsGet.Armor_Child_Mask_Zora 0		
+prize.market.child_mask_goron	0	Market	Market	prize	item	bool IsGet.Armor_Child_Mask_Goron 0		
+prize.market.child_mask_gerudo	0	Market	Market	prize	item	bool IsGet.Armor_Child_Mask_Gerudo 0		
+place.market.happy_mask_shop	0	Market	Market	place	other	count 8 line prize.market.child_mask_spooky,line prize.market.child_mask_keaton,line prize.market.child_mask_bunny,line prize.market.child_mask_skull,line prize.market.child_mask_zora,line prize.market.child_mask_goron,line prize.market.child_mask_gerudo,line trade.market.trade_5_of_8_mask_of_truth		
+prize.market.bottle	0	Market	Market	prize	item	bool Market_Item_Bottle_TutorialEvent_Cleared 0		
+place.market.potion_shop	0	Market	Market	place	other	count 1 line prize.market.bottle		
+place.market.treasure_chest_game	0	Market	Market	place	other	count 1 line heart.market.treasure_chest_game		
+place.market.shooting_gallery	0	Market	Market	place	other	count 1 line minigame.market.castle_town_shooting_gallery		
+place.market.bazaar	0	Market	Market	place	other			
+place.market.bombchu_bowling_alley	0	Market	Market	place	other	count 2 line minigame.market.bombchu_bowling_level_1,line heart.market.bombchu_bowling		
+place.market.bombchu_shop	0	Market	Market	place	other			
+prize.zora_domain.adult_zora	2	ZoraDomain	ZoraDomain	prize	item	bool IsGet.Armor_Adult_Zora 0		
+place.zora_domain.zora_shop	2	ZoraDomain	ZoraDomain	place	other	count 1 line prize.zora_domain.adult_zora		
+prize.zora_domain.silver_scale	2	ZoraDomain	ZoraDomain	prize	item	bool IsGet.Item_Scale_Silver 0		
+place.zora_domain.diving_game	2	ZoraDomain	ZoraDomain	place	other	count 1 line prize.zora_domain.silver_scale		
+place.zora_fountain.great_fairy_of_farore	3	ZoraFountain	ZoraFountain	place	other	count 1 line fairy.zora_fountain.farores_wind		
+place.zora_river.bean_seller	2	ZoraRiver	ZoraRiver	place	other	count 1 line bean.zora_river.magic_beans_the_bean_seller		
+place.zora_river.gossip_quest_rumor_65_frogs	2	ZoraRiver	ZoraRiver	place	other	count 2 line heart.zora_river.frogs_in_the_rain,line heart.zora_river.frogs_the_six_song_chorus		
+grotto.death_mountain_crater.dinolfos_grotto	6	DeathMountainCrater	DeathMountainCrater	grotto	other	count 1 line chest.death_mountain_crater.dinolfos_grotto_chest/at @DeathMountainCrater_Adult:DestinationAnchor:10/at @DeathMountainCrater_Child:DestinationAnchor:15		
+grotto.death_mountain_crater.upper_grotto	6	DeathMountainCrater	DeathMountainCrater	grotto	other	count 1 line chest.death_mountain_crater.upper_grotto_chest/at @DeathMountainCrater_Adult:DestinationAnchor:24/at @DeathMountainCrater_Child:DestinationAnchor:18		
+grotto.death_mountain_trail.grotto_1	2	DeathMountainTrail	DeathMountainTrail	grotto	other	at @DeathMountainTrail_Adult:DestinationAnchor:59/at @DeathMountainTrail_Child:DestinationAnchor:31		
+grotto.death_mountain_trail.grotto_2	2	DeathMountainTrail	DeathMountainTrail	grotto	other	at @DeathMountainTrail_Adult:DestinationAnchor:26/at @DeathMountainTrail_Child:DestinationAnchor:69		
+grotto.desert_colossus.grotto	9	DesertColossus	DesertColossus	grotto	other	count 1 line chest.desert_colossus.grotto_chest/at @DesertColossus_Adult:DestinationAnchor:15/at @DesertColossus_Child:DestinationAnchor:3		
+grotto.gerudo_fortress.grotto	5	GerudoFortress	GerudoFortress	grotto	other	count 1 line chest.gerudo_fortress.grotto_chest/at @GerudoFortress_Adult:DestinationAnchor:13		
+grotto.gerudo_valley.song_of_storms_grotto_visible	0	GerudoValley	GerudoValley	grotto	other	count 2 line chest.gerudo_valley.song_of_storms_grotto_visible_chest,line chest.gerudo_valley.song_of_storms_grotto_invisible_chest_adult/at @GerudoValley_Adult:DestinationAnchor:19/at @GerudoValley_Child:DestinationAnchor:23		
+grotto.gerudo_valley.octorok_grotto	0	GerudoValley	GerudoValley	grotto	other	count 1 line chest.gerudo_valley.octorok_grotto_chest/at @GerudoValley_Adult:DestinationAnchor:29/at @GerudoValley_Child:DestinationAnchor:5		
+grotto.goron_city.grotto	2	GoronCity	GoronCity	grotto	other	count 1 line chest.goron_city.goron_city_grotto_chest_2/at @GoronCity_Adult:DestinationAnchor:36/at @GoronCity_Child:DestinationAnchor:53		
+grotto.graveyard.grotto_1	0	Graveyard	Graveyard	grotto	other	at @Graveyard_Adult:DestinationAnchor:65/at @Graveyard_Child:DestinationAnchor:63		
+grotto.graveyard.shield_grave	0	Graveyard	Graveyard	grotto	other	count 1 line chest.graveyard.shield_grave_chest/at @Graveyard_Adult:DestinationAnchor:49/at @Graveyard_Child:DestinationAnchor:40		
+grotto.graveyard.heart_piece_grave	0	Graveyard	Graveyard	grotto	other	count 1 line heart.graveyard.heart_piece_grave_chest/at @Graveyard_Adult:DestinationAnchor:14/at @Graveyard_Child:DestinationAnchor:15		
+grotto.graveyard.hookshot	0	Graveyard	Graveyard	grotto	other	count 4 line chest.graveyard.hookshot_chest,line chest.graveyard.dampes_race_red_rupee_record_beaten,line chest.graveyard.dampes_race_blue_rupee_race_run_again,line heart.graveyard.dampes_race/at @Graveyard_Adult:DestinationAnchor:59		
+grotto.hyrule_castle.song_of_storms_grotto	1	HyruleCastle	HyruleCastle	grotto	other	count 1 line skulltula.hyrule_castle.song_of_storms_grotto/at @HyruleCastle:DestinationAnchor:3		
+grotto.hyrule_field.grotto_1	0	HyruleField	HyruleField	grotto	other	at @HyruleField_Adult:DestinationAnchor:24/at @HyruleField_Child:DestinationAnchor:159		
+grotto.hyrule_field.fairy_thought	0	HyruleField	HyruleField	grotto	other	count 2 line thought.hyrule_field.fairy_thought,line skulltula.hyrule_field.southeast_marsh_grotto/at @HyruleField_Adult:DestinationAnchor:78/at @HyruleField_Child:DestinationAnchor:212		
+grotto.hyrule_field.grotto_3	0	HyruleField	HyruleField	grotto	other	at @HyruleField_Adult:DestinationAnchor:117/at @HyruleField_Child:DestinationAnchor:194		
+grotto.hyrule_field.redead_grotto	0	HyruleField	HyruleField	grotto	other	count 1 line chest.hyrule_field.redead_grotto_chest/at @HyruleField_Adult:DestinationAnchor:97/at @HyruleField_Child:DestinationAnchor:30		
+grotto.hyrule_field.bomb_grotto_between_the_trees	0	HyruleField	HyruleField	grotto	other	count 1 line skulltula.hyrule_field.bomb_grotto_between_the_trees/at @HyruleField_Adult:DestinationAnchor:155/at @HyruleField_Child:DestinationAnchor:8		
+grotto.hyrule_field.grotto_6	0	HyruleField	HyruleField	grotto	other	at @HyruleField_Adult:DestinationAnchor:180/at @HyruleField_Child:DestinationAnchor:105		
+grotto.hyrule_field.field_business_scrub	0	HyruleField	HyruleField	grotto	other	count 1 line heart.hyrule_field.field_business_scrub/at @HyruleField_Adult:DestinationAnchor:158/at @HyruleField_Child:DestinationAnchor:101		
+grotto.hyrule_field.grotto_8	0	HyruleField	HyruleField	grotto	other	at @HyruleField_Adult:DestinationAnchor:67/at @HyruleField_Child:DestinationAnchor:52		
+grotto.kakariko_village.grotto_1	0	KakarikoVillage	KakarikoVillage	grotto	other	at @KakarikoVillage_Adult:DestinationAnchor:33/at @KakarikoVillage_Adult_Alternative:DestinationAnchor:41/at @KakarikoVillage_Child:DestinationAnchor:60		
+grotto.kakariko_village.open_grotto	0	KakarikoVillage	KakarikoVillage	grotto	other	count 1 line chest.kakariko_village.open_grotto_chest/at @KakarikoVillage_Adult:DestinationAnchor:36/at @KakarikoVillage_Adult_Alternative:DestinationAnchor:22/at @KakarikoVillage_Child:DestinationAnchor:19		
+grotto.kokiri_forest.song_of_storms_grotto	0	KokiriForest	KokiriForest	grotto	other	count 1 line chest.kokiri_forest.song_of_storms_grotto_chest/at @KokiriForest_Adult:DestinationAnchor:47/at @KokiriForest_Child:DestinationAnchor:67		
+grotto.lake_hylia.grotto	0	LakeHylia	LakeHylia	grotto	other	count 1 line chest.lake_hylia.grotto_chest/at @HyruleField_Adult:DestinationAnchor:83/at @HyruleField_Child:DestinationAnchor:230		
+grotto.lon_lon_ranch.grotto_1	0	LonLonRanch	LonLonRanch	grotto	other	at @HyruleField_Child:DestinationAnchor:144		
+prize.lost_wood.nutbag_medium	1	LostWood	LostWood	prize	item	bool Lostwood_Enemy_Scrub_Business_DekuNutsPouch_01 0		
+grotto.lost_wood.nutbag_medium	1	LostWood	LostWood	grotto	other	count 1 line prize.lost_wood.nutbag_medium/at @LostWood_Adult:DestinationAnchor:14/at @LostWood_Child:DestinationAnchor:53		
+grotto.lost_wood.grotto_2	1	LostWood	LostWood	grotto	other	at @LostWood_Adult:DestinationAnchor:48/at @LostWood_Child:DestinationAnchor:37		
+prize.lost_wood.stickbag_large	1	LostWood	LostWood	prize	item	bool LostWood_ScrubForestStage_SkullMaskEventLaunched 0		
+prize.lost_wood.nutbag_large	1	LostWood	LostWood	prize	item	bool LostWood_ScrubForestStage_TrueMaskEventLaunched 0		
+grotto.lost_wood.stickbag_large	1	LostWood	LostWood	grotto	other	count 2 line prize.lost_wood.stickbag_large,line prize.lost_wood.nutbag_large/at @LostWood_Adult:DestinationAnchor:33/at @LostWood_Child:DestinationAnchor:23		
+grotto.sacred_forest_meadow.wolfos_grotto	2	SacredForestMeadow	SacredForestMeadow	grotto	other	count 1 line chest.sacred_forest_meadow.wolfos_grotto_chest/at @SacredForestMeadow_Adult:DestinationAnchor:45/at @SacredForestMeadow_Child:DestinationAnchor:16		
+grotto.sacred_forest_meadow.grotto_2	2	SacredForestMeadow	SacredForestMeadow	grotto	other	at @SacredForestMeadow_Adult:DestinationAnchor:34/at @SacredForestMeadow_Child:DestinationAnchor:5		
+grotto.sacred_forest_meadow.song_of_time_grotto	2	SacredForestMeadow	SacredForestMeadow	grotto	other	count 1 line chest.sacred_forest_meadow.song_of_time_grotto_chest/at @SacredForestMeadow_Adult:DestinationAnchor:31/at @SacredForestMeadow_Child:DestinationAnchor:44		
+grotto.zora_domain.grotto_1	2	ZoraDomain	ZoraDomain	grotto	other	at @ZoraDomain_Adult:DestinationAnchor:4/at @ZoraDomain_Adult_Alternative:DestinationAnchor:14/at @ZoraDomain_Child:DestinationAnchor:28		
+grotto.zora_river.grotto_1	2	ZoraRiver	ZoraRiver	grotto	other	at @ZoraRiver_Adult:DestinationAnchor:49/at @ZoraRiver_Child:DestinationAnchor:52		
+grotto.zora_river.grotto_2	2	ZoraRiver	ZoraRiver	grotto	other	at @ZoraRiver_Adult:DestinationAnchor:5/at @ZoraRiver_Child:DestinationAnchor:15		
+grotto.zora_river.open_grotto	2	ZoraRiver	ZoraRiver	grotto	other	count 1 line chest.zora_river.open_grotto_chest/at @ZoraRiver_Adult:DestinationAnchor:46/at @ZoraRiver_Child:DestinationAnchor:57		
+silver.bottom_of_the_well.silver_rupee	8	BottomOfTheWell	BottomOfTheWell	silver	other	key @BottomOfTheWell:Obj_RupeeToken_Silver:5		
+silver.bottom_of_the_well.silver_rupee_2	8	BottomOfTheWell	BottomOfTheWell	silver	other	key @BottomOfTheWell:Obj_RupeeToken_Silver:3		
+silver.bottom_of_the_well.silver_rupee_3	8	BottomOfTheWell	BottomOfTheWell	silver	other	key @BottomOfTheWell:Obj_RupeeToken_Silver:2		
+silver.bottom_of_the_well.silver_rupee_4	8	BottomOfTheWell	BottomOfTheWell	silver	other	key @BottomOfTheWell:Obj_RupeeToken_Silver:1		
+silver.bottom_of_the_well.silver_rupee_5	8	BottomOfTheWell	BottomOfTheWell	silver	other	key @BottomOfTheWell:Obj_RupeeToken_Silver:4		
+scrub.bottom_of_the_well.business_scrub	8	BottomOfTheWell	BottomOfTheWell	scrub	item	at @BottomOfTheWell:Enemy_Scrub_Business		
+thought.bottom_of_the_well.fairy_thought	8	BottomOfTheWell	BottomOfTheWell	thought	other	bool HaveReadHrlField_Note23 0/at @BottomOfTheWell:HrlField_Note_23		
+warp.death_mountain_crater.warp_pad_bolero_of_fire	6	DeathMountainCrater	DeathMountainCrater	warp	other	at @DeathMountainCrater_Adult:Obj_DeathMtCrater_WarpPoint_A_01/at @DeathMountainCrater_Child:Obj_DeathMtCrater_WarpPoint_A_01		
+gossip.death_mountain_crater.gossip_stone	6	DeathMountainCrater	DeathMountainCrater	gossip	other	at @DeathMountainCrater_Adult:Obj_GossipStone_A_01:2/at @DeathMountainCrater_Child:Obj_GossipStone_A_01:2		
+song.death_mountain_crater.bolero_of_fire	6	DeathMountainCrater	DeathMountainCrater	song	item	bool IsGet.Item_Melody_FireBolero 0/at @DeathMountainCrater_Adult:DestinationAnchor:16	bool IsGet.Item_Hookshot 0/bool IsGet.Item_Longshot 0/bool IsGet.Armor_Adult_HoverBoot 0	
+scrub.death_mountain_crater.business_scrub	6	DeathMountainCrater	DeathMountainCrater	scrub	item	line heart.death_mountain_crater.crater_business_scrub/at @DeathMountainCrater_Child:Enemy_Scrub_Business		
+gossip.death_mountain_trail.gossip_stone	2	DeathMountainTrail	DeathMountainTrail	gossip	other	at @DeathMountainTrail_Adult:Obj_GossipStone_A_01:1/at @DeathMountainTrail_Child:Obj_GossipStone_A_01:2		
+gift.death_mountain_trail.biggoron_sword	2	DeathMountainTrail	DeathMountainTrail	gift	item	count 3 line trade.death_mountain_trail.trade_12_of_12_biggoron_sword,line trade.death_mountain_trail.trade_11_of_12_biggoron_receipt,line trade.death_mountain_trail.trade_8_of_12_prescription/at @DeathMountainTrail_Adult:Npc_Goron_Biggoron_Adult	bool IsGet.Item_ClaimCheck 0	
+thought.death_mountain_trail.fairy_thought	2	DeathMountainTrail	DeathMountainTrail	thought	other	bool HaveReadHrlField_Note14 0/at @DeathMountainTrail_Child:HrlField_Note_14		
+warp.desert_colossus.warp_pad_requiem_of_spirit	9	DesertColossus	DesertColossus	warp	other	at @DesertColossus_Adult:Obj_DesertColossus_WarpPoint_A_01/at @DesertColossus_Child:Obj_DesertColossus_WarpPoint_A_01		
+gossip.desert_colossus.gossip_stone	9	DesertColossus	DesertColossus	gossip	other	at @DesertColossus_Adult:Obj_GossipStone_A_01/at @DesertColossus_Child:Obj_GossipStone_A_01		
+thought.desert_colossus.fairy_thought	9	DesertColossus	DesertColossus	thought	other	bool HaveReadHrlField_Note25 0/at @DesertColossus_Adult:HrlField_Note_25/at @DesertColossus_Child:HrlField_Note_25		
+song.desert_colossus.requiem_of_spirit	9	DesertColossus	DesertColossus	song	item	bool IsGet.Item_Melody_SpiritRequiem 0/at @DesertColossus_Child:EventRequestActor:5		
+gossip.dodongo_cavern.gossip_stone	2	DodongoCavern	DodongoCavern	gossip	other	at @DodongoCavern:Obj_GossipStone_A_01		
+scrub.dodongo_cavern.business_scrub	2	DodongoCavern	DodongoCavern	scrub	item	at @DodongoCavern:Enemy_Scrub_Business		
+thought.fire_temple.fairy_thought	6	FireTemple	FireTemple	thought	other	bool HaveReadHrlField_Note20 0/at @FireTemple:HrlField_Note_20		
+thought.forest_temple.fairy_thought_1	5	ForestTemple	ForestTemple	thought	other	bool HaveReadHrlField_Note19 0/at @ForestTemple:HrlField_Note_19:2		
+thought.forest_temple.fairy_thought	5	ForestTemple	ForestTemple	thought	other	bool HaveReadHrlField_Note19 0/at @ForestTemple:HrlField_Note_19:1		
+cow.gerudo_fortress.cow	5	GerudoFortress	GerudoFortress	cow	other	at @GerudoFortress_Adult:Animal_Cow_GerudoFortress		
+prize.gerudo_fortress.gerudo_membership_card	5	GerudoFortress	GerudoFortress	prize	item	bool IsGet.Item_Token_Gerudo 0		
+gift.gerudo_fortress.gerudo_membership_card	5	GerudoFortress	GerudoFortress	gift	item	count 1 line prize.gerudo_fortress.gerudo_membership_card/at @GerudoFortress_Adult:Npc_Gerudo_001:3		
+silver.gerudo_training_ground.silver_rupee_1	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:17		
+silver.gerudo_training_ground.silver_rupee_2	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:1		
+silver.gerudo_training_ground.silver_rupee_3	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:4		
+silver.gerudo_training_ground.silver_rupee_4	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:20		
+silver.gerudo_training_ground.silver_rupee_5	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:14		
+silver.gerudo_training_ground.silver_rupee_6	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:8		
+silver.gerudo_training_ground.silver_rupee_7	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:16		
+silver.gerudo_training_ground.silver_rupee_8	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:13		
+silver.gerudo_training_ground.silver_rupee_9	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:12		
+silver.gerudo_training_ground.silver_rupee_10	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:10		
+silver.gerudo_training_ground.silver_rupee_11	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:18		
+silver.gerudo_training_ground.silver_rupee_12	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:3		
+silver.gerudo_training_ground.silver_rupee_13	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:2		
+silver.gerudo_training_ground.silver_rupee_14	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:7		
+silver.gerudo_training_ground.silver_rupee_15	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:5		
+silver.gerudo_training_ground.silver_rupee_16	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:6		
+silver.gerudo_training_ground.silver_rupee_17	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:15		
+silver.gerudo_training_ground.silver_rupee_18	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:9		
+silver.gerudo_training_ground.silver_rupee_19	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:11		
+silver.gerudo_training_ground.silver_rupee_20	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:19		
+gossip.gerudo_valley.gossip_stone	0	GerudoValley	GerudoValley	gossip	other	at @GerudoValley_Adult:Obj_GossipStone_A_01/at @GerudoValley_Child:Obj_GossipStone_A_01		
+gift.gerudo_valley.broken_goron_sword	0	GerudoValley	GerudoValley	gift	item	count 1 line trade.gerudo_valley.trade_7_of_12_broken_goron_sword/at @GerudoValley_Adult:Npc_Hylia_012_Adult		
+cow.gerudo_valley.cow	0	GerudoValley	GerudoValley	cow	other	at @GerudoValley_Child:Animal_Cow_GerudoValley		
+gossip.goron_city.gossip_stone	2	GoronCity	GoronCity	gossip	other	at @GoronCity_Adult:Obj_GossipStone_A_01:1/at @GoronCity_Child:Obj_GossipStone_A_01:1		
+gossip.goron_city.gossip_stone_2	2	GoronCity	GoronCity	gossip	other	at @GoronCity_Adult:Obj_GossipStone_A_01:2/at @GoronCity_Child:Obj_GossipStone_A_01:2		
+prize.goron_city.giants_knife	2	GoronCity	GoronCity	prize	item	bool IsGet.Weapon_Sword_Giant 0		
+gift.goron_city.giants_knife	2	GoronCity	GoronCity	gift	item	count 1 line prize.goron_city.giants_knife/at @GoronCity_Adult:Npc_Goron_Medigoron_Adult	bool IsGet.Item_Wallet_Medium 0/bool IsGet.Item_Wallet_Large 0	
+prize.goron_city.goron_tunic	2	GoronCity	GoronCity	prize	item	bool IsGet.Armor_Adult_Goron 0		
+gift.goron_city.goron_tunic	2	GoronCity	GoronCity	gift	item	count 1 line prize.goron_city.goron_tunic/at @GoronCity_Adult:Npc_Goron_DaruniaJr_Adult:3	bool IsGet.Item_BombBag_Small 0/bool IsGet.Item_Bombchu 0/bool IsGet.Weapon_Range_Bow 0/bool IsGet.Armor_Child_Gauntlet_Goron 0/bool IsGet.Armor_Adult_Gauntlet_Silver 0/bool IsGet.Armor_Adult_Gauntlet_Gold 0	
+gift.goron_city.the_rolling_goron_bomb_bag	2	GoronCity	GoronCity	gift	item	count 1 line minigame.goron_city.the_rolling_goron_bomb_bag/at @GoronCity_Child:Npc_Goron_006_Child		
+prize.goron_city.gorons_bracelet	2	GoronCity	GoronCity	prize	item	bool IsGet.Armor_Child_Gauntlet_Goron 0		
+gift.goron_city.gorons_bracelet	2	GoronCity	GoronCity	gift	item	count 1 line prize.goron_city.gorons_bracelet/at @GoronCity_Child:Npc_Goron_Darunia_Child	bool IsGet.Item_Ocarina_Fairy 0/bool IsGet.Item_Ocarina_Time 0;bool IsGet.Item_Melody_ZeldaLullaby 0;bool IsGet.Item_Melody_SariaSong 0	
+warp.graveyard.warp_pad_nocturne_of_shadow	0	Graveyard	Graveyard	warp	other	at @Graveyard_Adult:Obj_Graveyard_WarpPoint_A_01/at @Graveyard_Child:Obj_Graveyard_WarpPoint_A_01		
+gossip.graveyard.gossip_stone	0	Graveyard	Graveyard	gossip	other	at @Graveyard_Adult:Obj_GossipStone_A_01/at @Graveyard_Child:Obj_GossipStone_A_01		
+thought.graveyard.fairy_thought_1	0	Graveyard	Graveyard	thought	other	bool HaveReadHrlField_Note16 0/at @Graveyard_Adult:HrlField_Note_16:2/at @Graveyard_Child:HrlField_Note_16:1		
+thought.graveyard.fairy_thought	0	Graveyard	Graveyard	thought	other	bool HaveReadHrlField_Note16 0/at @Graveyard_Adult:HrlField_Note_16:1/at @Graveyard_Child:HrlField_Note_16:2		
+song.graveyard.suns_song	0	Graveyard	Graveyard	song	item	bool IsGet.Item_Melody_SunSong 0/at @Graveyard_Child:Obj_Graveyard_Tombstone_A_03	bool IsGet.Item_Ocarina_Fairy 0/bool IsGet.Item_Ocarina_Time 0;bool IsGet.Item_Melody_ZeldaLullaby 0	
+gossip.hyrule_castle.gossip_stone	1	HyruleCastle	HyruleCastle	gossip	other	at @HyruleCastle:Obj_GossipStone_A_01:2		
+gossip.hyrule_castle.gossip_stone_2	1	HyruleCastle	HyruleCastle	gossip	other	at @HyruleCastle:Obj_GossipStone_A_01:3		
+song.hyrule_castle.zeldas_lullaby	1	HyruleCastle	HyruleCastle	song	item	bool IsGet.Item_Melody_ZeldaLullaby 0/at @HyruleCastle:DestinationAnchor:5	bool IsGet.Item_WeirdEgg 0	
+thought.hyrule_field.fairy_thought	0	HyruleField	HyruleField	thought	other	bool HaveReadHrlField_Note12 0/at @HyruleField_Adult:HrlField_Note_12/at @HyruleField_Child:HrlField_Note_12		
+poe.hyrule_field.big_poe_west_of_the_ranch	0	HyruleField	HyruleField	poe	other	poe @HyruleField_Adult:Enemy_Poe_Big:10		
+poe.hyrule_field.big_poe_east_of_the_ranch	0	HyruleField	HyruleField	poe	other	poe @HyruleField_Adult:Enemy_Poe_Big:2		
+poe.hyrule_field.big_poe_hill_south_of_kokiri_forest	0	HyruleField	HyruleField	poe	other	poe @HyruleField_Adult:Enemy_Poe_Big:1		
+poe.hyrule_field.big_poe_south_of_the_ranch	0	HyruleField	HyruleField	poe	other	poe @HyruleField_Adult:Enemy_Poe_Big:6		
+poe.hyrule_field.big_poe_ranch_road	0	HyruleField	HyruleField	poe	other	poe @HyruleField_Adult:Enemy_Poe_Big:8		
+thought.hyrule_field.fairy_thought_2	0	HyruleField	HyruleField	thought	other	bool HaveReadHrlField_Note11 0/at @HyruleField_Adult:HrlField_Note_11		
+poe.hyrule_field.big_poe_southwest_of_the_ranch	0	HyruleField	HyruleField	poe	other	poe @HyruleField_Adult:Enemy_Poe_Big:3		
+poe.hyrule_field.big_poe_gerudo_valley_incline	0	HyruleField	HyruleField	poe	other	poe @HyruleField_Adult:Enemy_Poe_Big:5		
+poe.hyrule_field.big_poe_lake_hylia_wetlands	0	HyruleField	HyruleField	poe	other	poe @HyruleField_Adult:Enemy_Poe_Big:4		
+poe.hyrule_field.big_poe_castle_moat	0	HyruleField	HyruleField	poe	other	poe @HyruleField_Adult:Enemy_Poe_Big:7		
+poe.hyrule_field.big_poe_castle_road_sign	0	HyruleField	HyruleField	poe	other	poe @HyruleField_Adult:Enemy_Poe_Big:9		
+thought.hyrule_field.fairy_thought_3	0	HyruleField	HyruleField	thought	other	bool HaveReadHrlField_Note07 0/at @HyruleField_Adult:HrlField_Note_07		
+thought.hyrule_field.fairy_thought_4	0	HyruleField	HyruleField	thought	other	bool HaveReadHrlField_Note00 0/at @HyruleField_Child:HrlField_Note_00		
+thought.hyrule_field.fairy_thought_5	0	HyruleField	HyruleField	thought	other	bool HaveReadHrlField_Note08 0/at @HyruleField_Child:HrlField_Note_08		
+thought.hyrule_field.fairy_thought_6	0	HyruleField	HyruleField	thought	other	bool HaveReadHrlField_Note09 0/at @HyruleField_Child:HrlField_Note_09		
+thought.hyrule_field.fairy_thought_7	0	HyruleField	HyruleField	thought	other	bool HaveReadHrlField_Note04 0/at @HyruleField_Child:HrlField_Note_04		
+thought.hyrule_field.fairy_thought_8	0	HyruleField	HyruleField	thought	other	bool HaveReadHrlField_Note10 0/at @HyruleField_Child:HrlField_Note_10		
+thought.hyrule_field.fairy_thought_9	0	HyruleField	HyruleField	thought	other	bool HaveReadHrlField_Note02 0/at @HyruleField_Child:HrlField_Note_02		
+prize.hyrule_field.ocarina_of_time	0	HyruleField	HyruleField	prize	item	bool IsGet.Item_Ocarina_Time 0		
+gift.hyrule_field.ocarina_of_time	0	HyruleField	HyruleField	gift	item	count 1 line prize.hyrule_field.ocarina_of_time/at @HyruleField_Child:Obj_Ocarina_Time_A_01	bool IsGet.Item_Stone_Forest 0;bool IsGet.Item_Stone_Fire 0;bool IsGet.Item_Stone_Water 0	
+song.hyrule_field.song_of_time	0	HyruleField	HyruleField	song	item	bool IsGet.Item_Melody_TimeSong 0/at @HyruleField_Child:EventRequestActor:18	bool IsGet.Item_Stone_Forest 0;bool IsGet.Item_Stone_Fire 0;bool IsGet.Item_Stone_Water 0	
+thought.ice_cavern.fairy_thought	4	IceCavern	IceCavern	thought	other	bool HaveReadHrlField_Note21 0/at @IceCavern:HrlField_Note_21		
+silver.ice_cavern.silver_rupee	4	IceCavern	IceCavern	silver	other	key @IceCavern:Obj_RupeeToken_Silver:3		
+silver.ice_cavern.silver_rupee_2	4	IceCavern	IceCavern	silver	other	key @IceCavern:Obj_RupeeToken_Silver:4		
+silver.ice_cavern.silver_rupee_3	4	IceCavern	IceCavern	silver	other	key @IceCavern:Obj_RupeeToken_Silver:5		
+silver.ice_cavern.silver_rupee_4	4	IceCavern	IceCavern	silver	other	key @IceCavern:Obj_RupeeToken_Silver:7		
+silver.ice_cavern.silver_rupee_5	4	IceCavern	IceCavern	silver	other	key @IceCavern:Obj_RupeeToken_Silver:2		
+silver.ice_cavern.silver_rupee_6	4	IceCavern	IceCavern	silver	other	key @IceCavern:Obj_RupeeToken_Silver:10		
+silver.ice_cavern.silver_rupee_7	4	IceCavern	IceCavern	silver	other	key @IceCavern:Obj_RupeeToken_Silver:1		
+silver.ice_cavern.silver_rupee_8	4	IceCavern	IceCavern	silver	other	key @IceCavern:Obj_RupeeToken_Silver:8		
+silver.ice_cavern.silver_rupee_9	4	IceCavern	IceCavern	silver	other	key @IceCavern:Obj_RupeeToken_Silver:9		
+silver.ice_cavern.silver_rupee_10	4	IceCavern	IceCavern	silver	other	key @IceCavern:Obj_RupeeToken_Silver:6		
+song.ice_cavern.serenade_of_water	4	IceCavern	IceCavern	song	item	bool IsGet.Item_Melody_WaterSerenade 0/at @IceCavern:Obj_TBox_A_02_NoBake	min PouchData.BottleA.StockNum 0 1/min PouchData.BottleB.StockNum 0 1/min PouchData.BottleC.StockNum 0 1/min PouchData.BottleD.StockNum 0 1/min PouchData.BottleE.StockNum 0 1	
+silver.inside_ganon_castle.silver_rupee_1	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:11		
+silver.inside_ganon_castle.silver_rupee_2	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:2		
+silver.inside_ganon_castle.silver_rupee_3	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:3		
+silver.inside_ganon_castle.silver_rupee_4	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:4		
+silver.inside_ganon_castle.silver_rupee_5	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:6		
+silver.inside_ganon_castle.silver_rupee_6	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:17		
+silver.inside_ganon_castle.silver_rupee_7	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:7		
+silver.inside_ganon_castle.silver_rupee_8	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:9		
+silver.inside_ganon_castle.silver_rupee_9	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:12		
+silver.inside_ganon_castle.silver_rupee_10	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:14		
+silver.inside_ganon_castle.silver_rupee_11	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:15		
+silver.inside_ganon_castle.silver_rupee_12	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:10		
+silver.inside_ganon_castle.silver_rupee_13	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:8		
+silver.inside_ganon_castle.silver_rupee_14	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:13		
+silver.inside_ganon_castle.silver_rupee_15	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:16		
+silver.inside_ganon_castle.silver_rupee_16	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:5		
+silver.inside_ganon_castle.silver_rupee_17	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:1		
+silver.inside_ganon_castle.silver_rupee_18	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:20		
+silver.inside_ganon_castle.silver_rupee_19	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:19		
+silver.inside_ganon_castle.silver_rupee_20	10	InsideGanonCastle	InsideGanonCastle	silver	other	key @InsideGanonCastle:Obj_RupeeToken_Silver:18		
+scrub.inside_jabu_jabu_belly.business_scrub	3	InsideJabuJabuBelly	InsideJabuJabuBelly	scrub	item	at @InsideJabuJabuBelly:Enemy_Scrub_Business		
+cow.kakariko_village.cow	0	KakarikoVillage	KakarikoVillage	cow	other	at @KakarikoVillage_Adult:Animal_Cow/at @KakarikoVillage_Adult_Alternative:Animal_Cow/at @KakarikoVillage_Child:Animal_Cow		
+gift.kakariko_village.cojiro	0	KakarikoVillage	KakarikoVillage	gift	item	count 2 line trade.kakariko_village.trade_3_of_12_cojiro,line trade.kakariko_village.trade_1_of_12_pocket_egg/at @KakarikoVillage_Adult:Npc_Hylia_049_Adult		
+song.kakariko_village.song_of_storms	0	KakarikoVillage	KakarikoVillage	song	item	bool IsGet.Item_Melody_StormSong 0/at @KakarikoVillage_Adult:OcarinaPoint_Kakariko_WindmillHouse_Adult	bool IsGet.Item_Ocarina_Fairy 0/bool IsGet.Item_Ocarina_Time 0	
+song.kakariko_village.nocturne_of_shadow	0	KakarikoVillage	KakarikoVillage	song	item	bool IsGet.Item_Melody_ShadowNocturne 0/at @KakarikoVillage_Adult:Land_Kakariko_FlagStone_A_03:5	bool IsGet.Item_Medal_Forest 0;bool IsGet.Item_Medal_Fire 0;bool IsGet.Item_Medal_Water 0	
+gift.kakariko_village.kakarikos_cucco_lady	0	KakarikoVillage	KakarikoVillage	gift	item	count 1 line minigame.kakariko_village.kakarikos_cucco_lady/at @KakarikoVillage_Child:Npc_Hylia_049_Child		
+cow.kokiri_forest.cow_links_house	0	KokiriForest	KokiriForest	cow	other	at @KokiriForest_Adult:Animal_Cow_LinkHouse		
+gossip.kokiri_forest.gossip_stone	0	KokiriForest	KokiriForest	gossip	other	at @KokiriForest_Adult:Obj_GossipStone_A_01:4/at @KokiriForest_Child:Obj_GossipStone_A_01:3		
+gossip.kokiri_forest.gossip_stone_2	0	KokiriForest	KokiriForest	gossip	other	at @KokiriForest_Adult:Obj_GossipStone_A_01:3/at @KokiriForest_Child:Obj_GossipStone_A_01:2		
+gossip.kokiri_forest.gossip_stone_3	0	KokiriForest	KokiriForest	gossip	other	at @KokiriForest_Adult:Obj_GossipStone_A_01:1/at @KokiriForest_Child:Obj_GossipStone_A_01:1		
+scrub.kokiri_forest.business_scrub	0	KokiriForest	KokiriForest	scrub	item	bool LostWood_Enemy_Scrub_Business_DekuStickPouch_01 0/at @KokiriForest_Adult:Enemy_Scrub_Business		
+gossip.kokiri_forest.gossip_stone_4	0	KokiriForest	KokiriForest	gossip	other	at @KokiriForest_Adult:Obj_GossipStone_A_01:2/at @KokiriForest_Child:Obj_GossipStone_A_01:4		
+scrub.kokiri_forest.business_scrub_2	0	KokiriForest	KokiriForest	scrub	item	bool LostWood_Enemy_Scrub_Business_DekuStickPouch_01 0/at @KokiriForest_Child:Enemy_Scrub_Business		
+prize.kokiri_forest.fairy_ocarina	0	KokiriForest	KokiriForest	prize	item	bool IsGet.Item_Ocarina_Fairy 0		
+gift.kokiri_forest.fairy_ocarina	0	KokiriForest	KokiriForest	gift	item	count 1 line prize.kokiri_forest.fairy_ocarina/at @KokiriForest_Child:Npc_Kokiri_Saria_Child_OcarinaHolder	bool HavePlayedEvent.Dm_Deku_BossOut 0	
+warp.lake_hylia.warp_pad_serenade_of_water	0	LakeHylia	LakeHylia	warp	other	at @HyruleField_Adult:Obj_LakeHrl_WarpPoint_A_01/at @HyruleField_Child:Obj_LakeHrl_WarpPoint_A_01		
+gossip.lake_hylia.gossip_stone	0	LakeHylia	LakeHylia	gossip	other	at @HyruleField_Adult:Obj_GossipStone_A_01:4/at @HyruleField_Child:Obj_GossipStone_A_01:6		
+gossip.lake_hylia.gossip_stone_2	0	LakeHylia	LakeHylia	gossip	other	at @HyruleField_Adult:Obj_GossipStone_A_01:5/at @HyruleField_Child:Obj_GossipStone_A_01:1		
+gift.lake_hylia.specialty_eye_drops	0	LakeHylia	LakeHylia	gift	item	count 1 line trade.lake_hylia.trade_10_of_12_specialty_eye_drops/at @HyruleField_Adult:Npc_Hylia_045_Adult		
+prize.lake_hylia.fire_arrows	0	LakeHylia	LakeHylia	prize	item	bool IsGet.Item_Arrow_Fire 0		
+gift.lake_hylia.fire_arrows	0	LakeHylia	LakeHylia	gift	item	count 1 line prize.lake_hylia.fire_arrows/at @HyruleField_Adult:Obj_Arrow_Fire	bool IsGet.Weapon_Range_Bow 0;bool HavePlayedEvent.Dm_WaterTemple_BossOut 0	
+thought.lake_hylia.fairy_thought	0	LakeHylia	LakeHylia	thought	other	bool HaveReadHrlField_Note06 0/at @HyruleField_Child:HrlField_Note_06		
+song.lake_hylia.scarecrows_song	0	LakeHylia	LakeHylia	song	item	bool IsGet.Item_Melody_ScarecrowSong 0/at @HyruleField_Child:Npc_Pierre	bool IsGet.Item_Ocarina_Fairy 0/bool IsGet.Item_Ocarina_Time 0	
+prize.lake_hylia.bottle_letter	0	LakeHylia	LakeHylia	prize	item	bool IsGet.Item_Bottle_Letter 0		
+gift.lake_hylia.bottle_letter	0	LakeHylia	LakeHylia	gift	item	count 1 line prize.lake_hylia.bottle_letter/at @HyruleField_Child:Obj_Bottle_Letter	bool IsGet.Item_Scale_Silver 0	
+cow.hyrule_field.cow	0	HyruleField	HyruleField	cow	other	at @HyruleField_Adult:Animal_Cow:2/at @HyruleField_Child:Animal_Cow:3		
+cow.hyrule_field.cow_2	0	HyruleField	HyruleField	cow	other	at @HyruleField_Adult:Animal_Cow:3/at @HyruleField_Child:Animal_Cow:1		
+thought.lon_lon_ranch.fairy_thought	0	LonLonRanch	LonLonRanch	thought	other	bool HaveReadHrlField_Note15 0/at @HyruleField_Adult:HrlField_Note_15/at @HyruleField_Child:HrlField_Note_15		
+thought.lon_lon_ranch.fairy_thought_2	0	LonLonRanch	LonLonRanch	thought	other	bool HaveReadHrlField_Note01 0/at @HyruleField_Child:HrlField_Note_01		
+song.lon_lon_ranch.eponas_song	0	LonLonRanch	LonLonRanch	song	item	bool IsGet.Item_Melody_EponaSong 0/at @HyruleField_Child:Npc_Hylia_Malon_Child	bool IsGet.Item_Ocarina_Fairy 0/bool IsGet.Item_Ocarina_Time 0;bool Talon_AfterWakeUp 0	
+gift.lost_wood.odd_mushroom	1	LostWood	LostWood	gift	item	count 1 line trade.lost_wood.trade_4_of_12_odd_mushroom/at @LostWood_Adult:Npc_Hylia_017_Adult		
+gift.lost_wood.poachers_saw	1	LostWood	LostWood	gift	item	count 1 line trade.lost_wood.trade_6_of_12_poachers_saw/at @LostWood_Adult:Npc_Kokiri_Fado_Adult		
+scrub.lost_wood.business_scrub	1	LostWood	LostWood	scrub	item	at @LostWood_Child:Enemy_Scrub_Business:5		
+scrub.lost_wood.business_scrub_2	1	LostWood	LostWood	scrub	item	at @LostWood_Child:Enemy_Scrub_Business:2		
+gift.lost_wood.lost_woods_the_deku_scrubs_target	1	LostWood	LostWood	gift	item	count 1 line minigame.lost_wood.lost_woods_the_deku_scrubs_target/at @LostWood_Child:NPC_Scrub_Deku_TargetPractice		
+warp.market.warp_pad_prelude_of_light	0	Market	Market	warp	other	at @Market_Adult:Obj_TimeTemple_WarpPoint_A_01/at @Market_Child:Obj_TimeTemple_WarpPoint_A_01		
+gossip.market.gossip_stone	0	Market	Market	gossip	other	at @Market_Adult:Obj_GossipStone_A_01:1/at @Market_Child:Obj_GossipStone_A_01:1		
+gossip.market.gossip_stone_2	0	Market	Market	gossip	other	at @Market_Adult:Obj_GossipStone_A_01:2/at @Market_Child:Obj_GossipStone_A_01:3		
+gossip.market.gossip_stone_3	0	Market	Market	gossip	other	at @Market_Adult:Obj_GossipStone_A_01:3/at @Market_Child:Obj_GossipStone_A_01:4		
+gossip.market.gossip_stone_4	0	Market	Market	gossip	other	at @Market_Adult:Obj_GossipStone_A_01:4/at @Market_Child:Obj_GossipStone_A_01:2		
+prize.market.light_arrows	0	Market	Market	prize	item	bool IsGet.Item_Arrow_Light 0		
+gift.market.light_arrows	0	Market	Market	gift	item	count 1 line prize.market.light_arrows/at @Market_Adult:Npc_Hylia_Sheik_Adult	bool IsGet.Item_Medal_Shadow 0;bool IsGet.Item_Medal_Spirit 0	
+song.market.prelude_of_light	0	Market	Market	song	item	bool IsGet.Item_Melody_LightPrelude 0/at @Market_Adult:DestinationAnchor:19	bool IsGet.Item_Medal_Forest 0	
+prize.market.master_sword	0	Market	Market	prize	item	bool IsGet.Weapon_Sword_Master 0		
+gift.market.master_sword	0	Market	Market	gift	item	count 1 line prize.market.master_sword/at @Market_Child:Obj_TimeTemple_MasterSword_A_01	bool IsGet.Item_Stone_Forest 0;bool IsGet.Item_Stone_Fire 0;bool IsGet.Item_Stone_Water 0;bool IsGet.Item_Ocarina_Fairy 0/bool IsGet.Item_Ocarina_Time 0;bool IsGet.Item_Melody_TimeSong 0	
+warp.sacred_forest_meadow.warp_pad_minuet_of_forest	2	SacredForestMeadow	SacredForestMeadow	warp	other	at @SacredForestMeadow_Adult:Obj_WarpPoint_A_02/at @SacredForestMeadow_Child:Obj_WarpPoint_A_02		
+gossip.sacred_forest_meadow.gossip_stone	2	SacredForestMeadow	SacredForestMeadow	gossip	other	at @SacredForestMeadow_Adult:Obj_GossipStone_A_01:4/at @SacredForestMeadow_Child:Obj_GossipStone_A_01:1		
+gossip.sacred_forest_meadow.gossip_stone_2	2	SacredForestMeadow	SacredForestMeadow	gossip	other	at @SacredForestMeadow_Adult:Obj_GossipStone_A_01:2/at @SacredForestMeadow_Child:Obj_GossipStone_A_01:4		
+gossip.sacred_forest_meadow.gossip_stone_3	2	SacredForestMeadow	SacredForestMeadow	gossip	other	at @SacredForestMeadow_Adult:Obj_GossipStone_A_01:1/at @SacredForestMeadow_Child:Obj_GossipStone_A_01:3		
+song.sacred_forest_meadow.minuet_of_forest	2	SacredForestMeadow	SacredForestMeadow	song	item	bool IsGet.Item_Melody_ForestMinuet 0/at @SacredForestMeadow_Adult:DestinationAnchor:3		
+song.sacred_forest_meadow.sarias_song	2	SacredForestMeadow	SacredForestMeadow	song	item	bool IsGet.Item_Melody_SariaSong 0/at @SacredForestMeadow_Child:DestinationAnchor:33	bool IsGet.Item_Ocarina_Fairy 0/bool IsGet.Item_Ocarina_Time 0;bool IsGet.Item_Melody_ZeldaLullaby 0	
+scrub.shadow_temple.business_scrub	8	ShadowTemple	ShadowTemple	scrub	item	at @ShadowTemple:Enemy_Scrub_Business		
+silver.shadow_temple.silver_rupee	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:1		
+silver.shadow_temple.silver_rupee_2	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:3		
+silver.shadow_temple.silver_rupee_3	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:9		
+silver.shadow_temple.silver_rupee_4	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:13		
+silver.shadow_temple.silver_rupee_5	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:10		
+thought.shadow_temple.fairy_thought	8	ShadowTemple	ShadowTemple	thought	other	bool HaveReadHrlField_Note24 0/at @ShadowTemple:HrlField_Note_24		
+silver.shadow_temple.silver_rupee_6	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:5		
+silver.shadow_temple.silver_rupee_7	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:11		
+silver.shadow_temple.silver_rupee_8	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:15		
+silver.shadow_temple.silver_rupee_9	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:12		
+silver.shadow_temple.silver_rupee_10	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:7		
+silver.shadow_temple.silver_rupee_11	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:2		
+silver.shadow_temple.silver_rupee_12	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:4		
+silver.shadow_temple.silver_rupee_13	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:8		
+silver.shadow_temple.silver_rupee_14	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:14		
+silver.shadow_temple.silver_rupee_15	8	ShadowTemple	ShadowTemple	silver	other	key @ShadowTemple:Obj_RupeeToken_Silver:6		
+silver.spirit_temple.silver_rupee	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:9		
+silver.spirit_temple.silver_rupee_2	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:10		
+silver.spirit_temple.silver_rupee_3	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:3		
+silver.spirit_temple.silver_rupee_4	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:15		
+silver.spirit_temple.silver_rupee_5	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:12		
+silver.spirit_temple.silver_rupee_6	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:11		
+silver.spirit_temple.silver_rupee_7	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:5		
+silver.spirit_temple.silver_rupee_8	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:4		
+silver.spirit_temple.silver_rupee_9	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:6		
+silver.spirit_temple.silver_rupee_10	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:13		
+silver.spirit_temple.silver_rupee_11	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:14		
+silver.spirit_temple.silver_rupee_12	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:7		
+silver.spirit_temple.silver_rupee_13	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:8		
+silver.spirit_temple.silver_rupee_14	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:1		
+silver.spirit_temple.silver_rupee_15	9	SpiritTemple	SpiritTemple	silver	other	key @SpiritTemple:Obj_RupeeToken_Silver:2		
+thought.water_temple.fairy_thought	7	WaterTemple	WaterTemple	thought	other	bool HaveReadHrlField_Note22 0/at @WaterTemple:HrlField_Note_22		
+gossip.zora_domain.gossip_stone_1	2	ZoraDomain	ZoraDomain	gossip	other	at @ZoraDomain_Adult:Obj_GossipStone_A_02/at @ZoraDomain_Adult_Alternative:Obj_GossipStone_A_02/at @ZoraDomain_Child:Obj_GossipStone_A_01		
+gossip.zora_domain.gossip_stone	2	ZoraDomain	ZoraDomain	gossip	other	at @ZoraDomain_Adult:Obj_GossipStone_A_01/at @ZoraDomain_Adult_Alternative:Obj_GossipStone_A_01		
+prize.zora_domain.zora_tunic	2	ZoraDomain	ZoraDomain	prize	item	bool IsGet.Armor_Adult_Zora 0		
+gift.zora_domain.zora_tunic	2	ZoraDomain	ZoraDomain	gift	item	count 2 line prize.zora_domain.zora_tunic,line trade.zora_domain.trade_9_of_12_eyeball_frog/at @ZoraDomain_Adult:Npc_Zora_KingZora_adult	min PouchData.BottleA.StockNum 0 1/min PouchData.BottleB.StockNum 0 1/min PouchData.BottleC.StockNum 0 1/min PouchData.BottleD.StockNum 0 1/min PouchData.BottleE.StockNum 0 1;bool IsGet.Item_Stone_Water 0/bool HavePlayedEvent.Dm_InsideJabu_Jabu_BossIn 0	
+gossip.zora_fountain.gossip_stone	3	ZoraFountain	ZoraFountain	gossip	other	at @ZoraFountain_Adult:Obj_GossipStone_A_01:2/at @ZoraFountain_Child:Obj_GossipStone_A_01:1		
+gossip.zora_fountain.gossip_stone_2	3	ZoraFountain	ZoraFountain	gossip	other	at @ZoraFountain_Adult:Obj_GossipStone_A_01:1/at @ZoraFountain_Child:Obj_GossipStone_A_01:2		
+gossip.zora_river.gossip_stone	2	ZoraRiver	ZoraRiver	gossip	other	at @ZoraRiver_Adult:Obj_GossipStone_A_01:1/at @ZoraRiver_Child:Obj_GossipStone_A_01:4		
+gossip.zora_river.gossip_stone_2	2	ZoraRiver	ZoraRiver	gossip	other	at @ZoraRiver_Adult:Obj_GossipStone_A_01:4/at @ZoraRiver_Child:Obj_GossipStone_A_01:2		
+thought.zora_river.fairy_thought	2	ZoraRiver	ZoraRiver	thought	other	bool HaveReadHrlField_Note13 0/at @ZoraRiver_Child:HrlField_Note_13		
+scrub.hyrule_field.business_scrub	0	HyruleField	HyruleField	scrub	item	line heart.hyrule_field.field_business_scrub/at @HyruleField_Adult:Enemy_Scrub_Business		
+scrub.hyrule_field.business_scrub_2	0	HyruleField	HyruleField	scrub	item	line heart.hyrule_field.field_business_scrub/at @HyruleField_Child:Enemy_Scrub_Business:1		
+scrub.hyrule_field.business_scrub_3	0	HyruleField	HyruleField	scrub	item	at @HyruleField_Child:Enemy_Scrub_Business:2		
+scrub.hyrule_field.business_scrub_4	0	HyruleField	HyruleField	scrub	item	at @HyruleField_Child:Enemy_Scrub_Business:4		
+scrub.hyrule_field.business_scrub_5	0	HyruleField	HyruleField	scrub	item	at @HyruleField_Child:Enemy_Scrub_Business:3		
+scrub.lost_wood.business_scrub_3	1	LostWood	LostWood	scrub	item	bool Lostwood_Enemy_Scrub_Business_DekuNutsPouch_01 0/at @LostWood_Adult:Enemy_Scrub_Business:1		
+scrub.lost_wood.business_scrub_4	1	LostWood	LostWood	scrub	item	at @LostWood_Adult:Enemy_Scrub_Business:3		
+scrub.lost_wood.business_scrub_5	1	LostWood	LostWood	scrub	item	at @LostWood_Child:Enemy_Scrub_Business:1		
+scrub.lost_wood.business_scrub_6	1	LostWood	LostWood	scrub	item	bool Lostwood_Enemy_Scrub_Business_DekuNutsPouch_01 0/at @LostWood_Child:Enemy_Scrub_Business:3		

@@ -5,6 +5,7 @@ import { wrap, write } from "./font.ts";
 import { HUD_ROOTS } from "./hud-roots.ts";
 import { onOpt } from "./options.ts";
 import { pictureOf } from "./pictures.tsx";
+import { onStates } from "./status.ts";
 import { textOrEmpty, textsVersion } from "./texts.ts";
 import { HUD_CORNER_MARGIN, TINT } from "./theme.ts";
 
@@ -134,17 +135,18 @@ export function followTexts() {
     forgetPanels();
 }
 
-export function showPanel(entry: string | null, page: string, pinned: boolean) {
-  if (entry !== null && pinned !== pinLine) {
+export function showPanel(row: string | null, page: string, pinned: boolean) {
+  if (row !== null && pinned !== pinLine) {
     pinLine = pinned;
     drawPin(pinned);
   }
-  const key = entry === null ? "" : `${page}|${entry}`;
+  const key = row === null ? "" : `${page}|${row}`;
   if (key === shownKey)
     return;
   shownKey = key;
-  shownP = entry === null ? null : cached(described, key, () => prepare(describe(entry, page)));
+  shownP = row === null ? null : cached(described, key, () => prepare(describe(row, page)));
   updatePanel();
 }
 
 onOpt(["hints", "totals"], forgetPanels);
+onStates(forgetPanels);

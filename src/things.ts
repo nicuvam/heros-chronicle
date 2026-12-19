@@ -1,70 +1,41 @@
-import type { GameIcon } from "longshot";
+import type { GameIcon, GameIconKind } from "longshot";
 import { cached } from "./cached.ts";
-import { drawnRecord, entryPlace, listFor, PAGES, pageSlots, parsePlaceEntry, plainEntry, record, type Page,
-  type Rec, whenData } from "./data.ts";
+import { type KindName, PAGES, type PageMark, placementIndex, row as rowOf, rowsAt, type Row,
+  whenData } from "./data.ts";
+import { aloneInAFrame } from "./frames.ts";
 
 export type Spot = { xz: [number, number]; floor: number | undefined };
-export type Thing = Spot & { entry: string; rec: Rec };
+export type Thing = Spot & { row: Row };
 
 export const onFloor = (floor: number | undefined): { floor?: number } => (floor === undefined ? {} : { floor });
 
-const things = new Map<string, readonly Thing[]>();
-whenData(() => things.clear());
+const ICON_ROWS: Partial<Record<GameIconKind, readonly KindName[]>> = { chest: ["chest"], skull: ["skull"],
+  heart: ["heart", "container"], facility: ["place"] };
+const things = new Map<string, readonly Thing[]>(), collected = new Map<string, readonly Thing[]>();
+whenData(() => {
+  things.clear();
+  collected.clear();
+  aloneInAFrame(placementIndex);
+});
 
-const floorOf = (pg: Page, index: number | null | undefined) =>
-  (index === null || index === undefined ? undefined : (pg.low ?? 0) + index);
-
-function made(page: string): readonly Thing[] {
-  const pg = PAGES[page];
-  if (!pg)
-    return [];
-  const out: Thing[] = [];
-  pageSlots(pg).forEach(([entry, floor], i) => {
-    const rec = drawnRecord(entry), at = pg.pos?.[i];
-    if (rec && at)
-      out.push({ entry: plainEntry(page, entry), rec, xz: [at[0], at[1]], floor: floorOf(pg, floor) });
+const withRows = (marks: readonly PageMark[] | undefined): readonly Thing[] =>
+  (marks ?? []).flatMap(([id, x, z, floor]) => {
+    const r = rowOf(id);
+    return r ? [{ row: r, xz: [x, z] as [number, number], floor }] : [];
   });
-  for (const [id, x, z, floor] of pg.chests ?? []) {
-    const rec = record(id);
-    if (rec)
-      out.push({ entry: id, rec, xz: [x, z], floor: floorOf(pg, floor) });
-  }
-  return out;
-}
 
 export function thingsOn(page: string): readonly Thing[] {
-  return cached(things, page, made);
+  return cached(things, page, () => withRows(PAGES[page]?.things));
 }
 
-export function spotOf(page: string, entry: string): Spot | null {
-  const thing = thingsOn(page).find((t) => t.entry === entry);
-  if (thing)
-    return thing;
-  const xz = entryPlace(page, entry);
-  return xz ? { xz: [xz[0], xz[1]], floor: undefined } : null;
+export function collectedOn(page: string): readonly Thing[] {
+  return cached(collected, page, () => withRows(PAGES[page]?.collect));
 }
 
-const SAME_SPOT = 0.5;
-const near = (a: readonly number[], b: readonly number[]) =>
-  Math.abs(a[0] - b[0]) < SAME_SPOT && Math.abs(a[1] - b[1]) < SAME_SPOT;
-
-function gamePlaceAt(page: string, xz: readonly number[]): string | undefined {
-  const pos = PAGES[page]?.pos;
-  const found = listFor(page).find((e, k) => parsePlaceEntry(e) && pos?.[k] && near(pos[k], xz));
-  return found ? plainEntry(page, found) : undefined;
+export function spotOf(page: string, id: string): Thing | null {
+  const isIt = (t: Thing) => t.row.id === id;
+  return thingsOn(page).find(isIt) ?? collectedOn(page).find(isIt) ?? null;
 }
 
-export function gameIconEntry(g: GameIcon): string | undefined {
-  const page = g.at.page, xz = g.at.xz;
-  switch (g.kind) {
-    case "chest":
-      return thingsOn(page).find((t) => t.rec.kind === "chest" && t.rec.placement === g.placement)?.entry;
-    case "skull":
-    case "heart":
-      return PAGES[page]?.collect?.find(([, x, z]) => near([x, z], xz))?.[0];
-    case "facility":
-      return gamePlaceAt(page, xz);
-    default:
-      return undefined;
-  }
-}
+export const gameIconRow = (g: GameIcon): Row | undefined =>
+  (g.placement ? rowsAt(g.placement).find((r) => ICON_ROWS[g.kind]?.includes(r.kind)) : undefined);

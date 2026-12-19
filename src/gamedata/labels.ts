@@ -1,6 +1,6 @@
 import { read } from "longshot/content";
 import { cached } from "../cached.ts";
-import { GAME } from "./table.ts";
+import { GAME } from "./tables.ts";
 
 type Item = Awaited<ReturnType<typeof read.item>>;
 type Queue = { most: number; running: number; waiting: (() => void)[] };
@@ -41,7 +41,7 @@ export class Labels {
       .catch(this.#or(`the item ${actor}`, null)));
   }
 
-  hasLabel(file: string, label: string): Promise<boolean> {
+  #hasLabel(file: string, label: string): Promise<boolean> {
     return cached(this.#labels, `${file}|${label}`, () => inTurn(this.#texts, () => read.text(file, label))
       .then((v) => v !== null, this.#or(`the game's text ${label}`, false)));
   }
@@ -58,37 +58,18 @@ export class Labels {
     return undefined;
   }
 
-  async firstNamed(candidates: readonly string[]): Promise<string | undefined> {
+  async #firstNamed(candidates: readonly string[]): Promise<string | undefined> {
     for (const c of candidates)
-      if (await this.hasLabel(GAME.pouch, `${c}${GAME.nameSuffix}`))
+      if (await this.#hasLabel(GAME.pouch, `${c}${GAME.nameSuffix}`))
         return c;
     return undefined;
   }
 
-  async packNames(item: string): Promise<string[]> {
-    const own = await this.#item(item);
-    return own ? [...(own.alias === null ? [] : [own.alias]), ...own.bundle] : [];
+  async wareName(item: string): Promise<string | undefined> {
+    const own = await this.#firstNamed([item]);
+    if (own)
+      return own;
+    const pack = await this.#item(item);
+    return this.#firstNamed(pack ? [...(pack.alias === null ? [] : [pack.alias]), ...pack.bundle] : []);
   }
-}
-
-export async function picturesOf(labels: Labels, items: Iterable<string>, into: Map<string, string | undefined>,
-  settled: () => void) {
-  await Promise.all([...items].map(async (item) => {
-    into.set(item, await labels.picture(item));
-    settled();
-  }));
-}
-
-async function nameOf(labels: Labels, item: string): Promise<string | undefined> {
-  if (await labels.firstNamed([item]))
-    return item;
-  return labels.firstNamed(await labels.packNames(item));
-}
-
-export async function probe(labels: Labels, items: Iterable<string>, into: Map<string, string | undefined>,
-  settled: () => void) {
-  await Promise.all([...items].map(async (item) => {
-    into.set(item, await nameOf(labels, item));
-    settled();
-  }));
 }

@@ -3,23 +3,23 @@ import { t } from "longshot/i18n";
 import { gameIcons, screen } from "longshot/map";
 import permissions from "longshot/permissions";
 import { modTime } from "longshot/stats";
-import { entryRecord, PAGES, RECORDS, type KindName, type Rec } from "./data.ts";
+import { PAGES, ROWS, row as rowOf, type KindName, type Row } from "./data.ts";
 import { describe } from "./describe.ts";
 import { buildPercent } from "./gamedata/build.ts";
 import { dataSource, readingNow } from "./gamedata/start.ts";
 import { MS_A_SECOND } from "./limits.ts";
 import { fitLogLine, refusalsNow } from "./log.ts";
 import { pageOn, shownScreen } from "./map-screens.ts";
-import { countersTotalsShown, drawnOn, markerThing } from "./markers.ts";
+import { countersTotalsShown, drawnOn, markedRow } from "./markers.ts";
 import { masterOn } from "./master.ts";
-import { namesRead } from "./names.ts";
+import { areaNameOf, namesRead } from "./names.ts";
 import { naviLastChoice, naviRestLeftMs } from "./navi-voice.ts";
 import { OPTION, type OptionId } from "./option-list.ts";
 import { choiceOf, isOn } from "./options.ts";
 import { currentPins, droppedPins, pinnedIds, pinnedOn } from "./pins.ts";
 import { hiddenAsOtherAge, settingOf } from "./shown.ts";
 import { isDone } from "./status.ts";
-import { regionName, textsVersion } from "./texts.ts";
+import { textsVersion } from "./texts.ts";
 import { thingsOn, type Thing } from "./things.ts";
 
 export type Tone = "good" | "warn" | "danger" | "ink";
@@ -29,7 +29,7 @@ export type MapFacts = { heading: string; refused: boolean; kinds: Table; game: 
 
 export const MOST_ROWS = 64;
 const MOD_PERMISSIONS = ["content.read", "state.read", "items.read", "map.draw", "navi", "ui.hud", "ui.settings",
-  "storage", "gfx.world", "romfs.read"];
+  "storage", "gfx.world"];
 const MOST_UNNAMED = 16, MOST_REPORT_LINES = 40;
 const BUSY_MS = 1, WARNED_MS = 2, STOPPED_MS = 50;
 const GAME_ICON_KINDS: readonly GameIconKind[] = ["chest", "skull", "heart", "boss", "tablet", "facility", "other"];
@@ -42,7 +42,7 @@ const capped = (head: string[], rows: string[][], total = rows.length): Table =>
 export const moreLines = (n: number) => (n > 0 ? [t("debug.more", { n: `${n}` })] : []);
 
 function areaName(page: string): string {
-  const name = regionName(page);
+  const name = areaNameOf(page);
   return name ? t("debug.map.name", { name, page }) : page;
 }
 
@@ -82,14 +82,14 @@ function scriptTile(): Tile {
 
 function dataTile(): Tile {
   const label = t("debug.tile.data"), source = dataSource();
-  const counts = t("debug.data.counts", { records: `${RECORDS.length}`, pages: `${Object.keys(PAGES).length}` });
+  const counts = t("debug.data.counts", { rows: `${ROWS.length}`, pages: `${Object.keys(PAGES).length}` });
   if (readingNow())
     return { label, value: t("debug.data.reading", { done: `${buildPercent()}` }), tone: "warn",
       sub: counts, said: t("debug.data.readingNow") };
   const tile = (value: string, tone: Tone, sub: string): Tile => ({ label, value, tone, sub, said: value });
   if (source.from === "game" && source.state === "failed")
     return tile(t("debug.data.failed"), "danger", source.error);
-  return RECORDS.length ? tile(t("debug.data.ready"), "good", counts) : tile(t("debug.data.waiting"), "warn", counts);
+  return ROWS.length ? tile(t("debug.data.ready"), "good", counts) : tile(t("debug.data.waiting"), "warn", counts);
 }
 
 function mapTile(): Tile {
@@ -132,12 +132,12 @@ const kindName = (kind: string) => t(`debug.kinds.${kind}`);
 function kindsTable(on: MapKind, page: string): Table {
   const counts = new Map<KindName, [onPage: number, shown: number, done: number]>();
   for (const thing of thingsOn(page)) {
-    const c = counts.get(thing.rec.kind) ?? [0, 0, 0];
+    const c = counts.get(thing.row.kind) ?? [0, 0, 0];
     c[0]++;
-    counts.set(thing.rec.kind, c);
+    counts.set(thing.row.kind, c);
   }
   for (const m of drawnHere(on, page)) {
-    const kind = markerThing(on, m.id)?.thing.rec.kind, c = kind && counts.get(kind);
+    const kind = rowOf(markedRow(m.data) ?? "")?.kind, c = kind && counts.get(kind);
     if (c)
       c[m.state === "todo" ? 1 : 2]++;
   }
@@ -168,7 +168,7 @@ function settingText(id: OptionId): string {
   return `${t(`page.opt.${id}.l`)}: ${value}`;
 }
 
-function decidedBy(r: Rec, on: MapKind): string {
+function decidedBy(r: Row, on: MapKind): string {
   if (!masterOn())
     return t("debug.map.iconsOff");
   if (hiddenAsOtherAge(r))
@@ -186,16 +186,16 @@ function namedRows(page: string, things: readonly Thing[]): readonly Named[] {
   if (kept?.texts === texts)
     return kept.rows;
   const rows = things.slice(0, MOST_ROWS)
-    .map((thing) => ({ thing, name: describe(thing.entry, page)[0]?.text || thing.entry }));
+    .map((thing) => ({ thing, name: describe(thing.row.id, page)[0]?.text || thing.row.id }));
   named.set(things, { texts, rows });
   return rows;
 }
 
 export function everyIcon(on: MapKind, page: string): Table {
   const pinned = pinnedIds(), things = thingsOn(page);
-  const rows = namedRows(page, things).map(({ thing, name }) => [name, kindName(thing.rec.kind),
+  const rows = namedRows(page, things).map(({ thing, name }) => [name, kindName(thing.row.kind),
     thing.floor === undefined ? "" : floorNumber(page, thing.floor),
-    yesNo(isDone(thing.rec)), yesNo(pinned.has(thing.rec.id)), decidedBy(thing.rec, on)]);
+    yesNo(isDone(thing.row)), yesNo(pinned.has(thing.row.id)), decidedBy(thing.row, on)]);
   return capped(["name", "kind", "floor", "done", "pinned", "setting"].map((h) => t(`debug.map.cols.${h}`)), rows,
     things.length);
 }
@@ -224,8 +224,8 @@ export function pinsTable(): Table {
   for (const p of currentPins()) {
     const c = byPage.get(p.page) ?? [0, 0];
     c[0]++;
-    const rec = entryRecord(p.entry);
-    c[1] += reads && rec && isDone(rec) ? 1 : 0;
+    const row = rowOf(p.row);
+    c[1] += reads && row && isDone(row) ? 1 : 0;
     byPage.set(p.page, c);
   }
   const rows = [...byPage].sort(([a, x], [b, y]) => Number(b === here) - Number(a === here) || y[0] - x[0])

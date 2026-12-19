@@ -1,7 +1,9 @@
 import { read } from "longshot/content";
 import { lang, langs } from "longshot/i18n";
-import { RECORDS, whenData, type Prize, type Rec } from "./data.ts";
-import { GAME } from "./gamedata/table.ts";
+import { PAGES, ROWS, whenData, type Row } from "./data.ts";
+import { aloneInAFrame } from "./frames.ts";
+import type { Stock } from "./data.ts";
+import { GAME, PRIZE_LOOKS } from "./gamedata/tables.ts";
 import { warnOnce, whenRefused } from "./log.ts";
 
 type Reader = (actor: string, language: string) => Promise<string | null>;
@@ -30,33 +32,35 @@ const personName: Reader = async (actor, language) => {
   return (alias ? await personText(alias, language) : null) ?? personText(actor, language);
 };
 
+const AREA = "map:";
+const areaName: Reader = async (key, language) => read.mapName(key.slice(AREA.length), { language });
+
 function wantItem(actor: string | undefined) {
   if (actor)
     readers.set(actor, itemName);
 }
 
-function wantPrizes(prizes: readonly Prize[] | undefined) {
-  if (prizes)
-    for (const p of prizes)
-      if (!p.stock) {
-        wantItem(p.item);
-        wantItem(p.or?.item);
-      }
+function wantStock(stock: readonly Stock[] | undefined) {
+  for (const s of stock ?? []) {
+    wantItem(s.item);
+    wantItem(s.or?.item);
+  }
 }
 
-function wantNamesOf(r: Rec) {
+function wantNamesOf(r: Row) {
   wantItem(r.drop);
   wantItem(r.instead?.has);
   wantItem(r.instead?.item);
-  wantPrizes(r.prizes);
-  wantPrizes(r.bottle?.prizes);
+  wantStock(r.stock);
+  wantStock(r.bottle?.stock);
+  for (const prize of r.prizes ?? [])
+    wantItem(PRIZE_LOOKS[prize]?.item);
   for (const kind in r.counts)
     if (kind.startsWith(GAME.rupee))
       wantItem(kind);
-  if (r.shop)
-    for (const v of r.shop)
-      for (const it of v.items)
-        wantItem(it.item);
+  for (const v of r.shop ?? [])
+    for (const it of v.items)
+      wantItem(it.item);
   if (r.who)
     readers.set(r.who, personName);
 }
@@ -93,6 +97,8 @@ export function gameName(actor: string): string | undefined {
   return names.get(actor) ?? "";
 }
 
+export const areaNameOf = (page: string): string => gameName(`${AREA}${page}`) ?? "";
+
 export function namesRead(most: number):
   { reading: boolean; read: number; all: number; unnamed: string[]; nameless: string[] } {
   const unnamed: string[] = [], nameless: string[] = [];
@@ -110,9 +116,11 @@ export function namesVersion(): number {
   return namesChanged;
 }
 
-whenData(() => {
+whenData(() => aloneInAFrame(() => {
   readers = new Map();
-  for (const r of RECORDS)
+  for (const r of ROWS)
     wantNamesOf(r);
+  for (const page of Object.keys(PAGES))
+    readers.set(`${AREA}${page}`, areaName);
   readAll(gameLanguage());
-});
+}));

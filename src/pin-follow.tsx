@@ -21,10 +21,9 @@ import { forgetTexts, guide, hasHeight, hasInfo, infoOf, inZone, NO_GUIDE, type 
   from "./pin-guide.ts";
 import { hidePinList, pinListHidden, showPinList } from "./pin-list.tsx";
 import { anyPins, currentPins, unpin, type Pin } from "./pins.ts";
-import { blocked } from "./rules.ts";
-import { gamePaused } from "./paused.ts";
+import { gamePaused, inPlay } from "./paused.ts";
 import { onMap } from "./shown.ts";
-import { canBeDone, inPlay, isDone } from "./status.ts";
+import { blocked, canBeDone, isDone } from "./status.ts";
 import { needsLine, note, textOrEmpty, textsVersion } from "./texts.ts";
 
 type NoticeReason = "near" | "reached" | "done";
@@ -70,7 +69,7 @@ function noticeCarriesHint(why: NoticeReason): boolean {
 }
 
 function hintLines(i: Info): string[] {
-  const texts = i.rec ? [note(i.rec.id, "h"), needsLine(i.rec.id)] : [];
+  const texts = i.row ? [note(i.row.id, "h"), needsLine(i.row.id)] : [];
   return texts.filter(Boolean).flatMap((text) => wrap(text, MORE_PX, HINT_W)).slice(0, HINT_LINES);
 }
 
@@ -83,7 +82,7 @@ function saidWaiting(): boolean {
     return false;
   const { why, i } = toSay;
   toSay = null;
-  const total = why !== "near" && i.rec ? areaLine(i.page, i.rec.kind) : "";
+  const total = why !== "near" && i.row ? areaLine(i.page, i.row.kind) : "";
   notice(textOrEmpty(`map.notice.${why}.t`), textOrEmpty(`map.notice.${why}.l`, { name: i.title }), i,
     [...(total ? [total] : []), ...(noticeCarriesHint(why) ? hintLines(i) : [])]);
   return true;
@@ -102,30 +101,30 @@ function forgetOnMap() {
 
 function unpinFor(p: Pin, why: string) {
   unpin(p);
-  debug(`${p.entry} (${p.page}): ${why}, unpinned`);
+  debug(`${p.row} (${p.page}): ${why}, unpinned`);
 }
 
 function unpinAuto(p: Pin, i: Info, why: "reached" | "done") {
   unpin(p);
   say(why, i);
-  debug(`${p.entry} ${why}: unpinned`);
+  debug(`${p.row} ${why}: unpinned`);
 }
 
 function doneSincePinned(s: PinState, i: Info): boolean {
-  return isOn("pins_auto") && !!s.undoneWhenPinned && !!i.rec && isDone(i.rec);
+  return isOn("pins_auto") && !!s.undoneWhenPinned && !!i.row && isDone(i.row);
 }
 
 function pinShown(s: PinState, i: Info, n: number): boolean {
   if (s.onMap === undefined || n % PIN_RECHECK_FRAMES === 0)
-    s.onMap = onMap(i.rec, i.page);
+    s.onMap = onMap(i.row, i.page);
   return s.onMap;
 }
 
 function pinWarn(s: PinState, i: Info, n: number): string {
   if (s.warn !== undefined && n % PIN_RECHECK_FRAMES !== 0)
     return s.warn;
-  const b = s.undoneWhenPinned && i.rec && !isDone(i.rec) ? blocked(i.rec) : null;
-  s.warn = b ? blockLine(b) : "";
+  const b = s.undoneWhenPinned && i.row && !isDone(i.row) ? blocked(i.row) : null;
+  s.warn = b && i.row ? blockLine(i.row.id, b) : "";
   return s.warn;
 }
 
@@ -203,7 +202,7 @@ export function updatePins({ frame: n }: Frame) {
       return;
     }
     if (play && s.undoneWhenPinned === undefined)
-      s.undoneWhenPinned = !!i.rec && canBeDone(i.rec) && !isDone(i.rec);
+      s.undoneWhenPinned = !!i.row && canBeDone(i.row) && !isDone(i.row);
     const g = play ? guide(i, st, me) : NO_GUIDE;
     seen.add(i.key);
     rows.push(i);

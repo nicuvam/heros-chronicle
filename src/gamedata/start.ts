@@ -22,14 +22,14 @@ export const dataSource = () => source;
 type GameState = Extract<DataSource, { from: "game" }>["state"];
 
 async function readGame(reads: string, finished: (state: GameState) => void) {
-  const { data, complete } = await new GameRead().read();
+  const { model, complete } = await new GameRead().read();
   await turnAlone();
-  useData(data);
+  useData(model);
   finished(complete ? "whole" : "partial");
   if (complete) {
     storing = true;
     try {
-      await store(data, reads);
+      await store(model, reads);
     } finally {
       storing = false;
     }

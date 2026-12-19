@@ -4,12 +4,12 @@ import { NAVI } from "./data.ts";
 import { drawNavi, GLOW_SWELL, NAVI_AT, NAVI_BOB_PX, type NaviLook, stepDue } from "./glow.ts";
 import { MAX_PINS } from "./limits.ts";
 import { isUp, pageOn, perScreen, SCREENS } from "./map-screens.ts";
-import { iconDrawn } from "./markers.ts";
+import { drawnSpotOf, iconDrawn } from "./markers.ts";
 import { masterOn } from "./master.ts";
 import { MARKS_MAP, MARKS_MINI } from "./option-list.ts";
 import { pinMarksOn } from "./options.ts";
 import { currentPins } from "./pins.ts";
-import { onFloor, spotOf, type Spot } from "./things.ts";
+import { onFloor, type Spot } from "./things.ts";
 
 type Shown = { page: string; spots: Spot[] };
 
@@ -48,8 +48,8 @@ function wanted(kind: MapKind): Shown {
   const page = pageOn(kind);
   if (!masterOn() || !isUp(kind) || !pinMarksOn(MARKS[kind]))
     return nothing;
-  const spots = currentPins().filter((p) => p.page === page && iconDrawn(kind, page, p.entry))
-    .flatMap((p) => spotOf(page, p.entry) ?? []);
+  const spots = currentPins().filter((p) => p.page === page && iconDrawn(kind, page, p.row))
+    .flatMap((p) => drawnSpotOf(page, p.row) ?? []);
   return { page, spots };
 }
 

@@ -1,15 +1,15 @@
 import type { Value } from "longshot";
 import { global } from "longshot/storage";
-import type { Data, Page, Rec } from "../data.ts";
 import { orIfRefused, warn, whenRefused } from "../log.ts";
+import type { Line, Model, Page, Row } from "./model.ts";
 import { turn, turnAlone } from "./steps.ts";
-import { BUILD } from "./table.ts";
+import { BUILD } from "./tables.ts";
 
-export type Key = { reads: string; build: string; recordParts: number; pageParts: number };
+export type Key = { reads: string; build: string; rowParts: number; lineParts: number; pageParts: number };
 
 const STORED = "gamedata/", KEY = `${STORED}key`;
-const PARTS = { records: `${STORED}records/`, pages: `${STORED}pages/` };
-const RECORDS_A_VALUE = 20, PAGES_A_VALUE = 2;
+const PARTS = { rows: `${STORED}rows/`, lines: `${STORED}lines/`, pages: `${STORED}pages/` };
+const ROWS_A_VALUE = 40, LINES_A_VALUE = 80, PAGES_A_VALUE = 2;
 
 function chunks<T>(items: readonly T[], size: number): T[][] {
   return Array.from({ length: Math.ceil(items.length / size) }, (_, i) => items.slice(i * size, (i + 1) * size));
@@ -33,20 +33,20 @@ function parts<T>(get: (name: string) => Value | null, prefix: string, count: nu
 
 const isObject = (v: unknown): v is Record<string, unknown> => !!v && typeof v === "object";
 const isText = (v: unknown) => typeof v === "string";
-const isRecord = (r: unknown): r is Rec => isObject(r) && isText(r.id) && isText(r.kind);
+const isRow = (r: unknown): r is Row => isObject(r) && isText(r.id) && isText(r.kind);
 const isCount = (n: unknown) => Number.isSafeInteger(n) && (n as number) >= 0;
-const areNames = (l: unknown) => Array.isArray(l) && l.every(isText);
-const areLists = (l: unknown) => Array.isArray(l) && l.every(Array.isArray);
-const isPageData = (pg: unknown) => isObject(pg) && areNames(pg.list) && Array.isArray(pg.floors) &&
-  pg.floors.every(areNames) && [pg.collect, pg.chests].every((spots) => spots === undefined || areLists(spots));
-const isPage = (p: unknown): p is [string, Page] =>
-  Array.isArray(p) && p.length === 2 && isText(p[0]) && isPageData(p[1]);
+const isThing = (t: unknown) => Array.isArray(t) && isText(t[0]) && typeof t[1] === "number" &&
+  typeof t[2] === "number";
+const isNamed = <T>(is: (v: unknown) => boolean) => (p: unknown): p is [string, T] =>
+  Array.isArray(p) && p.length === 2 && isText(p[0]) && is(p[1]);
+const isLine = isNamed<Line>(isObject);
+const isPage = isNamed<Page>((pg) => isObject(pg) && Array.isArray(pg.things) && pg.things.every(isThing));
 const isKey = (k: unknown): k is Key => isObject(k) && [k.reads, k.build].every(isText) &&
-  isCount(k.recordParts) && isCount(k.pageParts);
+  [k.rowParts, k.lineParts, k.pageParts].every(isCount);
 
 export type NotStored = "none" | "game" | "mod" | "broken" | "unreadable";
 
-export function storedOrWhy(get: (name: string) => Value | null, reads: string): Data | NotStored {
+export function storedOrWhy(get: (name: string) => Value | null, reads: string): Model | NotStored {
   const key = get(KEY);
   if (key === null)
     return "none";
@@ -56,12 +56,14 @@ export function storedOrWhy(get: (name: string) => Value | null, reads: string):
     return "mod";
   if (key.reads !== reads)
     return "game";
-  const records = parts(get, PARTS.records, key.recordParts, isRecord);
+  const rows = parts(get, PARTS.rows, key.rowParts, isRow);
+  const lines = parts(get, PARTS.lines, key.lineParts, isLine);
   const pages = parts(get, PARTS.pages, key.pageParts, isPage);
-  return records && pages ? { records, pages: Object.fromEntries(pages) } : "broken";
+  return rows && lines && pages ? { rows, lines: Object.fromEntries(lines), pages: Object.fromEntries(pages) }
+    : "broken";
 }
 
-export function cachedCopy(reads: string): Data | NotStored {
+export function cachedCopy(reads: string): Model | NotStored {
   return orIfRefused(() => storedOrWhy((name) => global.get(name), reads), (e) => {
     warn("the stored map data can't be read: read from the game again", e);
     return "unreadable";
@@ -74,18 +76,20 @@ export function forgetStored() {
 
 type Stored = [name: string, value: Value];
 
-export function storedValues(data: Data, reads: string): { parts: Stored[]; key: Stored } {
-  const records = chunks(data.records, RECORDS_A_VALUE), pages = chunks(Object.entries(data.pages), PAGES_A_VALUE);
-  const key: Key = { reads, build: BUILD, recordParts: records.length, pageParts: pages.length };
-  const parts = [...records.map((r, i) => [`${PARTS.records}${i}`, r] as const),
+export function storedValues(model: Model, reads: string): { parts: Stored[]; key: Stored } {
+  const rows = chunks(model.rows, ROWS_A_VALUE), lines = chunks(Object.entries(model.lines), LINES_A_VALUE);
+  const pages = chunks(Object.entries(model.pages), PAGES_A_VALUE);
+  const key: Key = { reads, build: BUILD, rowParts: rows.length, lineParts: lines.length, pageParts: pages.length };
+  const parts = [...rows.map((r, i) => [`${PARTS.rows}${i}`, r] as const),
+    ...lines.map((l, i) => [`${PARTS.lines}${i}`, l] as const),
     ...pages.map((p, i) => [`${PARTS.pages}${i}`, p] as const)];
   return { parts: parts.map(([name, value]): Stored => [name, value as unknown as Value]),
     key: [KEY, key as unknown as Value] };
 }
 
-export async function store(data: Data, reads: string) {
+export async function store(model: Model, reads: string) {
   try {
-    const { parts, key } = storedValues(data, reads);
+    const { parts, key } = storedValues(model, reads);
     global.remove(KEY);
     for (const [name, value] of parts) {
       await turnAlone();

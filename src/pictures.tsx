@@ -1,5 +1,5 @@
 import { Icon, Image, styles, type StyleRef, type UiElement } from "longshot/ui";
-import { isKind, KINDS, LOOKS } from "./data.ts";
+import { isKind, LOOKS } from "./data.ts";
 
 export type Picture = { pic?: string; icon?: "heart"; img?: string; map?: string };
 
@@ -12,8 +12,8 @@ const ownScale = styles(Object.fromEntries(Object.values(LOOKS.kinds).flatMap((l
 export function ownKindPicture(kind: string): Picture | null {
   if (!isKind(kind))
     return null;
-  const pic = KINDS[kind].pic, icon = LOOKS.kinds[kind]?.icon;
-  return pic ? { pic } : !icon ? null : "file" in icon ? { img: icon.file } : { map: icon.game };
+  const icon = LOOKS.kinds[kind]?.icon;
+  return !icon ? null : "file" in icon ? { img: icon.file } : { map: icon.game };
 }
 
 export function pictureOf(p: Picture, style: StyleRef): UiElement | null {

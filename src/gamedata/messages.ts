@@ -1,23 +1,25 @@
 import type { Value } from "longshot";
-import type { Data, Page, Rec } from "../data.ts";
+import type { KindName, Line, Model, Page, Row } from "./model.ts";
 
-export type Built = { data: Data; complete: boolean };
-export type Stage = "reads" | "build" | "layout" | "labels" | "delivery";
+export const ROW_KINDS: Readonly<Record<string, KindName>> = { chest: "chest", skulltula: "skull", heart: "heart",
+  bean: "bean" };
+
+export type CatalogueRow = { id: string; kind: string; placements: string[]; heartFlag?: string };
+export type Built = { model: Model; complete: boolean };
+export type Stage = "pages" | "reads" | "labels" | "layout" | "delivery";
 
 export type ToBuilder =
-  | { build: true }
-  | { file: string; size: number; at: number; bytes: string }
-  | { filesSent: true }
+  | { build: CatalogueRow[] }
   | { flags: boolean[] }
   | { go: true };
 
 export type FromBuilder =
-  | { took: true }
   | { progress: [stage: Stage, share: number] }
   | { askFlags: string[] }
   | { pause: true }
-  | { records: Rec[] }
-  | { pages: [string, Page][] }
+  | { rows: Row[] }
+  | { lines: [id: string, line: Line][] }
+  | { pages: [id: string, page: Page][] }
   | { done: true; complete: boolean }
   | { failed: string };
 

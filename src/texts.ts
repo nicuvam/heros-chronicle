@@ -1,5 +1,5 @@
 import { lang, t } from "longshot/i18n";
-import { NOTE_KEYS, PAGES } from "./data.ts";
+import english from "../strings/en.json" with { type: "json" };
 import { namesVersion } from "./names.ts";
 
 let language = lang(), namesSeen = namesVersion(), version = 0;
@@ -9,10 +9,16 @@ export function textOrEmpty(key: string, vars?: Record<string, string>): string 
   return v === key ? "" : v;
 }
 
-export function regionName(page: string): string {
-  const rg = PAGES[page]?.rg;
-  return rg === undefined ? "" : textOrEmpty(`map.regions.${rg}`);
+function leaves(node: unknown, path: string, into: Set<string>): Set<string> {
+  if (node && typeof node === "object")
+    for (const [key, value] of Object.entries(node))
+      leaves(value, `${path}.${key}`, into);
+  else
+    into.add(path);
+  return into;
 }
+
+const NOTE_KEYS = leaves(english.notes, "notes", new Set());
 
 export function note(id: string, field: string): string {
   const key = `notes.${id}.${field}`;

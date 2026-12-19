@@ -1,20 +1,19 @@
-import type { LayoutRules, Spot } from "./table.ts";
+import type { Spot } from "./model.ts";
+import type { LayoutRules } from "./tables.ts";
 
 export type Px = [spot: Spot, px: number];
-export type Icon = [id: string, type: number, at: Spot];
+export type Icon = [row: string, kind: string, at: Spot];
 export type HolderJob = {
   scale: number;
   fixed: Px[];
   native: { at: Spot; listed: boolean }[];
   spread: { middle: number[] | null; stepPx: number } | null;
-  icons: [record: string, ...Icon][];
-  kinds: Record<string, string>;
+  icons: Icon[];
   drawn: Record<string, Spot>;
   apart: string[];
   groups: Record<string, string>;
 };
-export type HolderLayout = { icons: Icon[]; middles: [group: string, at: Spot][]; native: Spot[] };
-type Placed = { record: string; kind: string; at: Spot; icons: Icon[] };
+export type HolderLayout = { icons: [row: string, at: Spot][]; middles: [group: string, at: Spot][]; native: Spot[] };
 
 export const distXz = (a: Spot, b: Spot) => Math.hypot(a[0] - b[0], a[2] - b[2]);
 export const groupKey = (kind: string, members: readonly string[]) => `${kind}|${[...members].sort().join(",")}`;
@@ -125,38 +124,28 @@ export function nudged(start: Spot, placed: readonly Px[], own: number, scale: n
   return taken(at) ? freeSpot(start, placed, taken, scale, r) : at;
 }
 
-function grouped(job: HolderJob, r: LayoutRules, out: HolderLayout): Placed[] {
-  const recs: Placed[] = [];
-  for (const [record, ...icon] of job.icons) {
-    const known = recs.find((p) => p.record === record);
-    if (known)
-      known.icons.push(icon);
-    else
-      recs.push({ record, kind: job.kinds[record], at: icon[2], icons: [icon] });
-  }
-  const apart = new Set(job.apart), used = new Set<number>(), placed: Placed[] = [];
-  const scale = job.scale;
-  recs.forEach((p, i) => {
+function grouped(job: HolderJob, r: LayoutRules, out: HolderLayout): Icon[] {
+  const icons = job.icons, apart = new Set(job.apart), used = new Set<number>(), placed: Icon[] = [];
+  icons.forEach(([row, kind], i) => {
     if (used.has(i))
       return;
-    const kind = p.kind, cluster = [i];
-    if (r.grouped.includes(kind) && !apart.has(p.record))
+    const cluster = [i];
+    if (r.grouped.includes(kind) && !apart.has(row))
       for (let k = 0; k < cluster.length; k++)
-        recs.forEach((q, j) => {
-          if (!used.has(j) && !cluster.includes(j) && q.kind === kind && !apart.has(q.record) &&
-            distXz(recs[cluster[k]].at, q.at) * scale < r.groupPx)
+        icons.forEach(([other, otherKind, at], j) => {
+          if (!used.has(j) && !cluster.includes(j) && otherKind === kind && !apart.has(other) &&
+            distXz(icons[cluster[k]][2], at) * job.scale < r.groupPx)
             cluster.push(j);
         });
     cluster.forEach((j) => used.add(j));
-    const members = cluster.map((j) => recs[j].record), group = job.groups[groupKey(kind, members)];
+    const group = job.groups[groupKey(kind, cluster.map((j) => icons[j][0]))];
     if (cluster.length === 1 || !group) {
-      placed.push(...cluster.map((j) => recs[j]));
+      placed.push(...cluster.map((j) => icons[j]));
       return;
     }
-    const middle = [0, 1, 2].map((q) => cluster.reduce((s, j) => s + recs[j].at[q], 0) / cluster.length);
+    const middle = [0, 1, 2].map((q) => cluster.reduce((s, j) => s + icons[j][2][q], 0) / cluster.length);
     out.middles.push([group, middle]);
-    placed.push({ record: group, kind, at: middle,
-      icons: p.icons.map(([id, type]): Icon => [group + id.slice(p.record.length), type, middle]) });
+    placed.push([group, kind, middle]);
   });
   return placed;
 }
@@ -165,16 +154,16 @@ export function layOut(job: HolderJob, r: LayoutRules): HolderLayout {
   const out: HolderLayout = { icons: [], middles: [], native: [] };
   out.native = job.spread ? spread(job, r, job.spread.middle, job.spread.stepPx) : job.native.map((n) => n.at);
   const placed: Px[] = [...job.fixed, ...out.native.map((at): Px => [at, r.nudgePx])];
-  const recs = grouped(job, r, out), atGameSpot = (p: Placed) => r.atGameSpot.includes(p.kind);
-  for (const p of recs.filter(atGameSpot)) {
-    placed.push([p.at, r.nudgePx]);
-    out.icons.push(...p.icons.map(([id, type]): Icon => [id, type, p.at]));
+  const icons = grouped(job, r, out), atGameSpot = ([, kind]: Icon) => r.atGameSpot.includes(kind);
+  for (const [row, , at] of icons.filter(atGameSpot)) {
+    placed.push([at, r.nudgePx]);
+    out.icons.push([row, at]);
   }
-  for (const p of recs.filter((q) => !atGameSpot(q))) {
-    const own = r.placeKinds.includes(p.kind) ? r.placePx : r.nudgePx;
-    const at = nudged(job.drawn[p.record] ?? p.at, placed, own, job.scale, r);
+  for (const [row, kind, start] of icons.filter((icon) => !atGameSpot(icon))) {
+    const own = r.placeKinds.includes(kind) ? r.placePx : r.nudgePx;
+    const at = nudged(job.drawn[row] ?? start, placed, own, job.scale, r);
     placed.push([at, own]);
-    out.icons.push(...p.icons.map(([id, type]): Icon => [id, type, at]));
+    out.icons.push([row, at]);
   }
   return out;
 }
