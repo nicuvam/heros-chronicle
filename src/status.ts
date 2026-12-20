@@ -20,7 +20,6 @@ const statesChanged = signal();
 const DAY_STARTS_AT = 6, NIGHT_STARTS_AT = 18;
 let known: (State | null)[] = [];
 let readTogether = has("game.flags.placements");
-const poesReadable = has("game.flags.getArray") && has("game.flags.enumArray");
 
 export const onStates = statesChanged.on;
 
@@ -108,7 +107,7 @@ function readStates() {
 }
 
 function poeCaught(fence: number): boolean | null {
-  const fences = poesReadable ? readFlag(flags.getArray, GAME.poes.fence) : null;
+  const fences = readFlag(flags.getArray, GAME.poes.fence);
   if (!fences)
     return null;
   const slot = fences.indexOf(fence);
