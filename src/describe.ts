@@ -5,7 +5,7 @@ import type { Stock, Version } from "./data.ts";
 import { GAME, PLACE_ICONS, PRIZE_LOOKS } from "./gamedata/tables.ts";
 import { gameName } from "./names.ts";
 import { isOn } from "./options.ts";
-import { ownKindPicture, type Picture } from "./pictures.tsx";
+import { ownKindPicture, rowPicture, type Picture } from "./pictures.tsx";
 import { blocked, type Block, canBeDone, flagSet, gameFlag, isDone, lineState, ruleValue } from "./status.ts";
 import { needsLine, note, textOrEmpty } from "./texts.ts";
 
@@ -139,7 +139,7 @@ function prizeLines(r: Row): Line[] {
     if (x?.kind === "chest") {
       out.push(...dropLines(x, m), ...noteLines(x, true, r));
     } else if (x) {
-      out.push(line(`${m}${title(x, kindKey(x.kind))}`, kindPicture(x.kind)), ...noteLines(x, true, r));
+      out.push(line(`${m}${title(x, kindKey(x.kind))}`, rowPicture(x)), ...noteLines(x, true, r));
     } else {
       const look = PRIZE_LOOKS[id] ?? {}, prefix = look.mask ? `${m}${textOrEmpty(`map.masks.${look.mask}`)}: ` : m;
       out.push(line(`${prefix}${prizeName(id) || textOrEmpty("map.unknown")}`,
@@ -200,7 +200,7 @@ function scrub(r: Row): Line[] {
 function thing(r: Row): Line[] {
   if (r.kind === "scrub")
     return scrub(r);
-  const lines = [line(title(r, `map.thing.${r.kind}`), kindPicture(r.kind)), ...prizeLines(r)];
+  const lines = [line(title(r, `map.thing.${r.kind}`), rowPicture(r)), ...prizeLines(r)];
   lines.push(...noteLines(r, r.kind !== "gift"), ...whereLines(r));
   if (hasDone(r.kind) && r.kind !== "silver")
     lines.push(line(textOrEmpty(`map.thingState.${r.kind}.${isDone(r) ? 1 : 0}`), { state: true }));

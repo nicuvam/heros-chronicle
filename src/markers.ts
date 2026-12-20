@@ -1,10 +1,10 @@
 import { ClaimError, type GameIcon, type GameIconKind, type MapKind, type MapLayer, type MapShow } from "longshot";
 import { mapLoaded } from "longshot/game";
 import { checked, checksReset, granted } from "longshot/items";
-import { gameIcons, layer, override, type MapIcon, type MapMarkerSpec } from "longshot/map";
+import { gameIcons, layer, override, type MapMarkerSpec } from "longshot/map";
 import { save } from "longshot/storage";
 import { cached } from "./cached.ts";
-import { hasData, LOOKS, PAGES, rowsAt, type Look, type Row, whenData } from "./data.ts";
+import { hasData, LOOKS, PAGES, rowsAt, type Look, whenData } from "./data.ts";
 import { aloneInAFrame } from "./frames.ts";
 import { RECHECK_FRAMES, THINGS_PER_FRAME } from "./limits.ts";
 import { debug, guard, orIfRefused, warnOnce } from "./log.ts";
@@ -12,6 +12,7 @@ import { isOpen, isUp, onPageChange, onUpChange, pageOn, perScreen, SCREENS } fr
 import { masterOn, onMaster } from "./master.ts";
 import { ALL, GAME, LEFT, MINI_GAME, MINI_LEFT, MINI_SAME, NONE } from "./option-list.ts";
 import { isOn, modeOf, onOpt } from "./options.ts";
+import { rowLook } from "./pictures.tsx";
 import { onPins, pinnedIds } from "./pins.ts";
 import { chestsHiddenOn, chestsOfGame, gameTicksShown, minimapMode, placeShow, type Seen, shownOn } from "./shown.ts";
 import { forgetPlacements, gameRule, keysOf, onStates, placementChecked, placementRead,
@@ -28,8 +29,6 @@ type Marked = { page: string; rows: ReadonlySet<string> };
 type Rule = { on: MapKind | null; key: string; show: MapShow };
 
 const SCREEN_INDEX: Record<MapKind, 0 | 1> = { pause: 0, minimap: 1 };
-const PICTURE_PROBE: MapIcon = { game: "OcarinaMelodyIcon_00" };
-const PICTURE_PROBE_LAYER = "pictures", PICTURE_PROBE_PAGE = "KokiriForest_Child";
 const ICONS_ORDER = 1, TICKS_ORDER = 2;
 const TICK_LAYERS: Record<MapKind, string> = { pause: "pause-ticks", minimap: "minimap-ticks" };
 const ICON_KINDS: readonly IconKind[] = ["chest", "skull", "heart", "boss", "tablet"];
@@ -54,7 +53,6 @@ const overridden = new Map<string, Rule>();
 const refusedKeys = new Set<string>();
 const bossesDrawn = new Map<string, readonly number[]>();
 let totalsSent: boolean | null = null;
-let anyPicture: boolean | null = null;
 let overriding = true;
 let overridesDue = true;
 let pinned = pinnedIds();
@@ -70,29 +68,10 @@ function markDue(screens: readonly MapKind[]) {
 const redo = () => markDue(SCREENS);
 const drawnPage = (on: MapKind) => (on === "pause" && !isUp(on) ? pageOn("minimap") || pageOn(on) : pageOn(on));
 
-function takesAnyPicture(): boolean {
-  anyPicture ??= orIfRefused(() => {
-    const probe = layer(PICTURE_PROBE_LAYER);
-    probe.set([{ id: PICTURE_PROBE_LAYER, at: { page: PICTURE_PROBE_PAGE, xz: [0, 0] }, icon: PICTURE_PROBE,
-      state: "hidden" }]);
-    probe.clear();
-    return true;
-  }, (e) => {
-    debug(`the map takes only its own icons as markers' pictures: the mod's own instead (${e.name})`);
-    return false;
-  });
-  return anyPicture;
-}
-
-function pictureOf(row: Row, look: Look): { icon: MapIcon; scale: readonly number[] } | null {
-  const picture = row.song === undefined ? undefined : look.games?.[`${row.song}`];
-  return picture && takesAnyPicture() ? { icon: { game: picture.game }, scale: picture.scale } : null;
-}
-
 function markerAt(t: Thing, n: number, page: string, on: MapKind, look: Look): MapMarkerSpec {
-  const picture = pictureOf(t.row, look), done = picture?.icon ?? look.done;
-  return { id: `${page}/${n}`, at: { page, xz: t.xz }, ...onFloor(t.floor), icon: picture?.icon ?? look.icon,
-    ...(done ? { done } : {}), scale: (picture?.scale ?? look.scale)[SCREEN_INDEX[on]], shadow: false,
+  const { icon, done, scale } = rowLook(t.row, look);
+  return { id: `${page}/${n}`, at: { page, xz: t.xz }, ...onFloor(t.floor), icon,
+    ...(done ? { done } : {}), scale: scale[SCREEN_INDEX[on]], shadow: false,
     show: { pause: on === "pause", minimap: on === "minimap" }, data: { row: t.row.id } };
 }
 

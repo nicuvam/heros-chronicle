@@ -10,7 +10,7 @@ import { signal } from "./signal.ts";
 export type { KindName, PageMark, Row, Stock, Test, Version } from "./gamedata/model.ts";
 export { CATEGORIES, KINDS } from "./gamedata/tables.ts";
 export type Collectible = "skull" | "heart";
-type MapPicture = { game: string } | { file: string };
+export type MapPicture = { game: string } | { file: string };
 type GamePicture = { game: string; scale: readonly number[] };
 export type Look = { icon: MapPicture; done?: MapPicture; tick?: number; scale: readonly number[]; fill?: number;
   games?: Readonly<Record<string, GamePicture>> };
