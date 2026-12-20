@@ -1,6 +1,6 @@
-# Zelda Notes Native
+# Hero's Chronicle
 
-All of [Zelda Notes](https://github.com/Diefrttt/zelda-notes) on Ocarina of Time's own map: collectibles, chests,
+The notes of [Zelda Notes](https://github.com/Diefrttt/zelda-notes) on Ocarina of Time's own map: collectibles, chests,
 grottos, shops and secrets on the pause map and the minimap, in the game's style. A
 [Longshot](https://longshot.magicbean.dev) mod.
 
@@ -31,7 +31,7 @@ givers), the done badges, Navi by your pins, the info panel pictures and the pin
 - **F7**: icons on or off. **F6**: pin list on or off.
 - Paused map: point with the right stick or the mouse, pin with A (E on the keyboard) or a click, change floors with
   the wheel.
-- Settings: Longshot's Mods tab, Zelda Notes Native.
+- Settings: Longshot's Mods tab, Hero's Chronicle.
 - Turning the mod off in the Mods tab takes effect at once.
 
 ## Requirements
@@ -41,17 +41,17 @@ to one game version.
 
 ## Versions
 
-- **2.0.0** is the current release, for Longshot nightly-1742 or newer: get it from the mods list in the launcher, or
-  download the `.lsmod` file from the [releases page](https://github.com/nicuvam/zelda-notes-native/releases) and use
+- **2.0.1** is the current release, for Longshot nightly-1742 or newer: get it from the mods list in the launcher, or
+  download the `.lsmod` file from the [releases page](https://github.com/nicuvam/heros-chronicle/releases) and use
   **Add mods**, then **Add a file**. Its map data comes from your game through Longshot and its Progress catalogue,
   with the game's own pictures everywhere.
 - **1.2.0** is for Longshot nightlies before nightly-1742: download its `.lsmod` file from the
-  [1.2.0 release](https://github.com/nicuvam/zelda-notes-native/releases/tag/v1.2.0).
+  [1.2.0 release](https://github.com/nicuvam/heros-chronicle/releases/tag/v1.2.0).
 - **1.1.0** is for Longshot nightly-1520 to nightly-1527: download its `.lsmod` file from the
-  [1.1.0 release](https://github.com/nicuvam/zelda-notes-native/releases/tag/v1.1.0). It doesn't load on newer
+  [1.1.0 release](https://github.com/nicuvam/heros-chronicle/releases/tag/v1.1.0). It doesn't load on newer
   nightlies.
 - **1.0.0** is for Longshot's stable 4.1.0: download its `.lsmod` file from the
-  [1.0.0 release](https://github.com/nicuvam/zelda-notes-native/releases/tag/stable-v1.0.0). It comes with the map
+  [1.0.0 release](https://github.com/nicuvam/heros-chronicle/releases/tag/stable-v1.0.0). It comes with the map
   data it needs.
 
 ## First start
@@ -82,7 +82,7 @@ No internet access, no code patches, no hooks, no memory access.
 ## Feedback
 
 Still early, so expect rough edges. Found a misplaced icon, a missing tick or a wrong hint? Please
-[open an issue](https://github.com/nicuvam/zelda-notes-native/issues), ideally with a screenshot.
+[open an issue](https://github.com/nicuvam/heros-chronicle/issues), ideally with a screenshot.
 
 ## Credits
 
