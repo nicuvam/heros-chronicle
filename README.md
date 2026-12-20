@@ -6,10 +6,10 @@ grottos, shops and secrets on the pause map and the minimap, in the game's style
 
 ![Hyrule Castle Town with the mod's icons](media/castle-town.jpg)
 
-**No game files are included. The map, icons, item pictures, names, font and Navi's voice all come from your own copy
-of the game.** The mod only adds its own drawings: icons for things the game has none for (grottos, scrubs, cows,
-gossip stones, Big Poes, warp pads, silver rupees, gift givers), the done badges, Navi by your pins, the info panel
-pictures, the pin arrows and the mouse prompt.
+**No game files are included. The map, icons, item pictures, songs' notes, medallions, button icons, names, font and
+Navi's voice all come from your own copy of the game, read through Longshot and its Progress catalogue.** The mod only
+adds its own drawings: icons for things the game has none for (grottos, cows, gossip stones, silver rupees, gift
+givers), the done badges, Navi by your pins, the info panel pictures and the pin arrows.
 
 ## Features
 
@@ -36,14 +36,17 @@ pictures, the pin arrows and the mouse prompt.
 
 ## Requirements
 
-Longshot **nightly-1537** or newer (the Nightly channel). The mod changes none of the game's code, so it isn't tied
+Longshot **nightly-1742** or newer (the Nightly channel). The mod changes none of the game's code, so it isn't tied
 to one game version.
 
 ## Versions
 
-- **1.2.0** is the current release, for Longshot nightly-1537 or newer: get it from the mods list in the launcher, or
+- **2.0.0** is the current release, for Longshot nightly-1742 or newer: get it from the mods list in the launcher, or
   download the `.lsmod` file from the [releases page](https://github.com/nicuvam/zelda-notes-native/releases) and use
-  **Add mods**, then **Add a file**. It uses Longshot's map tools, with no code patches.
+  **Add mods**, then **Add a file**. Its map data comes from your game through Longshot and its Progress catalogue,
+  with the game's own pictures everywhere.
+- **1.2.0** is for Longshot nightlies before nightly-1742: download its `.lsmod` file from the
+  [1.2.0 release](https://github.com/nicuvam/zelda-notes-native/releases/tag/v1.2.0).
 - **1.1.0** is for Longshot nightly-1520 to nightly-1527: download its `.lsmod` file from the
   [1.1.0 release](https://github.com/nicuvam/zelda-notes-native/releases/tag/v1.1.0). It doesn't load on newer
   nightlies.
@@ -60,15 +63,13 @@ it reads it again at the next start in the same way.
 
 ## Permissions
 
-Eleven, one of them high risk:
+Nine, all low risk:
 
 | Permission | Risk | Used for |
 |---|---|---|
-| Game files (`romfs.read`) | **high** | Reading three of the game's map files with the map data: the Master Quest maps, each map page's scale and the list of pages, which Longshot can't give yet |
 | Game content (`content.read`) | low | The game's names, items and where things are on its maps |
 | Game state (`state.read`) | low | Ticks, ages, floors and where you are for the pin guide |
 | Items (`items.read`) | low | Ticking an icon the moment you take what it holds |
-| Controller and keyboard (`input.read`) | low | F6 and F7, and the mouse's or the controller's button in the panel |
 | Map (`map.draw`) | low | The icons on the pause map and the minimap, which of the game's own icons show, and the map's cursor |
 | Navi (`navi`) | low | Navi's call as you near a pin and reach it |
 | Screen (`ui.hud`) | low | The info panel, the pin list, notices, the reading line, and Navi and the cursor's light on the maps |
@@ -88,7 +89,7 @@ Still early, so expect rough edges. Found a misplaced icon, a missing tick or a 
 - **Zelda Notes** by Diefrttt: notes, tips, the list of what there is to find and the Fairy Thought icon.
 - **Hyrule Tracker**, **Clawshot** and **OoT Randomizer**: what each check needs.
 - **Zelda Maps** (zeldamaps.com): the map markers Zelda Notes is based on.
-- **Longshot** (GPL-3.0-or-later): the mouse prompt's look.
+- **Longshot** and its **Progress** catalogue: where chests, Skulltulas, hearts and beans are, and when they're done.
 
 MIT licensed (LICENSE). Third-party licences: THIRD_PARTY_NOTICES.txt beside the mod's files. AI was used heavily in
 making this mod.
