@@ -1,9 +1,8 @@
 import type { Age, GameState } from "longshot";
-import { project } from "longshot/ui";
+import { state as cameraState } from "longshot/camera";
 import { cached } from "./cached.ts";
 import { ARROW_SHEET, floorAt, levelKey, levelName, PAGES, row as rowOf, type Row, whenData } from "./data.ts";
 import { describe } from "./describe.ts";
-import { hudSize } from "./hud.ts";
 import type { Picture } from "./pictures.tsx";
 import { pageOn } from "./map-screens.ts";
 import { onPins, type Pin } from "./pins.ts";
@@ -22,7 +21,6 @@ export const NO_ARROW = -1, HERE_CELL = DIRECTIONS;
 const ARRIVE_AT_SPOT_M = 5;
 const ARRIVE_AT_PLACE_M = 10;
 const HERE_M = 3;
-const ARROW_AIM_RISE_M = 1;
 const PAGE_CHECK_FRAMES = 10;
 export const NO_GUIDE: Guide = { arrow: NO_ARROW, words: "", showsArea: false, distance: Infinity, floorDelta: 0 };
 let levelsOfSeveralPages = new Set<string | undefined>();
@@ -93,11 +91,14 @@ function inLevel(level: string, st: GameState): boolean {
 const metresText = (n: number) => textOrEmpty("map.metres", { n: `${n}` });
 const metres = (n: number) => cached(metresTexts, n, metresText);
 
-function arrowCellTowards(at: { x: number; y: number } | null): number {
-  if (!at)
+function arrowCellTowards(me: Position, w: number[]): number {
+  const camera = cameraState();
+  if (!camera)
     return NO_ARROW;
-  const clockwiseFromUp = Math.atan2(at.x - hudSize.width / 2, -(at.y - hudSize.height / 2));
-  return ((Math.round(clockwiseFromUp / (2 * Math.PI / DIRECTIONS)) % DIRECTIONS) + DIRECTIONS) % DIRECTIONS;
+  const aheadX = camera.target.x - camera.position.x, aheadZ = camera.target.z - camera.position.z;
+  const x = w[0] - me.x, z = w[2] - me.z;
+  const clockwiseFromAhead = Math.atan2(z * aheadX - x * aheadZ, x * aheadX + z * aheadZ);
+  return ((Math.round(clockwiseFromAhead / (2 * Math.PI / DIRECTIONS)) % DIRECTIONS) + DIRECTIONS) % DIRECTIONS;
 }
 
 export function guide(i: Info, st: GameState, me: Position | undefined): Guide {
@@ -108,8 +109,7 @@ export function guide(i: Info, st: GameState, me: Position | undefined): Guide {
   const w = i.world;
   const y = hasHeight(w) ? w[1] : me.y;
   const distance = Math.hypot(w[0] - me.x, y - me.y, w[2] - me.z);
-  const arrow = distance >= HERE_M
-    ? arrowCellTowards(project({ x: w[0], y: y + ARROW_AIM_RISE_M, z: w[2] })) : HERE_CELL;
+  const arrow = distance >= HERE_M ? arrowCellTowards(me, w) : HERE_CELL;
   const ys = PAGES[i.page]?.ys;
   const floorDelta = ys && hasHeight(w) ? Math.sign(floorAt(ys, w[1]) - floorAt(ys, me.y)) : 0;
   return { arrow, words: metres(Math.round(distance)), showsArea: false, distance, floorDelta };

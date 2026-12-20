@@ -8,7 +8,6 @@ import { areaLine } from "./areas.ts";
 import { cached } from "./cached.ts";
 import { blockLine } from "./describe.ts";
 import { wrap } from "./font.ts";
-import { fitScreen } from "./hud.ts";
 import { PIN_RECHECK_FRAMES } from "./limits.ts";
 import { debug } from "./log.ts";
 import { masterOn, onMaster } from "./master.ts";
@@ -188,8 +187,6 @@ export function updatePins({ frame: n }: Frame) {
   const inMap = inPlay(st.mode) && !loadedSaveMapAhead;
   const play = inMap && st.mode === "play" && !gamePaused();
   const me = play ? playerState()?.position : undefined;
-  if (play)
-    fitScreen();
   const rows: Info[] = [], guides: Guide[] = [], warns: string[] = [];
   const seen = new Set<string>();
   for (const [k, p] of (masterOn() ? currentPins() : []).entries()) {
