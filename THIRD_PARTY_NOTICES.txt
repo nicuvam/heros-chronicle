@@ -1,7 +1,6 @@
 # Third-party notices
 
-The code of this mod is its own (`LICENSE`). Its data, its Fairy Thought picture and its mouse prompt build on the works
-below.
+The code of this mod is its own (`LICENSE`). Its data and its Fairy Thought picture build on the works below.
 
 ## Zelda Notes
 
@@ -66,9 +65,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
-
-## Longshot
-
-https://git.magicbean.dev/MagicBeanDev/Longshot (GPL-3.0-or-later): `icons/prompt-mouse.png` is drawn after Longshot's own
-mouse prompt (a key with a mouse cut out of it, its left button lit), so the panel's Pin / Unpin matches Longshot's
-prompts.

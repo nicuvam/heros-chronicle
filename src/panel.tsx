@@ -1,4 +1,4 @@
-import { Box, ButtonPrompt, Canvas, createCanvas, Image, mount, type CanvasHandle, type UiElement } from "longshot/ui";
+import { Box, ButtonPrompt, Canvas, createCanvas, mount, type CanvasHandle, type UiElement } from "longshot/ui";
 import { cached } from "./cached.ts";
 import { describe, type Line } from "./describe.ts";
 import { wrap, write } from "./font.ts";
@@ -34,7 +34,6 @@ let describedIn = textsVersion();
 let pinLine: boolean | null = null;
 let shownKey: string | null = "";
 let shownP: Prepared | null = null;
-let face: string | null = null;
 
 const centredBaseline = (style: TextStyle) => Math.round((style.lineHeight + LETTER_HEIGHT_PER_PX * style.px) / 2);
 
@@ -88,7 +87,7 @@ function prepare(ls: Line[]): Prepared {
   return { height: pinY + PIN_LINE_H, pinY, pics: rows.flatMap((r) => (r.pic ? [r.pic] : [])), words };
 }
 
-function Panel(props: { p: Prepared | null; face: string | null }) {
+function Panel(props: { p: Prepared | null }) {
   const p = props.p;
   if (!p)
     return null;
@@ -99,27 +98,18 @@ function Panel(props: { p: Prepared | null; face: string | null }) {
       <Canvas key="words" canvas={p.words} style={{ position: "absolute", inset: { left: 0, top: 0 },
         size: { width: PANEL_W, height: p.pinY } }} />
       {p.pics}
-      {props.face
-        ? <Image key="pinFace" src={`icons/prompt-${props.face}.png`} fit="contain" style={promptAt} />
-        : <ButtonPrompt key="pinCap" action="confirm" style={promptAt} />}
+      <ButtonPrompt key="pinCap" action="confirm" keyName="MouseLeft" gameIcon style={promptAt} />
       <Canvas key="pin" canvas={pinCanvas} style={{ position: "absolute", inset: { left: PROMPT_SIZE + GAP_X,
         top: p.pinY }, size: { width: PIN_WORDS_W, height: PIN_LINE_H } }} />
     </Box>
   );
 }
 
-const panel = mount(<Panel p={null} face={null} />, { surface: "hud", id: HUD_ROOTS.panel, region: "bottom-left",
+const panel = mount(<Panel p={null} />, { surface: "hud", id: HUD_ROOTS.panel, region: "bottom-left",
   margin: HUD_CORNER_MARGIN, hideWithGame: false });
 
 function updatePanel() {
-  panel.update(<Panel p={shownP} face={face} />);
-}
-
-export function setPromptFace(next: string | null) {
-  if (next === face)
-    return;
-  face = next;
-  updatePanel();
+  panel.update(<Panel p={shownP} />);
 }
 
 export function forgetPanels() {

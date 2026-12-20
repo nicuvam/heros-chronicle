@@ -1,5 +1,4 @@
 import type { MapKind, MapTarget, Subscription } from "longshot";
-import { pad } from "longshot/input";
 import { chosen, cursor, focused } from "longshot/map";
 import { every } from "longshot/time";
 import { Canvas, MapAnchor, mount, type Draw } from "longshot/ui";
@@ -7,7 +6,7 @@ import { drawRays } from "./glow.ts";
 import { isUp, onPageChange, onUpChange, pageOn } from "./map-screens.ts";
 import { drawnSpotOf, markedRow } from "./markers.ts";
 import { masterOn } from "./master.ts";
-import { followTexts, forgetPanels, setPromptFace, showPanel } from "./panel.tsx";
+import { followTexts, forgetPanels, showPanel } from "./panel.tsx";
 import { isPinned, pinnedOn, togglePin } from "./pins.ts";
 import { gameIconRow, onFloor, type Spot } from "./things.ts";
 
@@ -86,7 +85,6 @@ export function updateCursor() {
     pauseCameUp = false;
     return;
   }
-  setPromptFace(pad.device() === "keyboard" ? "mouse" : null);
   followTexts();
   const page = pageOn("pause"), row = hovered?.row ?? pinnedOn(page).at(-1) ?? null;
   showPanel(row, page, row !== null && isPinned(row, page));
