@@ -2310,6 +2310,126 @@
   },
   "scrub.lost_wood.business_scrub_6": {
    "talk": "HavePlayedEvent.Enemy_Scrub_Business_DekuNutsPouch_01"
+  },
+  "chest.graveyard.dampes_race_red_rupee_record_beaten": {
+   "age": 2
+  },
+  "chest.graveyard.dampes_race_blue_rupee_race_run_again": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.chest_at_the_mazes_east_entrance": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.hall_left_chest": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.center_chest_right_side_of_the_maze": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.cracked_wall_chest_behind_the_big_block": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.chest_hidden_in_the_ceiling": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.hammer_room_switch_chest": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.maze_path_second_chest": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.chest_near_the_scarecrow": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.maze_path_first_chest": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.eye_statue_chest": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.hall_right_chest": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.underwater_silver_rupees_chest": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.chest_before_the_big_block": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.beamos_chest": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.first_chest_behind_the_big_block": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.second_chest_behind_the_big_block": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.stalfos_chest": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.trapped_chest_behind_the_big_block": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.maze_path_third_chest": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.side_chest_right_side_of_the_maze": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.hammer_room_chest_after_defeating_the_enemies": {
+   "age": 2
+  },
+  "chest.gerudo_training_ground.third_chest_behind_the_big_block": {
+   "age": 2
+  },
+  "chest.spirit_temple.first_mirror_trapped_chest": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.light_trial_first_chest_on_the_left": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.light_trial_third_chest_on_the_left": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.light_trial_second_chest_on_the_right": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.water_trial_right_chest": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.shadow_trial_front_chest": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.light_trial_invisible_chest_in_the_triforce_room": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.light_trial_lullaby_chest": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.spirit_trial_crystal_switch_chest": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.light_trial_invisible_enemies_chest": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.forest_trial_chest": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.tower_boss_key_chest": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.water_trial_left_trapped_chest": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.light_trial_trapped_chest_1": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.light_trial_trapped_chest_3": {
+   "age": 2
+  },
+  "chest.inside_ganon_castle.light_trial_trapped_chest_2": {
+   "age": 2
   }
  },
  "groups": {
