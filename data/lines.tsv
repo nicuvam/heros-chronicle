@@ -185,7 +185,7 @@ thought.hyrule_field.fairy_thought_8	0	HyruleField	HyruleField	thought	other	boo
 thought.hyrule_field.fairy_thought_9	0	HyruleField	HyruleField	thought	other	bool HaveReadHrlField_Note02 0/at @HyruleField_Child:HrlField_Note_02		
 prize.hyrule_field.ocarina_of_time	0	HyruleField	HyruleField	prize	item	bool IsGet.Item_Ocarina_Time 0		
 gift.hyrule_field.ocarina_of_time	0	HyruleField	HyruleField	gift	item	count 1 line prize.hyrule_field.ocarina_of_time/at @HyruleField_Child:Obj_Ocarina_Time_A_01	bool IsGet.Item_Stone_Forest 0;bool IsGet.Item_Stone_Fire 0;bool IsGet.Item_Stone_Water 0	
-song.hyrule_field.song_of_time	0	HyruleField	HyruleField	song	item	bool IsGet.Item_Melody_TimeSong 0/at @HyruleField_Child:EventRequestActor:18	bool IsGet.Item_Stone_Forest 0;bool IsGet.Item_Stone_Fire 0;bool IsGet.Item_Stone_Water 0	
+song.hyrule_field.song_of_time	0	HyruleField	HyruleField	song	item	bool IsGet.Item_Melody_TimeSong 0/at @HyruleField_Child:Obj_Ocarina_Time_A_01	bool IsGet.Item_Stone_Forest 0;bool IsGet.Item_Stone_Fire 0;bool IsGet.Item_Stone_Water 0	
 thought.ice_cavern.fairy_thought	4	IceCavern	IceCavern	thought	other	bool HaveReadHrlField_Note21 0/at @IceCavern:HrlField_Note_21		
 silver.ice_cavern.silver_rupee	4	IceCavern	IceCavern	silver	other	key @IceCavern:Obj_RupeeToken_Silver:3		
 silver.ice_cavern.silver_rupee_2	4	IceCavern	IceCavern	silver	other	key @IceCavern:Obj_RupeeToken_Silver:4		
