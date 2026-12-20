@@ -2982,7 +2982,7 @@
         "h": "Gossip stones."
       },
       "hints": {
-        "l": "Zelda Notes hints",
+        "l": "Tips",
         "h": "A tip on how to get each thing, on the map's info panel."
       },
       "pins_hud": {
@@ -3035,7 +3035,7 @@
       },
       "pin_hints": {
         "l": "Hints at a pin",
-        "h": "Shows a pin's Zelda Notes tip in its notice: when you come close, when you arrive, or both."
+        "h": "Shows a pin's tip in its notice: when you come close, when you arrive, or both."
       }
     }
   },
@@ -3045,7 +3045,7 @@
       "l": "Write report to the log",
       "h": "Puts what this page shows into the game's log as one block, for a bug report. No file paths.",
       "done": "Written to the log.",
-      "title": "Zelda Notes Native: report"
+      "title": "Hero's Chronicle: report"
     },
     "tabs": {
       "map": "This map",

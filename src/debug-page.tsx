@@ -11,7 +11,7 @@ import { busyReading, readAgain } from "./gamedata/start.ts";
 import { fitScreen, hudSize } from "./hud.ts";
 import { fitLogLine, info, orWarn } from "./log.ts";
 
-const TITLE = "Zelda Notes Native", READ_EVERY_S = 0.25;
+const TITLE = "Hero's Chronicle", READ_EVERY_S = 0.25;
 const TAB_KEY = "debug/tab", TABS = ["map", "data", "pins"] as const;
 const PAD = 16, GAP = 12, TILES_A_ROW = 3, SCROLL_GUTTER = 28;
 const HOSTED_SHARE = { width: 0.7, height: 0.8 }, TITLE_BAR = 54;

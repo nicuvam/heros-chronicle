@@ -1,10 +1,10 @@
 #:schema https://longshot.magicbean.dev/schemas/mod.schema.json
 id = "nicuvam/zelda-notes-native"
-name = "Zelda Notes Native"
-version = "2.0.0"
+name = "Hero's Chronicle"
+version = "2.0.1"
 license = "MIT"
-description = "Zelda Notes on the game's own map: Gold Skulltulas, hearts, chests, grottos and places by age and floor, ticked once done; the map's cursor says what an icon is; pins with Navi."
-sourceCode = "https://github.com/nicuvam/zelda-notes-native/tree/nightly"
+description = "Notes on the game's own map: Gold Skulltulas, hearts, chests, grottos and places by age and floor, ticked once done; the map's cursor says what an icon is; pins with Navi."
+sourceCode = "https://github.com/nicuvam/heros-chronicle/tree/nightly"
 api = "0.1"
 runtime = "js"
 entry = "src/main.ts"
@@ -19,7 +19,7 @@ builds = ["*"]
 [[settings]]
 id = "show"
 type = "toggle"
-label = "Zelda Notes Native icons on the map"
+label = "Hero's Chronicle icons on the map"
 default = true
 help = "Turns the mod's icons on the map on or off. Off: the game's own map. Pick which icons on the mod's own page."
 

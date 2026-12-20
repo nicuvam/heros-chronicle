@@ -1,5 +1,5 @@
 {
-  "Zelda Notes Native icons on the map": "Iconos de Zelda Notes Native en el mapa",
+  "Hero's Chronicle icons on the map": "Iconos de Hero's Chronicle en el mapa",
   "Turns the mod's icons on the map on or off. Off: the game's own map. Pick which icons on the mod's own page.": "Activa o desactiva los iconos del mod en el mapa. No: el mapa propio del juego. Elige qué iconos mostrar en la página del mod.",
   "Switch the icons on / off": "Activar / desactivar los iconos",
   "Turns the mod's map icons on or off.": "Activa o desactiva los iconos del mod en el mapa.",
@@ -2988,7 +2988,7 @@
         "h": "Piedras chismosas."
       },
       "hints": {
-        "l": "Pistas de Zelda Notes",
+        "l": "Consejos",
         "h": "Una pista de cómo conseguir cada cosa, en el panel del mapa."
       },
       "pins_hud": {
@@ -3041,7 +3041,7 @@
       },
       "pin_hints": {
         "l": "Pistas en una marca",
-        "h": "Muestra la pista de Zelda Notes de una marca en su aviso: al acercarte, al llegar, o las dos veces."
+        "h": "Muestra el consejo de una marca en su aviso: al acercarte, al llegar, o las dos veces."
       }
     }
   },
@@ -3051,7 +3051,7 @@
       "l": "Escribir un informe en el registro",
       "h": "Pone lo que muestra esta página en el registro del juego como un solo bloque, para un reporte de errores. Sin rutas de archivos.",
       "done": "Escrito en el registro.",
-      "title": "Zelda Notes Native: informe"
+      "title": "Hero's Chronicle: informe"
     },
     "tabs": {
       "map": "Este mapa",
