@@ -3,7 +3,7 @@ import { mapLoaded, state as gameState } from "longshot/game";
 import { action } from "longshot/input";
 import { state as playerState } from "longshot/player";
 import { save } from "longshot/storage";
-import { mount, styles, World, type Mounted } from "longshot/ui";
+import { Box, Canvas, createCanvas, mount, styles, World, type CanvasHandle, type Mounted } from "longshot/ui";
 import { areaLine } from "./areas.ts";
 import { cached } from "./cached.ts";
 import { blockLine } from "./describe.ts";
@@ -20,12 +20,14 @@ import { forgetTexts, guide, hasHeight, hasInfo, infoOf, inZone, NO_GUIDE, type 
   from "./pin-guide.ts";
 import { hidePinList, pinListHidden, showPinList } from "./pin-list.tsx";
 import { anyPins, currentPins, unpin, type Pin } from "./pins.ts";
+import { drawRise } from "./rise.ts";
 import { gamePaused, inPlay } from "./paused.ts";
 import { onMap } from "./shown.ts";
 import { blocked, canBeDone, isDone } from "./status.ts";
 import { needsLine, note, textOrEmpty, textsVersion } from "./texts.ts";
 
 type NoticeReason = "near" | "reached" | "done";
+type Marker = { mounted: Mounted; rise: CanvasHandle; said: string };
 type PinState = { undoneWhenPinned?: boolean; far: boolean; naviArmed: boolean; zoneVisited: boolean; warn?: string;
   onMap?: boolean };
 
@@ -33,33 +35,60 @@ const NAVI_CALL_M = 30, NAVI_REARM_M = 45;
 const MARKER_RANGE_M = 40;
 const MARKER_RISE_M = 1.6;
 const MARKER_SIZE = 56;
+const RISE_W = 240, RISE_H = 32, RISE_PX = 22, RISE_BASELINE = 24;
 const BOSS_ARENA_MAP = /Stage$/;
 const HINT_W = 760, HINT_LINES = 4;
 
-const markerStyles = styles({ mark: { size: { width: MARKER_SIZE, height: MARKER_SIZE } } });
+const markerStyles = styles({
+  mark: { size: { width: MARKER_SIZE, height: MARKER_SIZE } },
+  stack: { flexDirection: "column", alignItems: "center" },
+  rise: { size: { width: RISE_W, height: RISE_H } },
+});
 const progress = new WeakMap<Pin, PinState>();
-const markers = new Map<string, Mounted>();
+const markers = new Map<string, Marker>();
 let listWanted = true;
+let listWhy = "";
 let loadedSaveMapAhead = false;
 let textsIn = textsVersion();
 let toSay: { why: NoticeReason; i: Info } | null = null;
 
-function marker(i: Info, show: boolean) {
+function marker(i: Info, show: boolean, g: Guide) {
   const m = markers.get(i.key);
   if (!show || !isOn("pins_marker") || !i.world || !hasHeight(i.world)) {
     if (m) {
-      m.unmount();
+      m.mounted.unmount();
       markers.delete(i.key);
     }
     return;
   }
-  if (m)
-    return;
-  markers.set(i.key, mount(
-    <World at={{ x: i.world[0], y: i.world[1], z: i.world[2] }} offset={{ x: 0, y: MARKER_RISE_M, z: 0 }}
+  const kept = m ?? mountMarker(i, i.world);
+  drawMarkerRise(kept, g);
+}
+
+function mountMarker(i: Info, w: number[]): Marker {
+  const rise = createCanvas();
+  const mounted = mount(
+    <World at={{ x: w[0], y: w[1], z: w[2] }} offset={{ x: 0, y: MARKER_RISE_M, z: 0 }}
       maxDistance={MARKER_RANGE_M} occlude="fade">
-      {pictureOf(i, markerStyles.mark)}
-    </World>, { surface: "world" }));
+      <Box style={markerStyles.stack}>
+        {pictureOf(i, markerStyles.mark)}
+        <Canvas canvas={rise} style={markerStyles.rise} />
+      </Box>
+    </World>, { surface: "world" });
+  const m = { mounted, rise, said: "" };
+  markers.set(i.key, m);
+  return m;
+}
+
+function drawMarkerRise(m: Marker, g: Guide) {
+  const said = `${Math.sign(g.rise)}|${g.riseWords}`;
+  if (said === m.said)
+    return;
+  m.said = said;
+  m.rise.redraw((d) => {
+    if (g.rise)
+      drawRise(d, g.rise, g.riseWords, RISE_W / 2, RISE_BASELINE, RISE_PX);
+  });
 }
 
 function noticeCarriesHint(why: NoticeReason): boolean {
@@ -205,26 +234,37 @@ export function updatePins({ frame: n }: Frame) {
     rows.push(i);
     guides.push(g);
     warns.push(play ? pinWarn(s, i, n + k) : "");
-    marker(i, play && g.distance < MARKER_RANGE_M);
+    marker(i, play && g.distance < MARKER_RANGE_M, g);
     if (play && !followPin(p, s, k, i, g, st, n))
       return;
   }
   for (const [key, m] of markers)
     if (!seen.has(key)) {
-      m.unmount();
+      m.mounted.unmount();
       markers.delete(key);
     }
+  const why = !play ? `not in play (mode ${st.mode}, paused ${gamePaused()}, a save's map ahead ${loadedSaveMapAhead})`
+    : !isOn("pins_hud") ? "Pins in a list off" : !listWanted ? "hidden by its key" : !rows.length ? "no pins"
+      : busy ? "its pins being read" : toSay ? "a notice first" : "";
+  noteListWhy(why);
   if (!play || !isOn("pins_hud") || !listWanted || !rows.length)
     return hidePinList();
   if (!busy && !toSay)
     showPinList(rows, guides, warns);
 }
 
+function noteListWhy(why: string) {
+  if (why === listWhy)
+    return;
+  listWhy = why;
+  debug(why ? `the pin list not shown: ${why}` : "the pin list shown on screen");
+}
+
 export function hidePins() {
   toSay = null;
   hidePinList();
   for (const m of markers.values())
-    m.unmount();
+    m.mounted.unmount();
   markers.clear();
 }
 

@@ -60,10 +60,6 @@ export const rowsAt = (placement: string): readonly Row[] => placementIndex().ge
 
 export const isCollectible = (kind: string): kind is Collectible => kind === "skull" || kind === "heart";
 
-export function floorAt(ys: number[], y: number): number {
-  return ys.reduce((f, h, j) => (h <= y ? j : f), 0);
-}
-
 export const levelKey = (level: string) => level.toLowerCase();
 
 export function levelName(map: string | null): string {

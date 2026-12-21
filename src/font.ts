@@ -8,7 +8,6 @@ const DROP_SHADOW = { color: "#00000096", em: 1 / 8 } as const;
 const ELLIPSIS = "…";
 const CHECK_MARK = "✓", CHECK_MARK_ADVANCE_EM = 0.8;
 const CHECK_MARK_POINTS_EM: [number, number][] = [[0.12, -0.33], [0.32, -0.1], [0.7, -0.62]];
-const CHECK_MARK_OUTLINE = { color: OUTLINE.color, leastPx: 3, em: 0.2 } as const;
 const CHECK_MARK_STROKE = { leastPx: 1.5, em: 0.1 } as const;
 
 const widths = new Map<string, number>();
@@ -75,11 +74,18 @@ export function fit(text: string, size: number, max: number, bold = false): stri
   return out.trimEnd() + ELLIPSIS;
 }
 
+export type Stroke = { points: [number, number][]; tint: `#${string}` };
+
+export function strokes(d: Draw, lines: Stroke[], width: number) {
+  for (const { points } of lines)
+    d.path({ points, stroke: OUTLINE.color, lineWidth: 2 * width });
+  for (const { points, tint } of lines)
+    d.path({ points, stroke: tint, lineWidth: width });
+}
+
 function drawCheckMark(d: Draw, x: number, y: number, size: number, tint: `#${string}`) {
   const points = CHECK_MARK_POINTS_EM.map(([px, py]): [number, number] => [x + px * size, y + py * size]);
-  d.path({ points, stroke: CHECK_MARK_OUTLINE.color,
-    lineWidth: Math.max(CHECK_MARK_OUTLINE.leastPx, CHECK_MARK_OUTLINE.em * size) });
-  d.path({ points, stroke: tint, lineWidth: Math.max(CHECK_MARK_STROKE.leastPx, CHECK_MARK_STROKE.em * size) });
+  strokes(d, [{ points, tint }], Math.max(CHECK_MARK_STROKE.leastPx, CHECK_MARK_STROKE.em * size));
 }
 
 export function write(d: Draw, text: string, x: number, y: number, size: number, tint: `#${string}`,

@@ -1,17 +1,19 @@
 import type { Age, GameState } from "longshot";
 import { state as cameraState } from "longshot/camera";
 import { cached } from "./cached.ts";
-import { ARROW_SHEET, floorAt, levelKey, levelName, PAGES, row as rowOf, type Row, whenData } from "./data.ts";
+import { ARROW_SHEET, levelKey, levelName, PAGES, row as rowOf, type Row, whenData } from "./data.ts";
 import { describe } from "./describe.ts";
 import type { Picture } from "./pictures.tsx";
 import { pageOn } from "./map-screens.ts";
 import { onPins, type Pin } from "./pins.ts";
+import { RISE_KEPT_M, RISE_SHOWN_M } from "./rise.ts";
 import { areaNameOf } from "./names.ts";
 import { textOrEmpty } from "./texts.ts";
 import { spotOf } from "./things.ts";
 
 type Position = { x: number; y: number; z: number };
-export type Guide = { arrow: number; words: string; showsArea: boolean; distance: number; floorDelta: number };
+export type Guide = { arrow: number; words: string; showsArea: boolean; distance: number; rise: number;
+  riseWords: string };
 export type Info = Picture & { key: string; page: string; title: string; world: number[] | null; level: string;
   row?: Row; arriveWithin: number; away: Guide };
 type LevelForm = { ours: string; base: string; age: Age | null };
@@ -22,7 +24,8 @@ const ARRIVE_AT_SPOT_M = 5;
 const ARRIVE_AT_PLACE_M = 10;
 const HERE_M = 3;
 const PAGE_CHECK_FRAMES = 10;
-export const NO_GUIDE: Guide = { arrow: NO_ARROW, words: "", showsArea: false, distance: Infinity, floorDelta: 0 };
+export const NO_GUIDE: Guide = { arrow: NO_ARROW, words: "", showsArea: false, distance: Infinity, rise: 0,
+  riseWords: "" };
 let levelsOfSeveralPages = new Set<string | undefined>();
 whenData(() => {
   levelsOfSeveralPages = new Set(Object.values(PAGES).map((g) => g.lv)
@@ -30,6 +33,7 @@ whenData(() => {
 });
 
 const info = new Map<string, Info>();
+const risen = new Set<string>();
 const metresTexts = new Map<number, string>();
 const levelForms = new Map<string, LevelForm>();
 let lastMap: string | null = null, lastMapLevel = "";
@@ -110,9 +114,18 @@ export function guide(i: Info, st: GameState, me: Position | undefined): Guide {
   const y = hasHeight(w) ? w[1] : me.y;
   const distance = Math.hypot(w[0] - me.x, y - me.y, w[2] - me.z);
   const arrow = distance >= HERE_M ? arrowCellTowards(me, w) : HERE_CELL;
-  const ys = PAGES[i.page]?.ys;
-  const floorDelta = ys && hasHeight(w) ? Math.sign(floorAt(ys, w[1]) - floorAt(ys, me.y)) : 0;
-  return { arrow, words: metres(Math.round(distance)), showsArea: false, distance, floorDelta };
+  const rise = hasHeight(w) ? riseOf(i.key, Math.round(w[1] - me.y)) : 0;
+  return { arrow, words: metres(Math.round(distance)), showsArea: false, distance, rise,
+    riseWords: rise ? metres(Math.abs(rise)) : "" };
+}
+
+function riseOf(key: string, up: number): number {
+  const shown = Math.abs(up) >= (risen.has(key) ? RISE_KEPT_M : RISE_SHOWN_M);
+  if (shown)
+    risen.add(key);
+  else
+    risen.delete(key);
+  return shown ? up : 0;
 }
 
 function pageNow(n: number): string {
@@ -132,4 +145,7 @@ export function inZone(i: Info, st: GameState, n: number): boolean | null {
   return page ? page === i.page : null;
 }
 
-onPins(() => info.clear());
+onPins(() => {
+  info.clear();
+  risen.clear();
+});
