@@ -1,5 +1,5 @@
 {
- "build": "iyj5s2fyvgirufl7cgu2",
+ "build": "b2fjq5iqadovdmquarrg",
  "kinds": {
   "skull": {
    "setting": "skulls"
@@ -129,13 +129,17 @@
   "checkActor": "Drop__CheckActor",
   "substitute": "Drop__DropActor_Substitute",
   "roomIndex": "DefaultDungeonRoomIndex",
-  "shopItemIndex": "ShopItemIndex",
   "stockItems": [
    "ScrubBusiness_ShopItemActorName0",
    "ScrubBusiness_ShopItemActorName1",
    "ScrubBusiness_ShopItemActorName2"
   ],
-  "ware": "^Shop_(?!Board_)",
+  "prices": "PouchActorInfo",
+  "soldNum": "Shop_SoldNum.",
+  "held": [
+   "PouchData.",
+   ".StockNum"
+  ],
   "opened": "IsTreasureBoxOpen.",
   "heartPiece": "Obj_Heart_Piece",
   "heartContainer": "Obj_Heart_Container",
@@ -260,7 +264,6 @@
    "skull",
    "heart",
    "thought"
-  ],
-  "soldNear": 0.5
+  ]
  }
 }

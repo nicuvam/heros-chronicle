@@ -488,15 +488,13 @@
      "pages": [
       "GoronCity_Adult"
      ],
-     "keeper": "@GoronCity_Adult:Npc_Goron_011_Shop_Adult",
-     "soldOut": []
+     "keeper": "Npc_Goron_011_Shop_Adult"
     },
     {
      "pages": [
       "GoronCity_Child"
      ],
-     "keeper": "@GoronCity_Child:Npc_Goron_011_Shop_Child",
-     "soldOut": []
+     "keeper": "Npc_Goron_011_Shop_Child"
     }
    ]
   },
@@ -546,8 +544,7 @@
       "KakarikoVillage_Adult",
       "KakarikoVillage_Adult_Alternative"
      ],
-     "keeper": "@KakarikoVillage_Adult:Npc_Hylia_018_Shop_Adult",
-     "soldOut": []
+     "keeper": "Npc_Hylia_018_Shop_Adult"
     }
    ]
   },
@@ -561,8 +558,7 @@
       "KakarikoVillage_Adult",
       "KakarikoVillage_Adult_Alternative"
      ],
-     "keeper": "@KakarikoVillage_Adult:Npc_Hylia_020_Shop_Adult",
-     "soldOut": []
+     "keeper": "Npc_Hylia_020_Shop_Adult"
     }
    ]
   },
@@ -580,8 +576,7 @@
      "pages": [
       "KokiriForest_Adult"
      ],
-     "keeper": "@KokiriForest_Adult:Npc_Kokiri_001_Shop_Adult",
-     "soldOut": []
+     "keeper": "Npc_Kokiri_001_Shop_Adult"
     },
     {
      "pages": [
@@ -589,9 +584,7 @@
      ],
      "when": "Meet_DekuTree_IsAfter_Step02_Exp",
      "not": false,
-     "exp": true,
-     "keeper": "@KokiriForest_Child:Npc_Kokiri_001_Shop_Child",
-     "soldOut": []
+     "keeper": "Npc_Kokiri_001_Shop_Child"
     },
     {
      "pages": [
@@ -599,15 +592,7 @@
      ],
      "when": "Meet_DekuTree_IsAfter_Step02_Exp",
      "not": true,
-     "exp": true,
-     "keeper": "@KokiriForest_Child:Npc_Kokiri_001_Shop_Child_ShortStock",
-     "soldOut": [
-      "@KokiriForest_Child:Shop_Board_SoldOut:7",
-      "@KokiriForest_Child:Shop_Board_SoldOut:6",
-      "@KokiriForest_Child:Shop_Board_SoldOut:4",
-      "@KokiriForest_Child:Shop_Board_SoldOut:5",
-      "@KokiriForest_Child:Shop_Board_SoldOut:1"
-     ]
+     "keeper": "Npc_Kokiri_001_Shop_Child_ShortStock"
     }
    ]
   },
@@ -652,9 +637,7 @@
      ],
      "when": "Npc_Hylia_Soldier_003_GateOpen",
      "not": false,
-     "exp": false,
-     "keeper": "@Market_Child:Npc_Hylia_023_Shop_Child",
-     "soldOut": []
+     "keeper": "Npc_Hylia_023_Shop_Child"
     }
    ]
   },
@@ -667,8 +650,7 @@
      "pages": [
       "Market_Child"
      ],
-     "keeper": "@Market_Child:Npc_Hylia_020_Shop_Child",
-     "soldOut": []
+     "keeper": "Npc_Hylia_020_Shop_Child"
     }
    ]
   },
@@ -691,8 +673,7 @@
      "pages": [
       "Market_Child"
      ],
-     "keeper": "@Market_Child:Npc_Hylia_018_Shop_Child",
-     "soldOut": []
+     "keeper": "Npc_Hylia_018_Shop_Child"
     }
    ]
   },
@@ -712,9 +693,7 @@
      ],
      "when": "Get_StoneOfFire_IsCompleted_Exp",
      "not": false,
-     "exp": true,
-     "keeper": "@Market_Child:Npc_Hylia_021_Shop_Child",
-     "soldOut": []
+     "keeper": "Npc_Hylia_021_Shop_Child"
     }
    ]
   },
@@ -728,15 +707,13 @@
       "ZoraDomain_Adult",
       "ZoraDomain_Adult_Alternative"
      ],
-     "keeper": "@ZoraDomain_Adult:Npc_Zora_011_Shop_Adult",
-     "soldOut": []
+     "keeper": "Npc_Zora_011_Shop_Adult"
     },
     {
      "pages": [
       "ZoraDomain_Child"
      ],
-     "keeper": "@ZoraDomain_Child:Npc_Zora_011_Shop_Child",
-     "soldOut": []
+     "keeper": "Npc_Zora_011_Shop_Child"
     }
    ]
   },

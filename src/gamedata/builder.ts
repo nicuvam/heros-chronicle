@@ -10,7 +10,8 @@ import { type Built, type CatalogueRow, type FromBuilder, ROW_KINDS, type Stage,
 import type { Line, Model, Page, Row, Stock, Version } from "./model.ts";
 import { indexOf, Landings, type Made, PageAreas, pageLevel, PageMaker } from "./pages.ts";
 import { type Placed, Placements } from "./placements.ts";
-import { BOSSES, COMPASS_OF, EXTRAS, GAME, GROUPS, RULES, type RowExtras } from "./tables.ts";
+import { type Sale, salesOf } from "./shops.ts";
+import { BOSSES, COMPASS_OF, EXTRAS, GAME, GROUPS, RULES, type RowExtras, type ShopVersion } from "./tables.ts";
 
 type Ask = (question: FromBuilder) => Promise<ToBuilder>;
 type Progress = (stage: Stage, share: number) => void;
@@ -21,7 +22,6 @@ const PLACING = new Set(["at", "key", "poe"]);
 const SHOWN: readonly (keyof RowExtras & keyof Row)[] = ["age", "night", "cat", "found", "where", "grave", "talk",
   "usable", "song"];
 const PAGES_A_TURN = 8, ROWS_A_MESSAGE = 40, LINES_A_MESSAGE = 30, PAGES_A_MESSAGE = 4, PROGRESS_STEPS = 25;
-const WARE = new RegExp(GAME.ware);
 
 class Problems {
   complete = true;
@@ -92,10 +92,6 @@ function wantedReads(reads: Placements, own: readonly OwnLine[], catalogue: read
   for (const extras of Object.values(EXTRAS)) {
     Object.values(extras.inside ?? {}).flat().forEach(want);
     want(extras.bottle?.ref);
-    for (const v of extras.shop ?? []) {
-      (v.soldOut ?? []).forEach(want);
-      references(v.keeper ?? "").forEach((r) => reads.wantLinks(r.map, r.actor));
-    }
   }
   Object.values(RULES.squares).forEach((s) => want(s.at));
   for (const row of catalogue)
@@ -210,32 +206,11 @@ async function existing(ask: Ask, names: readonly string[]): Promise<(name: stri
   return (name) => known.has(name);
 }
 
-function wares(version: { keeper?: string; soldOut?: string[] }, reads: Placements): { item: string; sold: boolean }[] {
-  const [keeper] = references(version.keeper ?? "").flatMap((r) => reads.resolve(r) ?? []);
-  if (!keeper)
-    return [];
-  const index = (p: Placed) => (typeof p.params[GAME.shopItemIndex] === "number"
-    ? p.params[GAME.shopItemIndex] as number : 0);
-  const sale = [...new Set(keeper.links)].flatMap((id) => {
-    const p = reads.inMap(keeper.map, id);
-    return p && WARE.test(p.actor) ? [p] : [];
-  }).sort((a, b) => index(a) - index(b));
-  const sold = new Set<number>();
-  for (const ref of version.soldOut ?? [])
-    for (const board of references(ref).flatMap((r) => reads.resolve(r) ?? [])) {
-      const distances = sale.map((it) => Math.hypot(...it.at.map((c, q) => c - board.at[q])));
-      const near = distances.reduce((best, d, i) => (d < distances[best] ? i : best), 0);
-      if (distances.length && distances[near] < RULES.soldNear)
-        sold.add(near);
-    }
-  return sale.map((p, i) => ({ item: p.actor, sold: sold.has(i) }));
-}
-
 class Finisher {
   readonly #pictures = new Map<string, Promise<string | undefined>>();
   readonly #names = new Map<string, Promise<string | undefined>>();
 
-  constructor(readonly labels: Labels, readonly reads: Placements) {}
+  constructor(readonly labels: Labels, readonly reads: Placements, readonly refused: Problems["refused"]) {}
 
   async #pic(item: string): Promise<{ pic?: string }> {
     const pic = await cached(this.#pictures, item, () => this.labels.picture(item));
@@ -247,15 +222,22 @@ class Finisher {
       ...(s.or ? { or: { ...s.or, ...await this.#pic(s.or.item) } } : {}) })));
   }
 
-  async #shop(versions: NonNullable<RowExtras["shop"]>): Promise<Version[]> {
-    return Promise.all(versions.map(async (v) => {
-      const items = v.stock ? v.stock.map((item) => ({ item, sold: false })) : wares(v, this.reads);
-      return { pages: v.pages, ...(v.when === undefined ? {} : { when: v.when, not: !!v.not, exp: !!v.exp }),
-        items: await Promise.all(items.map(async (it) => {
-          const name = await cached(this.#names, it.item, () => this.labels.wareName(it.item)) ?? it.item;
-          return { item: it.item, name, ...await this.#pic(it.item), ...(it.sold ? { sold: true as const } : {}) };
-        })) };
-    }));
+  async #sales({ keeper, stock = [] }: ShopVersion): Promise<Sale[]> {
+    if (!keeper)
+      return stock.map((item) => ({ item }));
+    return salesOf(keeper).catch((e: unknown) => {
+      this.refused(`the goods of ${keeper}`)(e);
+      return [];
+    });
+  }
+
+  async #shop(versions: readonly ShopVersion[]): Promise<Version[]> {
+    return Promise.all(versions.map(async (v) => ({ pages: v.pages,
+      ...(v.when === undefined ? {} : { when: v.when, not: !!v.not }),
+      items: await Promise.all((await this.#sales(v)).map(async (sale) => {
+        const name = await cached(this.#names, sale.item, () => this.labels.wareName(sale.item)) ?? sale.item;
+        return { ...sale, name, ...await this.#pic(sale.item) };
+      })) })));
   }
 
   async finish(m: Made) {
@@ -343,7 +325,8 @@ export async function built(catalogue: readonly CatalogueRow[], ask: Ask, progre
   const opened = rows.flatMap((m) => (m.row.kind === "chest" && !m.row.members
     ? m.places.map((p) => openedFlag(p.id)) : []));
   const has = await existing(ask, [...new Set([...held, ...opened])]);
-  const finisher = new Finisher(new Labels((what) => problems.refused(what)), reads);
+  const refused = (what: string) => problems.refused(what);
+  const finisher = new Finisher(new Labels(refused), reads, refused);
   const labelled = reporter("labels", progress);
   let finished = 0;
   await Promise.all(rows.map(async (m) => {

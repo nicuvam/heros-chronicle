@@ -3,19 +3,18 @@ import { cached } from "../cached.ts";
 import type { Reference } from "./lines.ts";
 import type { Spot } from "./model.ts";
 
-export type Placed = { id: string; map: string; actor: string; at: Spot; params: Readonly<Record<string, unknown>>;
-  links: readonly string[] };
+export type Placed = { id: string; map: string; actor: string; at: Spot; params: Readonly<Record<string, unknown>> };
 type Raw = NonNullable<Awaited<ReturnType<typeof read.placements>>>[number];
 type Answer = { map: string; raws: readonly Raw[]; refusal?: unknown };
 
-const NO_LINKS: readonly string[] = Object.freeze([]), NO_PARAMS = Object.freeze({});
+const NO_PARAMS = Object.freeze({});
 const noActors = () => new Set<string>();
 const nonePlaced = (): Placed[] => [];
 
 function placed(map: string, p: Raw): Placed {
   const params = p.params && typeof p.params === "object" && !Array.isArray(p.params) &&
     Object.keys(p.params).length ? p.params as Record<string, unknown> : NO_PARAMS;
-  return { id: p.id, map, actor: p.actor, at: p.position, links: p.links ?? NO_LINKS, params };
+  return { id: p.id, map, actor: p.actor, at: p.position, params };
 }
 
 function placementsOf(map: string): Promise<Answer> {
@@ -34,7 +33,6 @@ function ranked(sorted: readonly string[], rank: number | null): string | undefi
 
 export class Placements {
   readonly #actors = new Map<string, Set<string>>();
-  readonly #linkers = new Map<string, Set<string>>();
   readonly #maps = new Set<string>();
   readonly #ids = new Set<string>();
   readonly #byId = new Map<string, Placed[]>();
@@ -44,11 +42,6 @@ export class Placements {
 
   wantActor(map: string, actor: string) {
     cached(this.#actors, map, noActors).add(actor);
-  }
-
-  wantLinks(map: string, actor: string) {
-    this.wantActor(map, actor);
-    cached(this.#linkers, map, noActors).add(actor);
   }
 
   wantMap(map: string) {
@@ -65,13 +58,9 @@ export class Placements {
   }
 
   #take(map: string, raws: readonly Raw[]) {
-    const linkers = this.#linkers.get(map) ?? noActors(), actors = this.#actors.get(map) ?? noActors();
-    const linked = new Set<string>();
-    for (const p of raws)
-      if (linkers.has(p.actor))
-        p.links?.forEach((id) => linked.add(id));
+    const actors = this.#actors.get(map) ?? noActors();
     for (const raw of raws) {
-      if (!actors.has(raw.actor) && !linked.has(raw.id) && !this.#ids.has(raw.id))
+      if (!actors.has(raw.actor) && !this.#ids.has(raw.id))
         continue;
       const p = placed(map, raw);
       cached(this.#byId, p.id, nonePlaced).push(p);
@@ -98,14 +87,10 @@ export class Placements {
     return this.#byId.get(id) ?? [];
   }
 
-  inMap(map: string, id: string): Placed | undefined {
-    return this.everywhere(id).find((p) => p.map === map);
-  }
-
   resolve(ref: Reference): Placed | undefined {
     const ids = cached(this.#ranked, `${ref.map}|${ref.actor}`,
       () => sortedIds(this.ofActor(ref.map, ref.actor).map((p) => p.id)));
     const id = ranked(ids, ref.rank);
-    return id === undefined ? undefined : this.inMap(ref.map, id);
+    return id === undefined ? undefined : this.everywhere(id).find((p) => p.map === ref.map);
   }
 }

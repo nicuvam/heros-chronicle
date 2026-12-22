@@ -138,6 +138,9 @@
     },
     "shopClosed": "Not open yet",
     "soldOut": "sold out",
+    "comingSoon": "coming soon",
+    "onLoan": "on loan",
+    "price": "{n} rupees",
     "needs": "Needs: {item}",
     "age": {
       "1": "Young Link",

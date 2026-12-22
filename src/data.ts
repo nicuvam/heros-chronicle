@@ -7,7 +7,7 @@ import type { KindName, Line, Model, Page, Row } from "./gamedata/model.ts";
 import { AGES, KINDS } from "./gamedata/tables.ts";
 import { signal } from "./signal.ts";
 
-export type { KindName, PageMark, Row, Stock, Test, Version } from "./gamedata/model.ts";
+export type { KindName, PageMark, Row, Stock, Test, Version, Ware } from "./gamedata/model.ts";
 export { CATEGORIES, KINDS } from "./gamedata/tables.ts";
 export type Collectible = "skull" | "heart";
 export type MapPicture = { game: string } | { file: string };

@@ -9,17 +9,16 @@ export type LayoutRules = {
   badgeStepPx: number[]; squarePx: Record<string, number>; squares: Record<string, { at: string; by: number[] }>;
   bossIconAwayPx: number; containerBesideBossPx: number[]; areaMargin: number; areaExtra: Record<string, number[]>;
   offPage: number; warpAnchorNear: number; anchored: string[]; split: Record<string, string[]>; grouped: string[];
-  atGameSpot: string[]; placeKinds: string[]; tallied: string[]; soldNear: number;
+  atGameSpot: string[]; placeKinds: string[]; tallied: string[];
 };
 type GameNames = {
   pouch: string; npc: string; nameSuffix: string; rupee: string; drop: string; checkActor: string; substitute: string;
-  roomIndex: string; shopItemIndex: string; stockItems: string[]; ware: string; opened: string; heartPiece: string;
-  heartContainer: string; fenceId: string;
+  roomIndex: string; stockItems: string[]; prices: string; soldNum: string; held: string[]; opened: string;
+  heartPiece: string; heartContainer: string; fenceId: string;
   poes: { fence: string; bottle: string; sold: string; empty: string }; compass: string[]; dungeonMap: string[];
 };
 type Sold = { item: string; fewest?: 1; or?: { item: string; flags: string[]; all?: 1 } };
-type ShopVersion = { pages: string[]; when?: string; not?: boolean; exp?: boolean; keeper?: string;
-  soldOut?: string[]; stock?: string[] };
+export type ShopVersion = { pages: string[]; when?: string; not?: boolean; keeper?: string; stock?: string[] };
 export type RowExtras = {
   age?: number; night?: 1; cat?: Cat; where?: string; grave?: 1; talk?: string; usable?: string; song?: number;
   by?: Spot; drawn?: Spot; ownPage?: 1; found?: string; marks?: string[]; inside?: Record<string, string[]>;

@@ -144,6 +144,9 @@
     },
     "shopClosed": "Aún no abre",
     "soldOut": "agotado",
+    "comingSoon": "disponible próximamente",
+    "onLoan": "prestada",
+    "price": "{n} rupias",
     "needs": "Necesitas: {item}",
     "age": {
       "1": "Link niño",

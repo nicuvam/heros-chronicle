@@ -20,8 +20,10 @@ export type Line = { test?: Test; needs?: Test };
 
 export type Stock = { item: string; pic?: string; fewest?: 1;
   or?: { item: string; pic?: string; flags: string[]; all?: 1 } };
-type Ware = { item: string; name: string; pic?: string; sold?: true };
-export type Version = { pages: string[]; when?: string; not?: boolean; exp?: boolean; items: Ware[] };
+export type Ware = { item: string; name: string; pic?: string; price?: number;
+  discounts?: [condition: string, price: number][]; comingUntil?: string; soldOutUntil?: string;
+  stock?: { sold: string; most: number } };
+export type Version = { pages: string[]; when?: string; not?: boolean; items: Ware[] };
 
 export type Row = {
   id: string;

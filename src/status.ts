@@ -34,7 +34,7 @@ function readFlag<T>(read: (name: string) => T, name: string): T | null {
   });
 }
 
-function flagValue(name: string): number | null {
+export function flagValue(name: string): number | null {
   return readFlag(flags.get, name);
 }
 
@@ -53,6 +53,10 @@ export function ruleValue(name: string): boolean | null {
 
 export function gameRule(name: string): boolean {
   return ruleValue(name) === true;
+}
+
+export function conditionMet(name: string): boolean | null {
+  return flags.kind(name) === "boolExp" ? ruleValue(name) : flagSet(name);
 }
 
 function placementDone(id: string): boolean {

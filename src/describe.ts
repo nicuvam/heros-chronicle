@@ -1,12 +1,13 @@
 import { text as catalogueText } from "longshot/progress";
 import { areaLine } from "./areas.ts";
 import { hasDone, isCollectible, row as rowOf, type Row } from "./data.ts";
-import type { Stock, Version } from "./data.ts";
+import type { Stock, Version, Ware } from "./data.ts";
 import { GAME, PLACE_ICONS, PRIZE_LOOKS } from "./gamedata/tables.ts";
 import { gameName } from "./names.ts";
 import { isOn } from "./options.ts";
 import { ownKindPicture, rowPicture, type Picture } from "./pictures.tsx";
-import { blocked, type Block, canBeDone, flagSet, gameFlag, isDone, lineState, ruleValue } from "./status.ts";
+import { notForSale, priceNow } from "./sale.ts";
+import { blocked, type Block, canBeDone, conditionMet, flagSet, gameFlag, isDone, lineState } from "./status.ts";
 import { needsLine, note, textOrEmpty } from "./texts.ts";
 
 export type Line = Picture & { text: string; state?: boolean; dim?: boolean; warn?: boolean; under?: boolean };
@@ -37,7 +38,7 @@ function doneLine(done: number, all: number): Line {
 function isThere(v: Version): boolean | null {
   if (!v.when)
     return true;
-  const on = v.exp ? ruleValue(v.when) : flagSet(v.when);
+  const on = conditionMet(v.when);
   return on === null ? null : on !== !!v.not;
 }
 
@@ -52,6 +53,13 @@ function shopNow(versions: Version[], page: string): Version["items"] | null {
       unknown = unknown ?? v;
   }
   return unknown ? unknown.items : here.length ? null : versions[0].items;
+}
+
+function saleWords(ware: Ware): string {
+  const why = notForSale(ware), price = priceNow(ware);
+  const words = why ? textOrEmpty(`map.${why}`) : price === undefined ? ""
+    : textOrEmpty("map.price", { n: `${price}` });
+  return words && ` — ${words}`;
 }
 
 function prizeName(id: string): string {
@@ -124,10 +132,9 @@ function placeLines(r: Row, page: string): Line[] {
     const prize = (r.prizes ?? []).find((id) => PRIZE_LOOKS[id]?.item === name);
     return prize ? mark(lineState(prize) ?? false) : "";
   };
-  const soldOut = (sold?: boolean) => (sold ? ` — ${textOrEmpty("map.soldOut")}` : "");
   return [...lines,
     ...(stock === null ? [line(textOrEmpty("map.shopClosed"))] : underSeller(stock.map((it) =>
-      line(`${stockMark(it.name)}${itemName(it.item)}${soldOut(it.sold)}`, itemPicture(it.name, it.pic))))),
+      line(`${stockMark(it.name)}${itemName(it.item)}${saleWords(it)}`, itemPicture(it.name, it.pic))))),
     ...progressLines(r),
     ...(status ? [line(status, { state: true })] : [])];
 }
