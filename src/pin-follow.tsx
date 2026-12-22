@@ -269,8 +269,8 @@ export function hidePins() {
 }
 
 onOpt(null, forgetOnMap);
-save.loaded.on(() => {
-  loadedSaveMapAhead = true;
+save.loaded.on(({ slot }) => {
+  loadedSaveMapAhead = slot !== null;
 });
 mapLoaded.on(() => {
   loadedSaveMapAhead = false;
