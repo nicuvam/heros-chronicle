@@ -1,7 +1,7 @@
 #:schema https://longshot.magicbean.dev/schemas/mod.schema.json
 id = "nicuvam/zelda-notes-native"
 name = "Hero's Chronicle"
-version = "2.1.0"
+version = "2.1.1"
 license = "MIT"
 description = "Notes on the game's own map: Gold Skulltulas, hearts, chests, grottos and places by age and floor, ticked once done; the map's cursor says what an icon is; pins with Navi."
 sourceCode = "https://github.com/nicuvam/heros-chronicle/tree/nightly"
