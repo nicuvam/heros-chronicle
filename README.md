@@ -41,7 +41,7 @@ to one game version.
 
 ## Versions
 
-- **2.1.0** is the current release, for Longshot nightly-1742 or newer: get it from the mods list in the launcher, or
+- **2.1.1** is the current release, for Longshot nightly-1742 or newer: get it from the mods list in the launcher, or
   download the `.lsmod` file from the [releases page](https://github.com/nicuvam/heros-chronicle/releases) and use
   **Add mods**, then **Add a file**. Its map data comes from your game through Longshot and its Progress catalogue,
   with the game's own pictures everywhere.
