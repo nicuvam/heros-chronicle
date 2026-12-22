@@ -129,16 +129,11 @@ silver.gerudo_training_ground.silver_rupee_2	9	GerudoTrainingGround	GerudoTraini
 silver.gerudo_training_ground.silver_rupee_3	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:4		
 silver.gerudo_training_ground.silver_rupee_4	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:20		
 silver.gerudo_training_ground.silver_rupee_5	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:14		
-silver.gerudo_training_ground.silver_rupee_6	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:8		
-silver.gerudo_training_ground.silver_rupee_7	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:16		
-silver.gerudo_training_ground.silver_rupee_8	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:13		
-silver.gerudo_training_ground.silver_rupee_9	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:12		
-silver.gerudo_training_ground.silver_rupee_10	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:10		
-silver.gerudo_training_ground.silver_rupee_11	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:18		
-silver.gerudo_training_ground.silver_rupee_12	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:3		
-silver.gerudo_training_ground.silver_rupee_13	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:2		
-silver.gerudo_training_ground.silver_rupee_14	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:7		
-silver.gerudo_training_ground.silver_rupee_15	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:5		
+silver.gerudo_training_ground.silver_rupee_6	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:8/key @GerudoTrainingGround:Obj_RupeeToken_Silver:18		
+silver.gerudo_training_ground.silver_rupee_7	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:16/key @GerudoTrainingGround:Obj_RupeeToken_Silver:5		
+silver.gerudo_training_ground.silver_rupee_8	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:13/key @GerudoTrainingGround:Obj_RupeeToken_Silver:2		
+silver.gerudo_training_ground.silver_rupee_9	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:12/key @GerudoTrainingGround:Obj_RupeeToken_Silver:7		
+silver.gerudo_training_ground.silver_rupee_10	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:10/key @GerudoTrainingGround:Obj_RupeeToken_Silver:3		
 silver.gerudo_training_ground.silver_rupee_16	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:6		
 silver.gerudo_training_ground.silver_rupee_17	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:15		
 silver.gerudo_training_ground.silver_rupee_18	9	GerudoTrainingGround	GerudoTrainingGround	silver	other	key @GerudoTrainingGround:Obj_RupeeToken_Silver:9		
