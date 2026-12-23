@@ -36,14 +36,14 @@ givers), the done badges, Navi by your pins, the info panel pictures and the pin
 
 ## Requirements
 
-Longshot **nightly-1742** or newer (the Nightly channel). The mod changes none of the game's code, so it isn't tied
-to one game version.
+Longshot **4.3.0** or newer, or **nightly-1742** or newer on the Nightly channel. The mod changes none of the game's
+code, so it isn't tied to one game version.
 
 ## Versions
 
-- **2.1.1** is the current release, for Longshot nightly-1742 or newer: get it from the mods list in the launcher, or
-  download the `.lsmod` file from the [releases page](https://github.com/nicuvam/heros-chronicle/releases) and use
-  **Add mods**, then **Add a file**. Its map data comes from your game through Longshot and its Progress catalogue,
+- **2.1.1** is the current release, for Longshot 4.3.0 or newer, or nightly-1742 or newer: get it from the mods list
+  in the launcher, or download the `.lsmod` file from the
+  [releases page](https://github.com/nicuvam/heros-chronicle/releases) and use **Add mods**, then **Add a file**. Its map data comes from your game through Longshot and its Progress catalogue,
   with the game's own pictures everywhere.
 - **1.2.0** is for Longshot nightlies before nightly-1742: download its `.lsmod` file from the
   [1.2.0 release](https://github.com/nicuvam/heros-chronicle/releases/tag/v1.2.0).
