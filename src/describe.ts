@@ -4,6 +4,7 @@ import { hasDone, isCollectible, row as rowOf, type Row } from "./data.ts";
 import type { Stock, Version, Ware } from "./data.ts";
 import { GAME, PLACE_ICONS, PRIZE_LOOKS } from "./gamedata/tables.ts";
 import { gameName } from "./names.ts";
+import { lackingWords } from "./needs.ts";
 import { isOn } from "./options.ts";
 import { ownKindPicture, rowPicture, type Picture } from "./pictures.tsx";
 import { notForSale, priceNow } from "./sale.ts";
@@ -79,18 +80,18 @@ const onlyAge = (age: number) => textOrEmpty(`map.only.${age}`);
 
 const needsWords = (id: string) => note(id, "r") || catalogueText(`${id}.needs`) || "";
 
-function stillNeeds(id: string): string {
-  const words = needsWords(id);
+function stillNeeds(r: Row, b: Block): string {
+  const words = b.needs ? lackingWords(r, b) ?? needsWords(r.id) : "";
   return words && textOrEmpty("map.stillNeeds", { item: words });
 }
 
-export function blockLine(id: string, b: Block): string {
-  return [b.age && onlyAge(b.age), b.night && nightOnly(), b.needs && stillNeeds(id)].filter(Boolean).join(" · ");
+export function blockLine(r: Row, b: Block): string {
+  return [b.age && onlyAge(b.age), b.night && nightOnly(), stillNeeds(r, b)].filter(Boolean).join(" · ");
 }
 
 function noteLines(r: Row, hint = true, holder?: Row): Line[] {
   const out: Line[] = [], block = isDone(r) ? null : blocked(r);
-  const hintText = hint ? shownHint(r.id) : "", missing = block?.needs ? stillNeeds(r.id) : "";
+  const hintText = hint ? shownHint(r.id) : "", missing = block ? stillNeeds(r, block) : "";
   if (hintText)
     out.push(line(hintText));
   if (missing)

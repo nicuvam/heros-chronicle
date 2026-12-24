@@ -172,6 +172,48 @@
     },
     "nightOnly": "Только ночью",
     "stillNeeds": "Не хватает: {item}",
+    "either": "{one} или {other}",
+    "lacks": {
+      "IsGet": {
+        "Item_Bottle_Letter": "письмо Руто"
+      },
+      "IsPlantedMagicBean_SmallFarm": "посаженный в детстве волшебный боб",
+      "IsVisitLocation": {
+        "HyruleField": "выход на Хайрульскую равнину"
+      },
+      "DungeonInfo": {
+        "BottomOfTheWell": {
+          "SmallKeyTotalNum": "Маленький ключ"
+        }
+      },
+      "PouchData": {
+        "BottleA": {
+          "StockNum": "бутылка"
+        },
+        "Item_Token_Gold": {
+          "StockNum": "{n} жетонов Золотой Скуллтулы"
+        }
+      },
+      "Step_Get_Epona": {
+        "Complete": "Эпона"
+      },
+      "Step_Get_StoneOfFire": {
+        "Complete": "Рубин горонов"
+      },
+      "Npc_Hylia_Soldier_003_GateOpen": "открытые ворота к Горе Смерти",
+      "Talon_AfterWakeUp": "разбуженный в замке Хайрул Талон",
+      "ForestTemple_DefeatMeg": "победа над призраком Мэг",
+      "MiniGame_BombchuBowling_ClearSecondTime": "первые два приза в «Бомбышь-боулинге»",
+      "UnderTheGrave_DampeRace_HeartGeted": "кусочек сердца за эту гонку",
+      "HaveReadHrlField_Note11": "прочитанная взрослым Линком мысль феи",
+      "HaveReadHrlField_Note12_3": "прочитанная мысль феи в этом гроте",
+      "HaveReadHrlField_Note12_Enemy": "убитая в детстве Скуллтула на стене грота",
+      "InsideGanonCastle_IsAllBarrierClear": "все шесть пройденных испытаний",
+      "HavePlayedEvent": {
+        "Dm_Deku_BossOut": "пройденное Великое Древо Деку",
+        "Dm_WaterTemple_BossOut": "пройденный Храм Воды"
+      }
+    },
     "only": {
       "1": "Только юный Линк",
       "2": "Только взрослый Линк"

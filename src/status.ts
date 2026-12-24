@@ -3,6 +3,7 @@ import { flags, mapLoaded, state } from "longshot/game";
 import { catalogue, changed, states } from "longshot/progress";
 import { save } from "longshot/storage";
 import { LINES, onlyOtherAge, row as rowOf, type Row, type Test } from "./data.ts";
+import { parseNeeds } from "./gamedata/lines.ts";
 import { GAME } from "./gamedata/tables.ts";
 import { orIfRefused, warn, warnOnce } from "./log.ts";
 import { inPlay } from "./paused.ts";
@@ -16,6 +17,7 @@ const placementsDone = new Map<string, boolean>();
 const resettingPlacements = new Set<string>();
 const checkedNow = new Set<string>();
 const position = new Map<string, number>();
+const catalogueNeeds = new Map<string, string[][][]>();
 const statesChanged = signal();
 const DAY_STARTS_AT = 6, NIGHT_STARTS_AT = 18;
 let known: (State | null)[] = [];
@@ -140,6 +142,8 @@ function truth(t: Test): boolean | null {
     return (flagValue(t.bool) ?? t.d) !== 0;
   if ("min" in t)
     return (flagValue(t.min) ?? t.d) >= t.n;
+  if ("step" in t)
+    return t.of.includes(readFlag(flags.enumValue, t.step) ?? t.d);
   if ("key" in t)
     return placementDone(t.key);
   if ("at" in t)
@@ -232,6 +236,33 @@ function needsMet(r: Row): boolean | null {
   return needs ? truth(needs) : true;
 }
 
+function needsOf(r: Row): Test | undefined {
+  if (!r.catalogue)
+    return LINES[r.id]?.needs;
+  const paths = catalogueNeeds.get(r.id) ?? [];
+  try {
+    return parseNeeds(paths.map((path) => path.map((either) => either.join("/")).join(";")).join("|"));
+  } catch (e) {
+    warnOnce(`needs:${r.id}`, `what ${r.id} needs can't be read`, e);
+    return undefined;
+  }
+}
+
+function unmet(t: Test): Test[] {
+  if (truth(t) !== false)
+    return [];
+  if ("all" in t)
+    return t.all.flatMap(unmet);
+  if ("any" in t && t.any.some((path) => "all" in path))
+    return t.any.map(unmet).reduce((least, path) => (path.length < least.length ? path : least));
+  return [t];
+}
+
+export function lacking(r: Row): Test[] {
+  const needs = needsOf(r);
+  return needs ? unmet(needs) : [];
+}
+
 function isDaytime(hours: number | null): boolean {
   return typeof hours === "number" && hours >= DAY_STARTS_AT && hours < NIGHT_STARTS_AT;
 }
@@ -250,7 +281,10 @@ export function blocked(r: Row): Block | null {
 export const catalogueLines = catalogue();
 
 catalogueLines.then((lines) => {
-  lines.forEach((line, i) => position.set(line.id, i));
+  lines.forEach((line, i) => {
+    position.set(line.id, i);
+    catalogueNeeds.set(line.id, line.needs);
+  });
   readStates();
   statesChanged.emit();
 }, (e: unknown) => warn("Progress's catalogue can't be read: its lines are never ticked", e));

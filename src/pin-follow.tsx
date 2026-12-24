@@ -152,7 +152,7 @@ function pinWarn(s: PinState, i: Info, n: number): string {
   if (s.warn !== undefined && n % PIN_RECHECK_FRAMES !== 0)
     return s.warn;
   const b = s.undoneWhenPinned && i.row && !isDone(i.row) ? blocked(i.row) : null;
-  s.warn = b && i.row ? blockLine(i.row.id, b) : "";
+  s.warn = b && i.row ? blockLine(i.row, b) : "";
   return s.warn;
 }
 

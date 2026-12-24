@@ -6,6 +6,7 @@ export type Spot = number[];
 export type Test =
   | { bool: string; d: number }
   | { min: string; d: number; n: number }
+  | { step: string; d: string; of: string[] }
   | { key: string }
   | { at: string }
   | { poe: number }

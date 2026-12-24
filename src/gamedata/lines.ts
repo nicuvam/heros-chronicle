@@ -52,6 +52,9 @@ function simple(text: string): Test {
       return { bool: flagOf(words, 1, text), d: numberOf(words[2], text) };
     case "min":
       return { min: flagOf(words, 1, text), d: numberOf(words[2], text), n: numberOf(words[3], text) };
+    case "enum":
+    case "oneof":
+      return { step: flagOf(words, 1, text), d: words[2], of: words.slice(3) };
     case "key":
     case "at":
     case "line":

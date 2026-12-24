@@ -1,14 +1,18 @@
 import { read } from "longshot/content";
 import { lang, langs } from "longshot/i18n";
-import { PAGES, ROWS, whenData, type Row } from "./data.ts";
+import { LINES, PAGES, ROWS, whenData, type Row, type Test } from "./data.ts";
 import { aloneInAFrame } from "./frames.ts";
 import type { Stock } from "./data.ts";
+import { inStepsOf } from "./gamedata/steps.ts";
 import { GAME, PRIZE_LOOKS } from "./gamedata/tables.ts";
 import { warnOnce, whenRefused } from "./log.ts";
+import { itemGot } from "./need-keys.ts";
+import { catalogueLines } from "./status.ts";
 
 type Reader = (actor: string, language: string) => Promise<string | null>;
-const READS_AT_ONCE = 16;
+const READS_AT_ONCE = 16, LINES_A_STEP = 40, GOT_IN_CATALOGUE = /^bool IsGet\.(\w+)/;
 const names = new Map<string, string>();
+const catalogueItems = new Set<string | undefined>();
 let readers = new Map<string, Reader>();
 let namesLanguage = "";
 let namesChanged = 0;
@@ -40,6 +44,17 @@ function wantItem(actor: string | undefined) {
     readers.set(actor, itemName);
 }
 
+function wantItemsOf(needs: Test | undefined) {
+  if (!needs)
+    return;
+  if ("any" in needs)
+    needs.any.forEach(wantItemsOf);
+  else if ("all" in needs)
+    needs.all.forEach(wantItemsOf);
+  else
+    wantItem(itemGot(needs));
+}
+
 function wantStock(stock: readonly Stock[] | undefined) {
   for (const s of stock ?? []) {
     wantItem(s.item);
@@ -53,6 +68,7 @@ function wantNamesOf(r: Row) {
   wantItem(r.instead?.item);
   wantStock(r.stock);
   wantStock(r.bottle?.stock);
+  wantItemsOf(LINES[r.id]?.needs);
   for (const prize of r.prizes ?? [])
     wantItem(PRIZE_LOOKS[prize]?.item);
   for (const kind in r.counts)
@@ -116,11 +132,17 @@ export function namesVersion(): number {
   return namesChanged;
 }
 
-whenData(() => aloneInAFrame(() => {
+const readNames = () => aloneInAFrame(() => {
   readers = new Map();
+  catalogueItems.forEach(wantItem);
   for (const r of ROWS)
     wantNamesOf(r);
   for (const page of Object.keys(PAGES))
     readers.set(`${AREA}${page}`, areaName);
   readAll(gameLanguage());
-}));
+});
+
+catalogueLines.then((lines) => inStepsOf(lines.length, (i) => {
+  for (const test of lines[i].needs.flat(2))
+    catalogueItems.add(GOT_IN_CATALOGUE.exec(test)?.[1]);
+}, LINES_A_STEP), () => {}).then(() => whenData(readNames));

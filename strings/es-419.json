@@ -172,6 +172,48 @@
     },
     "nightOnly": "Solo de noche",
     "stillNeeds": "Aún necesitas: {item}",
+    "either": "{one} o {other}",
+    "lacks": {
+      "IsGet": {
+        "Item_Bottle_Letter": "la carta de Ruto"
+      },
+      "IsPlantedMagicBean_SmallFarm": "una habichuela mágica plantada de niño",
+      "IsVisitLocation": {
+        "HyruleField": "salir a la Llanura de Hyrule"
+      },
+      "DungeonInfo": {
+        "BottomOfTheWell": {
+          "SmallKeyTotalNum": "Llave pequeña"
+        }
+      },
+      "PouchData": {
+        "BottleA": {
+          "StockNum": "una botella"
+        },
+        "Item_Token_Gold": {
+          "StockNum": "{n} símbolos de Skulltula dorada"
+        }
+      },
+      "Step_Get_Epona": {
+        "Complete": "Epona"
+      },
+      "Step_Get_StoneOfFire": {
+        "Complete": "Rubí Goron"
+      },
+      "Npc_Hylia_Soldier_003_GateOpen": "la puerta abierta al Sendero de la Montaña de la Muerte",
+      "Talon_AfterWakeUp": "despertar a Talon en el castillo de Hyrule",
+      "ForestTemple_DefeatMeg": "derrotar a Meg, la Poe",
+      "MiniGame_BombchuBowling_ClearSecondTime": "los dos primeros premios de la Bolera Bombchu",
+      "UnderTheGrave_DampeRace_HeartGeted": "la pieza de corazón de esta carrera",
+      "HaveReadHrlField_Note11": "leer de adulto el pensamiento de hada de este lugar",
+      "HaveReadHrlField_Note12_3": "leer el pensamiento de hada de esta gruta",
+      "HaveReadHrlField_Note12_Enemy": "matar de niño a la Skulltula de su pared",
+      "InsideGanonCastle_IsAllBarrierClear": "superar las seis pruebas",
+      "HavePlayedEvent": {
+        "Dm_Deku_BossOut": "completar el Gran Árbol Deku",
+        "Dm_WaterTemple_BossOut": "completar el Templo del Agua"
+      }
+    },
     "only": {
       "1": "Solo Link niño",
       "2": "Solo Link adulto"

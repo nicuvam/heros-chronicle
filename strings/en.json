@@ -166,6 +166,48 @@
     },
     "nightOnly": "Night only",
     "stillNeeds": "Still needs: {item}",
+    "either": "{one} or {other}",
+    "lacks": {
+      "IsGet": {
+        "Item_Bottle_Letter": "Ruto's Letter"
+      },
+      "IsPlantedMagicBean_SmallFarm": "a Magic Bean planted as a child",
+      "IsVisitLocation": {
+        "HyruleField": "a visit to Hyrule Field"
+      },
+      "DungeonInfo": {
+        "BottomOfTheWell": {
+          "SmallKeyTotalNum": "Small Key"
+        }
+      },
+      "PouchData": {
+        "BottleA": {
+          "StockNum": "a bottle"
+        },
+        "Item_Token_Gold": {
+          "StockNum": "{n} Gold Skulltula Tokens"
+        }
+      },
+      "Step_Get_Epona": {
+        "Complete": "Epona"
+      },
+      "Step_Get_StoneOfFire": {
+        "Complete": "Goron Ruby"
+      },
+      "Npc_Hylia_Soldier_003_GateOpen": "the open gate to Death Mountain Trail",
+      "Talon_AfterWakeUp": "Talon woken up at Hyrule Castle",
+      "ForestTemple_DefeatMeg": "Meg the Poe defeated",
+      "MiniGame_BombchuBowling_ClearSecondTime": "the first two Bombchu Bowling prizes",
+      "UnderTheGrave_DampeRace_HeartGeted": "the Piece of Heart from this race",
+      "HaveReadHrlField_Note11": "reading the Fairy Thought here as an adult",
+      "HaveReadHrlField_Note12_3": "reading the Fairy Thought in this grotto",
+      "HaveReadHrlField_Note12_Enemy": "killing the Skulltula on its wall as a child",
+      "InsideGanonCastle_IsAllBarrierClear": "all six trials cleared",
+      "HavePlayedEvent": {
+        "Dm_Deku_BossOut": "the Great Deku Tree completed",
+        "Dm_WaterTemple_BossOut": "the Water Temple completed"
+      }
+    },
     "only": {
       "1": "Young Link only",
       "2": "Adult Link only"
