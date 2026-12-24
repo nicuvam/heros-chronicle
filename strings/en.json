@@ -2785,6 +2785,7 @@
       "custom": "Custom"
     },
     "section": {
+      "filters": "Icon filters",
       "collectibles": "Collectibles",
       "treasure": "Treasure",
       "places": "Places",

@@ -2791,6 +2791,7 @@
       "custom": "Personalizado"
     },
     "section": {
+      "filters": "Filtros de iconos",
       "collectibles": "Coleccionables",
       "treasure": "Tesoros",
       "places": "Lugares",

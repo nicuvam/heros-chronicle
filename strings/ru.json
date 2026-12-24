@@ -2791,6 +2791,7 @@
       "custom": "Свой"
     },
     "section": {
+      "filters": "Фильтры значков",
       "collectibles": "Коллекционное",
       "treasure": "Сокровища",
       "places": "Места",

@@ -78,13 +78,15 @@ function OptionsPage({ sections, language }: { optionsVersion: number; sections:
   const off = !masterOn();
   return (
     <Column>
-      <Field label={label}>
-        <Choice focusKey="opt:preset" label={label} help={t("page.preset.h")}
-          options={[...PRESETS.map((p) => t(`page.preset.${p.id}`)), t("page.preset.custom")]}
-          value={preset < 0 ? PRESETS.length : preset} onChange={(i) => applyPreset(i)} disabled={off} />
-      </Field>
-      {row(HIDE_DONE, off, language)}
-      {row(THIS_AGE, off, language)}
+      <Section id="zelda-notes-filters" title={t("page.section.filters")}>
+        <Field label={label}>
+          <Choice focusKey="opt:preset" label={label} help={t("page.preset.h")}
+            options={[...PRESETS.map((p) => t(`page.preset.${p.id}`)), t("page.preset.custom")]}
+            value={preset < 0 ? PRESETS.length : preset} onChange={(i) => applyPreset(i)} disabled={off} />
+        </Field>
+        {row(HIDE_DONE, off, language)}
+        {row(THIS_AGE, off, language)}
+      </Section>
       {SECTIONS.slice(0, sections).map((s) => {
         const n = sectionOn(s.id);
         return (
@@ -110,7 +112,7 @@ const redraw = () => {
 
 export function mountSettingsPage() {
   aloneInAFrame(() => {
-    page = mount(pageNow(), { surface: "settings" });
+    page = mount(pageNow(), { surface: "settings", title: "" });
   });
   for (let i = 0; i < SECTIONS.length; i += SECTIONS_A_FRAME)
     aloneInAFrame(() => {
