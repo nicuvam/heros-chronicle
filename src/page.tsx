@@ -25,7 +25,7 @@ type RowProps<O, V> = { o: O; value: V; off: boolean; language: string };
 function ToggleRow({ o, value, off }: RowProps<ToggleOption, boolean>) {
   const label = t(`page.opt.${o.id}.l`), help = t(`page.opt.${o.id}.h`);
   return (
-    <Field label={label}>
+    <Field compact label={label}>
       <Checkbox labelled={false} focusKey={`opt:${o.id}`} label={label} help={help} value={value} disabled={off}
         onChange={(v) => setOpts({ [o.id]: v })} onReset={() => setOpts({ [o.id]: o.def })} />
     </Field>
