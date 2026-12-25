@@ -1,9 +1,9 @@
 #:schema https://longshot.magicbean.dev/schemas/mod.schema.json
 id = "nicuvam/zelda-notes-native"
 name = "Hero's Chronicle"
-version = "2.1.1"
+version = "2.1.2"
 license = "MIT"
-description = "Notes on the game's own map: Gold Skulltulas, hearts, chests, grottos and places by age and floor, ticked once done; the map's cursor says what an icon is; pins with Navi."
+description = "Hyrule keeps its secrets well: a Gold Skulltula behind a house, a piece of heart down a hole nobody mentions, a chest that waits until you're grown. Hero's Chronicle is the journal Link keeps along the way. It marks them on the game's own map as you travel, as a child and as an adult, floor by floor through the dungeons, and ticks each one off once it's yours. Point at a mark to read what waits there and what you still need for it. Pin the ones you're after, and Navi speaks up when you're close, while your pin list shows the way, however high or deep it lies. How much the map gives away is up to you."
 sourceCode = "https://github.com/nicuvam/heros-chronicle/tree/nightly"
 api = "0.1"
 runtime = "js"
