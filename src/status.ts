@@ -17,7 +17,7 @@ const placementsDone = new Map<string, boolean>();
 const resettingPlacements = new Set<string>();
 const checkedNow = new Set<string>();
 const position = new Map<string, number>();
-const catalogueNeeds = new Map<string, string[][][]>();
+let catalogued: Awaited<ReturnType<typeof catalogue>> = [];
 const statesChanged = signal();
 const DAY_STARTS_AT = 6, NIGHT_STARTS_AT = 18;
 let known: (State | null)[] = [];
@@ -239,7 +239,7 @@ function needsMet(r: Row): boolean | null {
 function needsOf(r: Row): Test | undefined {
   if (!r.catalogue)
     return LINES[r.id]?.needs;
-  const paths = catalogueNeeds.get(r.id) ?? [];
+  const paths = catalogued[position.get(r.id) ?? -1]?.needs ?? [];
   try {
     return parseNeeds(paths.map((path) => path.map((either) => either.join("/")).join(";")).join("|"));
   } catch (e) {
@@ -281,10 +281,8 @@ export function blocked(r: Row): Block | null {
 export const catalogueLines = catalogue();
 
 catalogueLines.then((lines) => {
-  lines.forEach((line, i) => {
-    position.set(line.id, i);
-    catalogueNeeds.set(line.id, line.needs);
-  });
+  catalogued = lines;
+  lines.forEach((line, i) => position.set(line.id, i));
   readStates();
   statesChanged.emit();
 }, (e: unknown) => warn("Progress's catalogue can't be read: its lines are never ticked", e));

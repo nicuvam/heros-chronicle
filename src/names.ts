@@ -10,7 +10,7 @@ import { itemGot } from "./need-keys.ts";
 import { catalogueLines } from "./status.ts";
 
 type Reader = (actor: string, language: string) => Promise<string | null>;
-const READS_AT_ONCE = 16, LINES_A_STEP = 40, GOT_IN_CATALOGUE = /^bool IsGet\.(\w+)/;
+const READS_AT_ONCE = 16, LINES_A_STEP = 8, GOT_IN_CATALOGUE = /^bool IsGet\.(\w+)/;
 const names = new Map<string, string>();
 const catalogueItems = new Set<string | undefined>();
 let readers = new Map<string, Reader>();

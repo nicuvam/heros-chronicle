@@ -774,7 +774,7 @@
    "age": 1
   },
   "chest.death_mountain_crater.dinolfos_grotto_chest": {
-   "age": 1
+   "age": 2
   },
   "chest.death_mountain_crater.upper_grotto_chest": {
    "age": 1
@@ -783,13 +783,13 @@
    "age": 1
   },
   "chest.desert_colossus.grotto_chest": {
-   "age": 1
+   "age": 2
   },
   "chest.desert_colossus.silver_gauntlets_chest": {
    "age": 1
   },
   "chest.desert_colossus.mirror_shield_chest": {
-   "age": 1
+   "age": 2
   },
   "chest.dodongo_cavern.hall_alcove_chest": {
    "age": 1
@@ -915,16 +915,16 @@
    "age": 3
   },
   "chest.gerudo_valley.octorok_grotto_chest": {
-   "age": 1
+   "age": 2
   },
   "chest.gerudo_valley.gerudo_valley_chest": {
    "age": 2
   },
   "chest.goron_city.goron_city_grotto_chest_2": {
-   "age": 1
+   "age": 2
   },
   "chest.goron_city.maze_left_chest": {
-   "age": 1
+   "age": 2
   },
   "chest.goron_city.maze_center_side_chest": {
    "age": 1
@@ -933,7 +933,7 @@
    "age": 1
   },
   "chest.goron_city.maze_right_chest": {
-   "age": 1
+   "age": 2
   },
   "chest.graveyard.shield_grave_chest": {
    "age": 1
@@ -1036,13 +1036,13 @@
    "age": 2
   },
   "chest.lon_lon_ranch.tower_chest": {
-   "age": 1
+   "age": 2
   },
   "chest.sacred_forest_meadow.wolfos_grotto_chest": {
    "age": 1
   },
   "chest.sacred_forest_meadow.song_of_time_grotto_chest": {
-   "age": 1
+   "age": 2
   },
   "chest.shadow_temple.spiked_walls_room_left_chest": {
    "age": 2
