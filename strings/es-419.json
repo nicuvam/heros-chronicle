@@ -308,8 +308,8 @@
           "r": "Son del espantapájaros, gancho"
         },
         "two_dodongo_room_upper_floor": {
-          "n": "Skulltula dorada - sala del puente",
-          "h": "En la sala junto al puente colgante.",
+          "n": "Skulltula dorada - dos dodongos",
+          "h": "Usa una bomba en la pared agrietada de la sala superior con dos dodongos.",
           "r": "Bombas"
         },
         "vines_above_the_staircase": {
@@ -331,13 +331,13 @@
         },
         "boulder_maze": {
           "n": "Skulltula dorada - laberinto de rocas",
-          "h": "En la esquina noreste del laberinto de rocas.",
+          "h": "Usa una bomba en la pared agrietada del extremo norte del laberinto de rocas.",
           "r": "Bombas"
         },
         "up_high_via_the_scarecrow": {
           "n": "Skulltula dorada - sala del cofre",
           "h": "En la pared de la sala del cofre.",
-          "r": "Gancho"
+          "r": "Son del espantapájaros, gancho"
         },
         "scarecrow_climb": {
           "n": "Skulltula dorada - sala del espantapájaros",
@@ -361,8 +361,8 @@
           "r": "Gancho"
         },
         "raised_island_courtyard": {
-          "n": "Skulltula dorada - jardín oeste",
-          "h": "En el balcón del jardín oeste.",
+          "n": "Skulltula dorada - jardín noreste",
+          "h": "Llama al espantapájaros para llegar al balcón del patio noreste.",
           "r": "Son del espantapájaros, gancho"
         },
         "first_room": {
@@ -385,9 +385,9 @@
           "r": "Supergancho"
         },
         "rock_wall_east_of_the_fortress": {
-          "n": "Skulltula dorada - puerta oeste",
-          "h": "En el hueco junto a la puerta del lado oeste de la fortaleza. Solo de noche.",
-          "r": "Pase gerudo"
+          "n": "Skulltula dorada - puerta este",
+          "h": "Junto a la puerta elevada del lado este de la fortaleza. Solo de noche.",
+          "r": "Gancho"
         }
       },
       "gerudo_valley": {
@@ -443,24 +443,24 @@
       },
       "hyrule_castle": {
         "song_of_storms_grotto": {
-          "n": "Skulltula dorada - árbol del patio",
-          "h": "Rueda contra el árbol del primer patio afuera del Castillo de Hyrule."
-        },
-        "in_a_tree": {
           "n": "Skulltula dorada - gruta de la tormenta",
           "h": "Toca la Canción de la tormenta cerca del castillo para abrir un hoyo y luego vuela la pared de adentro.",
           "r": "Canción de la tormenta, búmeran, bombas"
+        },
+        "in_a_tree": {
+          "n": "Skulltula dorada - árbol del patio",
+          "h": "Rueda contra el árbol del primer patio afuera del Castillo de Hyrule."
         }
       },
       "hyrule_field": {
         "bomb_grotto_between_the_trees": {
-          "n": "Skulltula dorada - gruta del lago",
-          "h": "Abre con una bomba el hoyo al oeste de la entrada del Lago Hylia.",
-          "r": "Bombas, gancho"
+          "n": "Skulltula dorada - gruta del bosque",
+          "h": "Abre con una bomba la entrada entre los árboles al suroeste del rancho Lon Lon.",
+          "r": "Bombas y bumerán de niño o gancho de adulto"
         },
         "southeast_marsh_grotto": {
           "n": "Skulltula dorada - gruta del humedal",
-          "h": "Abre con una bomba el hoyo del humedal del sureste y mira adentro.",
+          "h": "Abre con una bomba la entrada del pantano del sureste. De niño, lee el pensamiento de hada y elimina a la skulltula de la pared. Vuelve de adulto y rompe la caja.",
           "r": "Bombas"
         },
         "tree_southeast_of_lon_lon_ranch": {
@@ -561,13 +561,13 @@
           "r": "Gancho"
         },
         "bug_patch": {
-          "n": "Skulltula dorada - casa de los sabelotodo",
-          "h": "En el tronco detrás de la casa de los hermanos sabelotodo. Solo de noche."
-        },
-        "know_it_all_brothers_house": {
           "n": "Skulltula dorada - hoyo de la tienda",
           "h": "En el hoyo de suelo blando detrás de la tienda kokiri. Suelta insectos para sacarla.",
           "r": "Insectos en una botella"
+        },
+        "know_it_all_brothers_house": {
+          "n": "Skulltula dorada - casa de los sabelotodo",
+          "h": "Detrás de la casa de los hermanos sabelotodo, cerca de la salida a la llanura de Hyrule. Solo de noche."
         }
       },
       "lake_hylia": {
@@ -614,6 +614,11 @@
       },
       "lost_wood": {
         "bean_platform_near_the_theater": {
+          "n": "Skulltula dorada - saliente del escenario del bosque",
+          "h": "Planta una habichuela mágica junto al escenario del bosque de niño. Vuelve de adulto por la noche y sube a la planta para llegar al saliente.",
+          "r": "Habichuela mágica"
+        },
+        "bug_patch_near_the_theater": {
           "n": "Skulltula dorada - hoyo del claro",
           "h": "En el hoyo de insectos del claro de los matorrales deku.",
           "r": "Insectos en una botella"
@@ -659,8 +664,8 @@
           "r": "Supergancho"
         },
         "like_like_room": {
-          "n": "Skulltula dorada - sala de la guadaña",
-          "h": "En la pared del fondo de la sala de la guadaña invisible."
+          "n": "Skulltula dorada - dos cofres",
+          "h": "Derrota a los enemigos de la sala de la guadaña invisible. Cruza la puerta que se abre y mira entre los dos cofres."
         }
       },
       "spirit_temple": {
@@ -839,7 +844,7 @@
         "dampes_grave_visit": {
           "n": "Pieza de corazón - excavación de Dampé",
           "h": "De noche, págale a Dampé para que cave en el suelo blando del cementerio hasta que saque algo duro.",
-          "r": "10 rupias por excavación"
+          "r": "10 rupias por excavación, más si el suelo es duro"
         }
       },
       "hyrule_field": {
@@ -851,7 +856,7 @@
         "field_business_scrub": {
           "n": "Pieza de corazón - matorral mercader",
           "h": "Abre con una bomba el hoyo oculto justo afuera de la Ciudadela de Hyrule y cómprasela al matorral mercader. De adulto, él ya habrá vendido la pieza de corazón. Una nota de hada en el árbol da la contraseña, y con ella puedes comprar la pieza siendo Link niño.",
-          "r": "Bombas, 100 rupias con Link adulto, y después"
+          "r": "Lee la contraseña de adulto y vuelve de niño con bombas y 100 rupias"
         }
       },
       "kakariko_village": {
@@ -889,7 +894,7 @@
         "fishing_pond": {
           "n": "Pieza de corazón - estanque de pesca",
           "h": "Pesca un pez grande (de unos 55 cm o más) en el estanque y enséñaselo al dueño.",
-          "r": "20 rupias"
+          "r": "10 rupias"
         }
       },
       "lon_lon_ranch": {
@@ -900,14 +905,14 @@
       },
       "lost_wood": {
         "skull_kids_ocarina_game": {
-          "n": "Pieza de corazón - Skull Kid",
-          "h": "Párate en el tocón cerca de la entrada del Bosque Kokiri y tócale la Canción de Saria al Skull Kid.",
-          "r": "Ocarina de las Hadas, Canción de Saria"
-        },
-        "skull_kids_gift": {
           "n": "Pieza de corazón - juego de memoria",
           "h": "Gana tres rondas seguidas del juego de memoria de ocarina de los Skull Kids, cerca del árbol de la diana.",
           "r": "Ocarina de las hadas"
+        },
+        "skull_kids_gift": {
+          "n": "Pieza de corazón - Skull Kid",
+          "h": "Párate en el tocón cerca de la entrada del Bosque Kokiri y tócale la Canción de Saria al Skull Kid.",
+          "r": "Ocarina de las Hadas, Canción de Saria"
         }
       },
       "market": {
@@ -917,8 +922,8 @@
         },
         "bombchu_bowling": {
           "n": "Pieza de corazón - bolera bombuchu",
-          "h": "Uno de los premios de la bolera bombuchu.",
-          "r": "Bombuchus, 30 rupias por partida"
+          "h": "Gana la tercera ronda para conseguir la pieza de corazón. La bolera te da los bombuchus.",
+          "r": "10 rupias por partida"
         },
         "treasure_chest_game": {
           "n": "Pieza de corazón - tienda de cofres",
@@ -963,7 +968,7 @@
         "frogs_the_six_song_chorus": {
           "n": "Pieza de corazón - juego de ocarina de las ranas",
           "h": "Gana el juego de ocarina de las ranas después de hacer crecer a las cinco con tus canciones.",
-          "r": "Todas las canciones que hayas aprendido"
+          "r": "Las seis canciones de la fila superior del cancionero"
         }
       },
       "dodongo_cavern": {
@@ -1220,7 +1225,7 @@
       },
       "hyrule_castle": {
         "gift_of_improved_spin": {
-          "n": "Medidor de magia",
+          "n": "Ataque circular",
           "h": "Toca el Arrullo de Zelda en la fuente de la gran hada y habla con ella."
         }
       },
@@ -1285,7 +1290,7 @@
         },
         "trade_3_of_12_cojiro": {
           "n": "Cojiro",
-          "h": "Devuélvele el cuco de bolsillo ya despierto a la señora de los cucos."
+          "h": "Despierta a Talon con el cuco de bolsillo y entrégaselo a la señora de los cucos a cambio de Cojiro."
         },
         "trade_1_of_12_pocket_egg": {
           "n": "Huevo de Bolsillo",
@@ -1295,7 +1300,7 @@
       "death_mountain_trail": {
         "trade_12_of_12_biggoron_sword": {
           "n": "Espada de Biggoron",
-          "h": "Completa el intercambio de Biggoron para recibir la espada reparada."
+          "h": "Vuelve con Biggoron después de tres días y muéstrale el comprobante para recibir la espada."
         },
         "trade_11_of_12_biggoron_receipt": {
           "n": "Recibo de Biggoron",
@@ -1321,7 +1326,7 @@
       "lost_wood": {
         "trade_4_of_12_odd_mushroom": {
           "n": "Champiñón extraño",
-          "h": "Enséñale a Cojiro al hombre del Bosque Perdido."
+          "h": "Enséñale a Cojiro al hombre junto al tocón del Bosque Perdido. Lleva el champiñón a la anciana de Kakariko en cuatro minutos."
         },
         "trade_6_of_12_poachers_saw": {
           "n": "Sierra del furtivo",
@@ -1770,8 +1775,8 @@
           "n": "Cofre - rupia roja"
         },
         "iron_boots_chest": {
-          "n": "Serenata del agua",
-          "h": "Sheik te enseña esta canción de teletransporte en la Caverna de hielo, después de conseguir las botas de hierro."
+          "n": "Cofre - botas de hierro",
+          "h": "Abre el cofre para conseguir las botas de hierro. Después, Sheik te enseña la Serenata del agua."
         },
         "map_chest": {
           "n": "Cofre grande - mapa del calabozo"
@@ -2758,7 +2763,7 @@
       "kokiri_forest": {
         "cow_links_house": {
           "n": "Vaca - casa de Link",
-          "h": "El premio de Malon por conseguir a Epona. Toca la Canción de Epona para conseguir leche."
+          "h": "Tras conseguir a Epona, bate el récord de la pista de obstáculos de Malon para ganar la vaca. Toca la Canción de Epona para conseguir leche."
         }
       },
       "hyrule_field": {

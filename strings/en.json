@@ -302,8 +302,8 @@
           "r": "Scarecrow's Song, Hookshot"
         },
         "two_dodongo_room_upper_floor": {
-          "n": "Gold Skulltula - Bridge Room",
-          "h": "In the room beside the suspension bridge.",
+          "n": "Gold Skulltula - Two Dodongos",
+          "h": "Bomb the cracked wall in the upper room with two Dodongos.",
           "r": "Bombs"
         },
         "vines_above_the_staircase": {
@@ -325,13 +325,13 @@
         },
         "boulder_maze": {
           "n": "Gold Skulltula - Boulder Maze",
-          "h": "In the northeast corner of the boulder maze.",
+          "h": "Bomb the cracked wall at the north end of the boulder maze.",
           "r": "Bombs"
         },
         "up_high_via_the_scarecrow": {
           "n": "Gold Skulltula - Chest Room",
           "h": "On the wall of the treasure chest room.",
-          "r": "Hookshot"
+          "r": "Scarecrow's Song, Hookshot"
         },
         "scarecrow_climb": {
           "n": "Gold Skulltula - Scarecrow Room",
@@ -355,8 +355,8 @@
           "r": "Hookshot"
         },
         "raised_island_courtyard": {
-          "n": "Gold Skulltula - West Garden",
-          "h": "On the balcony of the west garden.",
+          "n": "Gold Skulltula - Northeast Garden",
+          "h": "Summon the scarecrow to reach the balcony in the northeast courtyard.",
           "r": "Scarecrow's Song, Hookshot"
         },
         "first_room": {
@@ -379,9 +379,9 @@
           "r": "Longshot"
         },
         "rock_wall_east_of_the_fortress": {
-          "n": "Gold Skulltula - West Door",
-          "h": "In the gap by the door on the west side of the fortress. Only at night.",
-          "r": "Gerudo Pass"
+          "n": "Gold Skulltula - East Door",
+          "h": "By the high doorway on the east side of the fortress. Only at night.",
+          "r": "Hookshot"
         }
       },
       "gerudo_valley": {
@@ -437,24 +437,24 @@
       },
       "hyrule_castle": {
         "song_of_storms_grotto": {
-          "n": "Gold Skulltula - Courtyard Tree",
-          "h": "Roll into the tree in the first courtyard outside Hyrule Castle."
-        },
-        "in_a_tree": {
           "n": "Gold Skulltula - Storm Grotto",
           "h": "Play the Song of Storms near the castle to open a hole, then bomb the wall inside.",
           "r": "Song of Storms, Boomerang, Bombs"
+        },
+        "in_a_tree": {
+          "n": "Gold Skulltula - Courtyard Tree",
+          "h": "Roll into the tree in the first courtyard outside Hyrule Castle."
         }
       },
       "hyrule_field": {
         "bomb_grotto_between_the_trees": {
-          "n": "Gold Skulltula - Lake Grotto",
-          "h": "Bomb open the hole west of the Lake Hylia entrance.",
-          "r": "Bombs, Hookshot"
+          "n": "Gold Skulltula - Woodland Grotto",
+          "h": "Bomb the entrance among the trees southwest of Lon Lon Ranch.",
+          "r": "Bombs, Boomerang as a child or Hookshot as an adult"
         },
         "southeast_marsh_grotto": {
           "n": "Gold Skulltula - Wetland Grotto",
-          "h": "Bomb open the hole in the southeast wetland and look inside.",
+          "h": "Bomb the entrance in the southeast marsh. As a child, read the Fairy Thought and kill the wall Skulltula. Return as an adult and break the crate.",
           "r": "Bombs"
         },
         "tree_southeast_of_lon_lon_ranch": {
@@ -555,13 +555,13 @@
           "r": "Hookshot"
         },
         "bug_patch": {
-          "n": "Gold Skulltula - Know-It-All House",
-          "h": "On the tree trunk behind the Know-It-All Brothers' house. Only at night."
-        },
-        "know_it_all_brothers_house": {
           "n": "Gold Skulltula - Shop Bug Hole",
           "h": "In the soft-soil bug hole behind the Kokiri Shop. Release bugs to draw it out.",
           "r": "Bugs in a bottle"
+        },
+        "know_it_all_brothers_house": {
+          "n": "Gold Skulltula - Know-It-All House",
+          "h": "Behind the Know-It-All Brothers' house, near the exit to Hyrule Field. Only at night."
         }
       },
       "lake_hylia": {
@@ -608,6 +608,11 @@
       },
       "lost_wood": {
         "bean_platform_near_the_theater": {
+          "n": "Gold Skulltula - Forest Stage Ledge",
+          "h": "Plant a Magic Bean by the Forest Stage as a child. Return at night as an adult and ride the plant to the ledge.",
+          "r": "Magic Bean"
+        },
+        "bug_patch_near_the_theater": {
           "n": "Gold Skulltula - Scrub Bug Hole",
           "h": "In the bug hole in the Deku Scrub clearing.",
           "r": "Bugs in a bottle"
@@ -653,8 +658,8 @@
           "r": "Longshot"
         },
         "like_like_room": {
-          "n": "Gold Skulltula - Scythe Room",
-          "h": "On the back wall of the invisible scythe room."
+          "n": "Gold Skulltula - Two Chests",
+          "h": "Defeat the enemies in the invisible scythe room. Go through the unlocked door and look between the two chests."
         }
       },
       "spirit_temple": {
@@ -833,7 +838,7 @@
         "dampes_grave_visit": {
           "n": "Piece of Heart - Dampé's Gravedigging",
           "h": "At night, pay Dampé to dig in the graveyard's soft soil until he turns up something hard.",
-          "r": "10 Rupees per dig"
+          "r": "10 Rupees per dig, extra for hard ground"
         }
       },
       "hyrule_field": {
@@ -845,7 +850,7 @@
         "field_business_scrub": {
           "n": "Piece of Heart - Business Scrub",
           "h": "Blow open the hidden hole just outside Castle Town and buy it from the Business Scrub. As an adult, he will have already sold the Piece of Heart. A Fairy Note on the tree gives the password, which can be used to buy the Piece of Heart as Young Link.",
-          "r": "Bombs, 100 Rupees Adult Link, then"
+          "r": "Read the password as an adult, then bring Bombs and 100 Rupees as a child"
         }
       },
       "kakariko_village": {
@@ -883,7 +888,7 @@
         "fishing_pond": {
           "n": "Piece of Heart - Fishing Pond",
           "h": "Catch a big fish (about 55 cm or more) in the Fishing Pond and show it to the owner.",
-          "r": "20 Rupees"
+          "r": "10 Rupees"
         }
       },
       "lon_lon_ranch": {
@@ -894,14 +899,14 @@
       },
       "lost_wood": {
         "skull_kids_ocarina_game": {
-          "n": "Piece of Heart - Skull Kid",
-          "h": "Stand on the stump near the Kokiri Forest entrance and play Saria's Song for the Skull Kid.",
-          "r": "Fairy Ocarina, Saria's Song"
-        },
-        "skull_kids_gift": {
           "n": "Piece of Heart - Memory Game",
           "h": "Beat the Skull Kids' ocarina memory game three rounds in a row, near the target tree.",
           "r": "Fairy Ocarina"
+        },
+        "skull_kids_gift": {
+          "n": "Piece of Heart - Skull Kid",
+          "h": "Stand on the stump near the Kokiri Forest entrance and play Saria's Song for the Skull Kid.",
+          "r": "Fairy Ocarina, Saria's Song"
         }
       },
       "market": {
@@ -911,8 +916,8 @@
         },
         "bombchu_bowling": {
           "n": "Piece of Heart - Bombchu Bowling",
-          "h": "One of the Bombchu Bowling Alley prizes.",
-          "r": "Bombchus, 30 Rupees per game"
+          "h": "Win the third round for the Piece of Heart. The alley supplies the Bombchus.",
+          "r": "10 Rupees per game"
         },
         "treasure_chest_game": {
           "n": "Piece of Heart - Treasure Chest Shop",
@@ -957,7 +962,7 @@
         "frogs_the_six_song_chorus": {
           "n": "Piece of Heart - Frogs Ocarina Game",
           "h": "Win the frogs' ocarina game after growing all five frogs with your songs.",
-          "r": "All the songs you've learned"
+          "r": "The six songs in the top row of the songbook"
         }
       },
       "dodongo_cavern": {
@@ -1214,7 +1219,7 @@
       },
       "hyrule_castle": {
         "gift_of_improved_spin": {
-          "n": "Magic Meter",
+          "n": "Spin Attack",
           "h": "Play Zelda's Lullaby at the Great Fairy's fountain and speak to her."
         }
       },
@@ -1279,7 +1284,7 @@
         },
         "trade_3_of_12_cojiro": {
           "n": "Cojiro",
-          "h": "Return the awakened Pocket Cucco to the Cucco Lady."
+          "h": "Wake Talon with the Pocket Cucco, then trade it to the Cucco Lady for Cojiro."
         },
         "trade_1_of_12_pocket_egg": {
           "n": "Pocket Egg",
@@ -1289,7 +1294,7 @@
       "death_mountain_trail": {
         "trade_12_of_12_biggoron_sword": {
           "n": "Biggoron's Sword",
-          "h": "Complete Biggoron's trading sequence to receive the repaired sword."
+          "h": "Return to Biggoron with the Claim Check after three days to collect your sword."
         },
         "trade_11_of_12_biggoron_receipt": {
           "n": "Claim Check",
@@ -1315,7 +1320,7 @@
       "lost_wood": {
         "trade_4_of_12_odd_mushroom": {
           "n": "Odd Mushroom",
-          "h": "Show Cojiro to the man in the Lost Woods."
+          "h": "Show Cojiro to the man by the stump in the Lost Woods. Take the mushroom to Granny in Kakariko within four minutes."
         },
         "trade_6_of_12_poachers_saw": {
           "n": "Poacher's Saw",
@@ -1332,7 +1337,7 @@
     "quest": {
       "kakariko_village": {
         "skulltula_house_20_tokens": {
-          "n": "Stone of Agony",
+          "n": "Echo Gem",
           "h": "Bring 20 Gold Skulltula Tokens to the family."
         },
         "skulltula_house_30_tokens": {
@@ -1764,8 +1769,8 @@
           "n": "Chest - Red Rupee"
         },
         "iron_boots_chest": {
-          "n": "Serenade of Water",
-          "h": "Learn this warp song from Sheik in the Ice Cavern after obtaining the Iron Boots."
+          "n": "Chest - Iron Boots",
+          "h": "Open the chest for the Iron Boots. Sheik teaches the Serenade of Water afterward."
         },
         "map_chest": {
           "n": "Large Chest - Dungeon Map"
@@ -2752,7 +2757,7 @@
       "kokiri_forest": {
         "cow_links_house": {
           "n": "Cow - Link's House",
-          "h": "Malon's reward for winning Epona. Play Epona's Song for milk."
+          "h": "After winning Epona, beat Malon's obstacle course record to earn the cow. Play Epona's Song for milk."
         }
       },
       "hyrule_field": {
