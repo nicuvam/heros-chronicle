@@ -1,9 +1,8 @@
-import { t } from "longshot/i18n";
 import { updateCursor, stopCursor } from "./cursor.tsx";
 import { mountDebugPage } from "./debug-page.tsx";
 import { everyFrameIn, everyFrameUntilError } from "./frames.ts";
 import { nameHudRoots } from "./hud-roots.ts";
-import { followMenuLanguage } from "./language.ts";
+import { followMenuLanguage, mapText } from "./language.ts";
 import { info } from "./log.ts";
 import { hideMapNavi, updateMapNavi } from "./map-navi.tsx";
 import { markersGuard, updateMarkers } from "./markers.ts";
@@ -13,7 +12,7 @@ import { hideReading, showReading } from "./reading.tsx";
 import { mountSettingsPage } from "./page.tsx";
 
 function readStringsWhileStarting() {
-  t("map.grotto");
+  mapText("map.grotto");
 }
 
 readStringsWhileStarting();

@@ -1,10 +1,11 @@
 import { read } from "longshot/content";
-import { lang, langs } from "longshot/i18n";
+import { langs } from "longshot/i18n";
 import { LINES, PAGES, ROWS, whenData, type Row, type Test } from "./data.ts";
 import { aloneInAFrame } from "./frames.ts";
 import type { Stock } from "./data.ts";
 import { inStepsOf } from "./gamedata/steps.ts";
 import { GAME, PRIZE_LOOKS } from "./gamedata/tables.ts";
+import { mapLanguage } from "./language.ts";
 import { warnOnce, whenRefused } from "./log.ts";
 import { itemGot } from "./need-keys.ts";
 import { catalogueLines } from "./status.ts";
@@ -22,7 +23,7 @@ let readsStarted = 0;
 const ownLanguages = langs();
 
 function gameLanguage() {
-  const now = lang();
+  const now = mapLanguage();
   return [now, now.split("-")[0]].find((code) => ownLanguages.includes(code)) ?? "en";
 }
 

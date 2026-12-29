@@ -1,6 +1,6 @@
-import { t } from "longshot/i18n";
 import { action } from "longshot/input";
 import { changed, get, set } from "longshot/settings";
+import { mapText } from "./language.ts";
 import { debug } from "./log.ts";
 import { notice } from "./notice.tsx";
 import { signal } from "./signal.ts";
@@ -18,7 +18,7 @@ export function onMaster(listener: () => void) {
 }
 
 function announce(key: string) {
-  const call = t(`${key}.t`), line = t(`${key}.l`);
+  const call = mapText(`${key}.t`), line = mapText(`${key}.l`);
   debug(`${call} ${line}`);
   notice(call, line, { pic: MAP_PICTURE });
 }

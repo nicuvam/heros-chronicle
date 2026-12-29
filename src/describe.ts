@@ -1,8 +1,9 @@
-import { text as catalogueText } from "longshot/progress";
+import { text as progressText } from "longshot/progress";
 import { areaLine } from "./areas.ts";
 import { hasDone, isCollectible, row as rowOf, type Row } from "./data.ts";
 import type { Stock, Version, Ware } from "./data.ts";
 import { GAME, PLACE_ICONS, PRIZE_LOOKS } from "./gamedata/tables.ts";
+import { chineseGame } from "./language.ts";
 import { gameName } from "./names.ts";
 import { lackingWords } from "./needs.ts";
 import { isOn } from "./options.ts";
@@ -61,6 +62,10 @@ function saleWords(ware: Ware): string {
   const words = why ? textOrEmpty(`map.${why}`) : price === undefined ? ""
     : textOrEmpty("map.price", { n: `${price}` });
   return words && ` — ${words}`;
+}
+
+function catalogueText(key: string) {
+  return chineseGame ? progressText(key, { language: "zh-Hans" }) : progressText(key);
 }
 
 function prizeName(id: string): string {

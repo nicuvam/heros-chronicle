@@ -1,11 +1,11 @@
-import { lang, t } from "longshot/i18n";
 import english from "../strings/en.json" with { type: "json" };
+import { mapLanguage, mapText } from "./language.ts";
 import { namesVersion } from "./names.ts";
 
-let language = lang(), namesSeen = namesVersion(), version = 0;
+let language = mapLanguage(), namesSeen = namesVersion(), version = 0;
 
 export function textOrEmpty(key: string, vars?: Record<string, string>): string {
-  const v = t(key, vars);
+  const v = mapText(key, vars);
   return v === key ? "" : v;
 }
 
@@ -31,7 +31,7 @@ export function needsLine(id: string): string {
 }
 
 export function textsVersion(): number {
-  const languageNow = lang(), namesNow = namesVersion();
+  const languageNow = mapLanguage(), namesNow = namesVersion();
   if (languageNow !== language || namesNow !== namesSeen) {
     language = languageNow;
     namesSeen = namesNow;

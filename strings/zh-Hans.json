@@ -1,0 +1,3254 @@
+{
+  "hud": {
+    "panel": "暂停地图信息栏",
+    "pins": "游戏内标记列表",
+    "notice": "弹出提示",
+    "reading": "正在读取地图数据"
+  },
+  "icons": {
+    "on": {
+      "t": "地图苏醒了！",
+      "l": "海拉鲁的秘密重新显现在地图上"
+    },
+    "off": {
+      "t": "已恢复原版地图",
+      "l": "仅显示游戏自带的信息"
+    }
+  },
+  "map": {
+    "skull": "黄金骷髅蜘蛛",
+    "heart": "心之碎片",
+    "chest": "宝箱",
+    "notCollected": "尚未收集",
+    "closed": "尚未开启",
+    "opened": "已开启",
+    "found": "已发现",
+    "notFound": "尚未发现",
+    "contains": "内含：{item}",
+    "unknown": "内容未知",
+    "place": "地点",
+    "places": {
+      "0": "迷宫房间",
+      "1": "幸福面具店",
+      "3": "格鲁德训练场",
+      "4": "炸弹鼠商店",
+      "5": "丹培赛跑",
+      "6": "青蛙",
+      "7": "骑射",
+      "8": "找鸡游戏",
+      "9": "赛马",
+      "11": "大妖精之泉",
+      "13": "科奇力商店",
+      "14": "鼓隆商店",
+      "15": "卓拉商店",
+      "16": "药店",
+      "17": "药店",
+      "18": "杂货店",
+      "19": "杂货店",
+      "20": "射击场",
+      "21": "射击场",
+      "22": "炸弹鼠保龄球",
+      "23": "开宝箱游戏",
+      "24": "骷髅蜘蛛之家",
+      "26": "丹培的挖坟之旅",
+      "27": "潜水游戏",
+      "28": "钓鱼池",
+      "29": "婆婆的药店",
+      "30": "幽灵收购人",
+      "31": "骷髅小子",
+      "32": "马拉松选手",
+      "33": "德库灌木舞台",
+      "34": "魔法豆商人",
+      "35": "木匠",
+      "36": "木匠",
+      "37": "木匠",
+      "38": "木匠"
+    },
+    "grotto": "地下洞穴",
+    "nothingInside": "洞内未发现可收集物品",
+    "allDone": "已全部完成",
+    "doneOf": "已完成 {done}/{all}",
+    "areaTotal": {
+      "skull": "{area}：黄金骷髅蜘蛛 {found}/{total}",
+      "heart": "{area}：心之碎片 {found}/{total}"
+    },
+    "kinds": {
+      "cow": "奶牛",
+      "gossip": "传闻石",
+      "spirit": "妖精之灵",
+      "fairies": "妖精",
+      "fountain": "妖精之泉",
+      "stage": "德库灌木舞台（向它们展示面具）",
+      "bugs": "草丛里的虫子",
+      "fish": "鱼"
+    },
+    "where": {
+      "kokiriBridge": "通往海拉鲁平原的桥边角落"
+    },
+    "thing": {
+      "scrub": "德库商人",
+      "cow": "奶牛",
+      "gossip": "传闻石",
+      "bean": "魔法豆种植点",
+      "poe": "大幽灵",
+      "song": "歌曲",
+      "warp": "传送台",
+      "container": "心之容器",
+      "thought": "妖精的心声",
+      "silver": "银卢比",
+      "gift": "礼物"
+    },
+    "thingState": {
+      "bean": {
+        "0": "尚未种植",
+        "1": "已种植"
+      },
+      "poe": {
+        "0": "尚未击败",
+        "1": "已击败"
+      },
+      "song": {
+        "0": "尚未学会",
+        "1": "已学会"
+      },
+      "warp": {
+        "0": "尚未学会对应歌曲",
+        "1": "可用：演奏对应歌曲"
+      },
+      "container": {
+        "0": "尚未领取",
+        "1": "已领取"
+      },
+      "thought": {
+        "0": "尚未阅读",
+        "1": "已阅读"
+      },
+      "gift": {
+        "0": "尚未全部领取",
+        "1": "已全部领取"
+      }
+    },
+    "items": {
+      "Epona": "伊波娜"
+    },
+    "grave": "坟墓",
+    "masks": {
+      "skullMask": "骷髅面具",
+      "truthMask": "真实面具"
+    },
+    "shopClosed": "尚未开放",
+    "soldOut": "已售罄",
+    "comingSoon": "即将上架",
+    "onLoan": "已借出",
+    "price": "{n} 卢比",
+    "needs": "需要：{item}",
+    "age": {
+      "1": "幼年林克",
+      "2": "成年林克",
+      "3": "幼年或成年林克"
+    },
+    "pin": "添加标记",
+    "unpin": "取消标记",
+    "metres": "{n} 米",
+    "notice": {
+      "near": {
+        "t": "嘿！听我说！",
+        "l": "{name}就在附近"
+      },
+      "reached": {
+        "t": "到达了！",
+        "l": "{name}"
+      },
+      "done": {
+        "t": "干得好！",
+        "l": "{name}"
+      }
+    },
+    "nightOnly": "仅限夜间",
+    "stillNeeds": "还需要：{item}",
+    "either": "{one}或{other}",
+    "lacks": {
+      "IsGet": {
+        "Item_Bottle_Letter": "露朵的信"
+      },
+      "IsPlantedMagicBean_SmallFarm": "幼年时种下魔法豆",
+      "IsVisitLocation": {
+        "HyruleField": "去过海拉鲁平原"
+      },
+      "DungeonInfo": {
+        "BottomOfTheWell": {
+          "SmallKeyTotalNum": "小钥匙"
+        }
+      },
+      "PouchData": {
+        "BottleA": {
+          "StockNum": "空瓶"
+        },
+        "Item_Token_Gold": {
+          "StockNum": "{n} 枚黄金骷髅蜘蛛徽章"
+        }
+      },
+      "Step_Get_Epona": {
+        "Complete": "伊波娜"
+      },
+      "Step_Get_StoneOfFire": {
+        "Complete": "鼓隆红宝石"
+      },
+      "Npc_Hylia_Soldier_003_GateOpen": "打开通往死亡之山登山道的大门",
+      "Talon_AfterWakeUp": "在海拉鲁城堡叫醒塔隆",
+      "ForestTemple_DefeatMeg": "击败幽灵梅格",
+      "MiniGame_BombchuBowling_ClearSecondTime": "获得炸弹鼠保龄球的前两项奖品",
+      "UnderTheGrave_DampeRace_HeartGeted": "获得这场比赛的心之碎片",
+      "HaveReadHrlField_Note11": "成年后在此阅读妖精的心声",
+      "HaveReadHrlField_Note12_3": "阅读此洞穴中的妖精心声",
+      "HaveReadHrlField_Note12_Enemy": "幼年时消灭墙上的骷髅蜘蛛",
+      "InsideGanonCastle_IsAllBarrierClear": "通过全部六项试炼",
+      "HavePlayedEvent": {
+        "Dm_Deku_BossOut": "通关德库树内部",
+        "Dm_WaterTemple_BossOut": "通关水之神殿"
+      }
+    },
+    "only": {
+      "1": "仅限幼年林克",
+      "2": "仅限成年林克"
+    },
+    "orFewest": "或林克持有量最少的物品",
+    "chestFewest": "按持有量最少的一项补给：炸弹、德库果、魔力、箭或德库种子",
+    "instead": "若已持有{has}：{item}",
+    "reading": "正在读取游戏地图数据… {done}%"
+  },
+  "notes": {
+    "skulltula": {
+      "bottom_of_the_well": {
+        "west_inner_room": {
+          "n": "黄金骷髅蜘蛛 · 上锁的房间",
+          "h": "第一间上锁房间左后方的墙上。",
+          "r": "小钥匙"
+        },
+        "east_inner_room": {
+          "n": "黄金骷髅蜘蛛 · 隐藏通道",
+          "h": "第二间上锁房间的隐藏通道里。",
+          "r": "真实之眼、德库树枝"
+        },
+        "like_like_cage": {
+          "n": "黄金骷髅蜘蛛 · 莱克莱克房间",
+          "h": "莱克莱克房间的东墙上。",
+          "r": "真实之眼"
+        }
+      },
+      "death_mountain_crater": {
+        "bug_patch": {
+          "n": "黄金骷髅蜘蛛 · 虫洞",
+          "h": "传送台旁的虫洞里。",
+          "r": "瓶装虫子、火焰波莱罗舞曲"
+        },
+        "in_a_crate": {
+          "n": "黄金骷髅蜘蛛 · 入口木箱",
+          "h": "打碎火山口入口通道深处的木箱。"
+        }
+      },
+      "death_mountain_trail": {
+        "near_kakariko": {
+          "n": "黄金骷髅蜘蛛 · 裂缝墙",
+          "h": "炸开卡卡利科村与多东哥洞窟之间山路上的裂缝墙。",
+          "r": "炸弹"
+        },
+        "boulder_above_dodongo_cavern": {
+          "n": "黄金骷髅蜘蛛 · 鼓隆城外",
+          "h": "砸碎鼓隆城外悬崖边的岩石。",
+          "r": "百万吨大锤"
+        },
+        "falling_rocks_path": {
+          "n": "黄金骷髅蜘蛛 · 山顶",
+          "h": "砸碎山路尽头大鼓隆旁的岩石。",
+          "r": "百万吨大锤"
+        },
+        "bug_patch": {
+          "n": "黄金骷髅蜘蛛 · 多东哥洞窟外的虫洞",
+          "h": "用炸弹花炸开洞口外的巨石，查看虫洞。",
+          "r": "瓶装虫子"
+        }
+      },
+      "desert_colossus": {
+        "wall_near_the_temple_entrance_under_the_birds": {
+          "n": "黄金骷髅蜘蛛 · 岩壁",
+          "h": "魂之神殿北面的岩壁上，仅限夜间。"
+        },
+        "rock_reached_by_the_magic_bean": {
+          "n": "黄金骷髅蜘蛛 · 乘魔法豆花",
+          "h": "夜间乘魔法豆花前往第二块岩石。",
+          "r": "魔法豆"
+        },
+        "bug_patch": {
+          "n": "黄金骷髅蜘蛛 · 虫洞",
+          "h": "魂之神殿入口左侧的虫洞里。",
+          "r": "瓶装虫子、魂之安魂曲"
+        }
+      },
+      "dodongo_cavern": {
+        "back_room": {
+          "n": "黄金骷髅蜘蛛 · 推箱房间",
+          "h": "推箱房间旁的小室里。",
+          "r": "炸弹"
+        },
+        "side_room_near_the_lower_lizalfos": {
+          "n": "黄金骷髅蜘蛛 · 侧室",
+          "h": "裂缝墙后方的侧室里。",
+          "r": "炸弹"
+        },
+        "scarecrow": {
+          "n": "黄金骷髅蜘蛛 · 稻草人平台",
+          "h": "小多东哥走廊上方的平台上。",
+          "r": "稻草人之歌、钩爪"
+        },
+        "two_dodongo_room_upper_floor": {
+          "n": "黄金骷髅蜘蛛 · 两只多东哥",
+          "h": "在上层有两只多东哥的房间里炸开裂墙。",
+          "r": "炸弹"
+        },
+        "vines_above_the_staircase": {
+          "n": "黄金骷髅蜘蛛 · 楼梯房间",
+          "h": "炸弹花楼梯所在房间的墙上。",
+          "r": "妖精弹弓"
+        }
+      },
+      "fire_temple": {
+        "boss_key_loop": {
+          "n": "黄金骷髅蜘蛛 · 需锤碎的岩石",
+          "h": "第二间飞地砖房间的岩石后。",
+          "r": "百万吨大锤"
+        },
+        "song_of_time_room": {
+          "n": "黄金骷髅蜘蛛 · 地砖房间",
+          "h": "第一间飞地砖房间的后墙上。",
+          "r": "时之歌"
+        },
+        "boulder_maze": {
+          "n": "黄金骷髅蜘蛛 · 滚石迷宫",
+          "h": "炸开滚石迷宫北端的裂墙。",
+          "r": "炸弹"
+        },
+        "up_high_via_the_scarecrow": {
+          "n": "黄金骷髅蜘蛛 · 宝箱房间",
+          "h": "宝箱房间的墙上。",
+          "r": "稻草人之歌、钩爪"
+        },
+        "scarecrow_climb": {
+          "n": "黄金骷髅蜘蛛 · 稻草人房间",
+          "h": "稻草人房间高处的墙上。",
+          "r": "稻草人之歌、钩爪"
+        }
+      },
+      "forest_temple": {
+        "basement": {
+          "n": "黄金骷髅蜘蛛 · 扭曲大厅",
+          "h": "首领房间外的扭曲房间里。"
+        },
+        "ground_level_island_courtyard": {
+          "n": "黄金骷髅蜘蛛 · 庭院平台",
+          "h": "庭院上方的平台上。",
+          "r": "钩爪"
+        },
+        "hall": {
+          "n": "黄金骷髅蜘蛛 · 主厅",
+          "h": "主厅北侧的楼梯旁。",
+          "r": "钩爪"
+        },
+        "raised_island_courtyard": {
+          "n": "黄金骷髅蜘蛛 · 东北庭院",
+          "h": "召唤稻草人，前往东北庭院的阳台。",
+          "r": "稻草人之歌、钩爪"
+        },
+        "first_room": {
+          "n": "黄金骷髅蜘蛛 · 入口",
+          "h": "入口处缠满藤蔓的树顶。",
+          "r": "钩爪"
+        }
+      },
+      "ganon_castle": {
+        "in_front_of_ganondorfs_castle": {
+          "n": "黄金骷髅蜘蛛 · 大门",
+          "h": "盖侬城堡外破损的大门旁。",
+          "r": "钩爪"
+        }
+      },
+      "gerudo_fortress": {
+        "shooting_gallery": {
+          "n": "黄金骷髅蜘蛛 · 骑射场",
+          "h": "骑射场最远的靶子旁，仅限夜间。",
+          "r": "长钩爪"
+        },
+        "rock_wall_east_of_the_fortress": {
+          "n": "黄金骷髅蜘蛛 · 东门",
+          "h": "在要塞东侧高处的门旁，仅限夜间。",
+          "r": "钩爪"
+        }
+      },
+      "gerudo_valley": {
+        "behind_the_tent": {
+          "n": "黄金骷髅蜘蛛 · 木匠帐篷",
+          "h": "木匠帐篷后的墙上，仅限夜间。"
+        },
+        "great_stone_arch": {
+          "n": "黄金骷髅蜘蛛 · 木匠营地拱门",
+          "h": "木匠营地的拱门柱上，仅限夜间。",
+          "r": "钩爪"
+        },
+        "bug_patch_under_the_bridge": {
+          "n": "黄金骷髅蜘蛛 · 虫洞",
+          "h": "格鲁德守卫附近的虫洞里。",
+          "r": "瓶装虫子"
+        },
+        "small_bridge": {
+          "n": "黄金骷髅蜘蛛 · 桥下",
+          "h": "峡谷入口木板桥下，仅限夜间。",
+          "r": "回旋镖"
+        }
+      },
+      "goron_city": {
+        "central_platform": {
+          "n": "黄金骷髅蜘蛛 · 中央吊饰",
+          "h": "城中央悬挂的装饰物上。",
+          "r": "钩爪"
+        },
+        "boulder_maze": {
+          "n": "黄金骷髅蜘蛛 · 木箱",
+          "h": "穿过岩石迷宫，在顶层的木箱中。",
+          "r": "炸弹"
+        }
+      },
+      "graveyard": {
+        "wall_behind_dampes_hut": {
+          "n": "黄金骷髅蜘蛛 · 丹培小屋后",
+          "h": "丹培小屋后的围墙上，仅限夜间。",
+          "r": "回旋镖"
+        },
+        "bug_patch": {
+          "n": "黄金骷髅蜘蛛 · 虫洞",
+          "h": "墓地树旁的虫洞里。",
+          "r": "瓶装虫子"
+        }
+      },
+      "hounted_wasteland": {
+        "small_building_in_the_desert": {
+          "n": "黄金骷髅蜘蛛 · 神殿",
+          "h": "沙漠废弃神殿的下层房间里。"
+        }
+      },
+      "hyrule_castle": {
+        "song_of_storms_grotto": {
+          "n": "黄金骷髅蜘蛛 · 风暴洞穴",
+          "h": "在城堡附近演奏风暴之歌打开洞口，再炸开洞内的墙。",
+          "r": "风暴之歌、回旋镖、炸弹"
+        },
+        "in_a_tree": {
+          "n": "黄金骷髅蜘蛛 · 庭院大树",
+          "h": "翻滚撞击海拉鲁城堡外第一处庭院的树。"
+        }
+      },
+      "hyrule_field": {
+        "bomb_grotto_between_the_trees": {
+          "n": "黄金骷髅蜘蛛 · 树林洞穴",
+          "h": "炸开荣蓉牧场西南方树林中的入口。",
+          "r": "炸弹，幼年用回旋镖，成年用钩爪"
+        },
+        "southeast_marsh_grotto": {
+          "n": "黄金骷髅蜘蛛 · 湿地洞穴",
+          "h": "炸开东南湿地的洞口。幼年时阅读妖精的心声，消灭墙上的骷髅蜘蛛。成年后回来打碎木箱。",
+          "r": "炸弹"
+        },
+        "tree_southeast_of_lon_lon_ranch": {
+          "n": "黄金骷髅蜘蛛 · 孤树",
+          "h": "科奇力森林入口西侧的孤树上。"
+        }
+      },
+      "ice_cavern": {
+        "spinning_scythe_room": {
+          "n": "黄金骷髅蜘蛛 · 旋刃房间",
+          "h": "旋刃房间门左边的墙上。",
+          "r": "钩爪"
+        },
+        "compass_room": {
+          "n": "黄金骷髅蜘蛛 · 罗盘房间",
+          "h": "罗盘房间里的冰柱上。",
+          "r": "钩爪"
+        },
+        "pushable_block_room": {
+          "n": "黄金骷髅蜘蛛 · 推箱房间",
+          "h": "西侧推箱房间上方的墙上。",
+          "r": "钩爪"
+        }
+      },
+      "inside_jabu_jabu_belly": {
+        "water_switch_room": {
+          "n": "黄金骷髅蜘蛛 · 地图房间",
+          "h": "地图宝箱对面的藤蔓上。"
+        },
+        "hall_basement_upper": {
+          "n": "黄金骷髅蜘蛛 · 章鱼走廊",
+          "h": "通往大章鱼的走廊里。"
+        },
+        "hall_basement_lower": {
+          "n": "黄金骷髅蜘蛛 · 主室",
+          "h": "主室的北墙上。",
+          "r": "回旋镖"
+        },
+        "near_the_boss": {
+          "n": "黄金骷髅蜘蛛 · 首领房门",
+          "h": "首领房间外的柱子上。",
+          "r": "回旋镖或妖精弹弓"
+        }
+      },
+      "inside_the_deku_tree": {
+        "basement_grate": {
+          "n": "黄金骷髅蜘蛛 · 地下层栅栏",
+          "h": "开关左侧的栅栏后。",
+          "r": "妖精弹弓"
+        },
+        "vines_behind_the_web_gohma_larva_room": {
+          "n": "黄金骷髅蜘蛛 · 幼虫房间",
+          "h": "哥马幼虫房间旁侧室的藤蔓上。",
+          "r": "德库树枝、妖精弹弓"
+        },
+        "basement_vines": {
+          "n": "黄金骷髅蜘蛛 · 地下层藤蔓",
+          "h": "穿过蛛网落下后，查看长满藤蔓的墙。",
+          "r": "妖精弹弓"
+        },
+        "compass_room": {
+          "n": "黄金骷髅蜘蛛 · 罗盘房间",
+          "h": "罗盘房间的墙上。"
+        }
+      },
+      "kakariko_village": {
+        "above_impas_house": {
+          "n": "黄金骷髅蜘蛛 · 英帕家屋顶",
+          "h": "英帕家屋顶旁的墙上。",
+          "r": "钩爪"
+        },
+        "house_under_construction": {
+          "n": "黄金骷髅蜘蛛 · 工地",
+          "h": "鸡圈旁的工地墙上，仅限夜间。"
+        },
+        "skulltula_house": {
+          "n": "黄金骷髅蜘蛛 · 骷髅蜘蛛之家门口",
+          "h": "骷髅蜘蛛之家门左侧的墙上，仅限夜间。"
+        },
+        "in_a_tree": {
+          "n": "黄金骷髅蜘蛛 · 村中大树",
+          "h": "村中央工头儿子附近的树上，仅限夜间。"
+        },
+        "house_wall_near_the_death_mountain_gate": {
+          "n": "黄金骷髅蜘蛛 · 死亡之山大门",
+          "h": "死亡之山大门旁的屋后，仅限夜间。"
+        },
+        "watchtower": {
+          "n": "黄金骷髅蜘蛛 · 瞭望塔",
+          "h": "瞭望塔侧面，仅限夜间。",
+          "r": "妖精弹弓"
+        }
+      },
+      "kokiri_forest": {
+        "twins_house": {
+          "n": "黄金骷髅蜘蛛 · 双胞胎之家",
+          "h": "双胞胎之家后墙上，仅限夜间。",
+          "r": "钩爪"
+        },
+        "bug_patch": {
+          "n": "黄金骷髅蜘蛛 · 商店后的虫洞",
+          "h": "在科奇力商店后方的松软土壤处放出虫子，引出蜘蛛。",
+          "r": "瓶装虫子"
+        },
+        "know_it_all_brothers_house": {
+          "n": "黄金骷髅蜘蛛 · 万事通之家",
+          "h": "在通往海拉鲁平原的出口附近，万事通兄弟家后方。仅限夜间。"
+        }
+      },
+      "lake_hylia": {
+        "crate_at_the_bottom_of_the_lab_pool": {
+          "n": "黄金骷髅蜘蛛 · 研究所水池",
+          "h": "研究所潜水池底的木箱里。",
+          "r": "铁靴、卓拉服、钩爪"
+        },
+        "pipe_on_the_southwest_islet_of_the_lake": {
+          "n": "黄金骷髅蜘蛛 · 隐藏洞窟",
+          "h": "穿过跳蛛守卫的洞口，进入隐藏洞窟。"
+        },
+        "tree_on_lake_hylias_central_island": {
+          "n": "黄金骷髅蜘蛛 · 岛上大树",
+          "h": "中央岛屿的树顶，仅限夜间。",
+          "r": "长钩爪"
+        },
+        "lab_bug_patch_lake_hylia": {
+          "n": "黄金骷髅蜘蛛 · 研究所虫洞",
+          "h": "湖畔研究所门旁的虫洞里。",
+          "r": "瓶装虫子"
+        },
+        "lab_back_wall_lake_hylia": {
+          "n": "黄金骷髅蜘蛛 · 研究所后墙",
+          "h": "研究所桥边的后墙上，仅限夜间。",
+          "r": "回旋镖"
+        }
+      },
+      "lon_lon_ranch": {
+        "tree_next_to_the_super_cuccos_building_lon_lon": {
+          "n": "黄金骷髅蜘蛛 · 大树",
+          "h": "玛隆家后的树上。"
+        },
+        "southwest_ruins_lon_lon": {
+          "n": "黄金骷髅蜘蛛 · 高塔",
+          "h": "残破高塔的藤蔓上，仅限夜间。",
+          "r": "回旋镖"
+        },
+        "talons_house_window_lon_lon": {
+          "n": "黄金骷髅蜘蛛 · 窗户",
+          "h": "玛隆家正面的窗户上，仅限夜间。",
+          "r": "妖精弹弓或回旋镖"
+        }
+      },
+      "lost_wood": {
+        "bean_platform_near_the_theater": {
+          "n": "黄金骷髅蜘蛛 · 森林舞台上方",
+          "h": "幼年时在森林舞台旁种下魔法豆，成年后夜间回来，乘魔法豆花到达高台。",
+          "r": "魔法豆"
+        },
+        "bug_patch_near_the_theater": {
+          "n": "黄金骷髅蜘蛛 · 德库灌木旁的虫洞",
+          "h": "德库灌木空地的虫洞里。",
+          "r": "瓶装虫子"
+        },
+        "bug_patch_near_the_bridge": {
+          "n": "黄金骷髅蜘蛛 · 虫洞",
+          "h": "迷失森林松软土壤的虫洞里。",
+          "r": "瓶装虫子"
+        }
+      },
+      "market": {
+        "guard_house": {
+          "n": "黄金骷髅蜘蛛 · 仓库",
+          "h": "打碎城下町仓库里的木箱。"
+        }
+      },
+      "sacred_forest_meadow": {
+        "wall_above_the_maze": {
+          "n": "黄金骷髅蜘蛛 · 迷宫围墙",
+          "h": "莫力布林迷宫上方的墙上。",
+          "r": "钩爪"
+        }
+      },
+      "shadow_temple": {
+        "three_giant_pots": {
+          "n": "黄金骷髅蜘蛛 · 骷髅壶房间",
+          "h": "有旋转骷髅壶的房间里。",
+          "r": "炸弹"
+        },
+        "near_the_ship": {
+          "n": "黄金骷髅蜘蛛 · 码头",
+          "h": "码头上稻草人的左边。",
+          "r": "稻草人之歌、长钩爪"
+        },
+        "fan_corridor": {
+          "n": "黄金骷髅蜘蛛 · 风扇房间",
+          "h": "风扇房间里无底深坑的坑壁上。",
+          "r": "悬浮靴、铁靴、长钩爪"
+        },
+        "falling_spikes_room": {
+          "n": "黄金骷髅蜘蛛 · 尖刺压板房间",
+          "h": "尖刺压板房间的东北角。",
+          "r": "长钩爪"
+        },
+        "like_like_room": {
+          "n": "黄金骷髅蜘蛛 · 两个宝箱",
+          "h": "消灭隐形镰刀房间里的敌人，穿过解锁的门，查看两个宝箱之间的墙壁。"
+        }
+      },
+      "spirit_temple": {
+        "boulder_room": {
+          "n": "黄金骷髅蜘蛛 · 滚石房间",
+          "h": "滚石房间的西北角落。",
+          "r": "时之歌"
+        },
+        "grating": {
+          "n": "黄金骷髅蜘蛛 · 银色菱晶房间",
+          "h": "银色菱晶所在的房间里。",
+          "r": "回旋镖"
+        },
+        "sun_room_floor": {
+          "n": "黄金骷髅蜘蛛 · 雕像底座",
+          "h": "巨像大厅的雕像底部。"
+        },
+        "hall": {
+          "n": "黄金骷髅蜘蛛 · 稻草人平台",
+          "h": "巨像大厅里稻草人旁的平台上。",
+          "r": "稻草人之歌、钩爪"
+        },
+        "corridor_after_the_sun_block_room": {
+          "n": "黄金骷髅蜘蛛 · 走廊",
+          "h": "走廊的门上方。",
+          "r": "回旋镖"
+        }
+      },
+      "water_temple": {
+        "behind_the_grate": {
+          "n": "黄金骷髅蜘蛛 · 塔下",
+          "h": "穿过大门，在中央塔下方。",
+          "r": "铁靴、钩爪"
+        },
+        "near_the_boss_key_chest": {
+          "n": "黄金骷髅蜘蛛 · 瀑布",
+          "h": "首领钥匙走廊的瀑布后。",
+          "r": "长钩爪"
+        },
+        "blue_room_bombable_wall": {
+          "n": "黄金骷髅蜘蛛 · 可炸开的墙",
+          "h": "可炸开的墙后面。",
+          "r": "铁靴、炸弹"
+        },
+        "river": {
+          "n": "黄金骷髅蜘蛛 · 河流",
+          "h": "漩涡河道拐弯处的水下。",
+          "r": "长钩爪"
+        },
+        "central_pillar": {
+          "n": "黄金骷髅蜘蛛 · 塔顶",
+          "h": "中央塔天花板的一角。",
+          "r": "长钩爪"
+        }
+      },
+      "zora_domain": {
+        "frozen_waterfall": {
+          "n": "黄金骷髅蜘蛛 · 瀑布",
+          "h": "瀑布顶端，潜水游戏左边。",
+          "r": "钩爪"
+        }
+      },
+      "zora_fountain": {
+        "hidden_grotto": {
+          "n": "黄金骷髅蜘蛛 · 洞窟",
+          "h": "隐藏的骷髅蜘蛛洞窟顶部的藤蔓上，仅限夜间。",
+          "r": "白银手套、真实之眼"
+        },
+        "above_the_trunk": {
+          "n": "黄金骷髅蜘蛛 · 遗迹",
+          "h": "遗迹旁斜坡对面的墙上，仅限夜间。",
+          "r": "回旋镖"
+        },
+        "in_a_tree": {
+          "n": "黄金骷髅蜘蛛 · 黄金树",
+          "h": "大妖精之泉外的树上。"
+        }
+      },
+      "zora_river": {
+        "near_the_high_grottos": {
+          "n": "黄金骷髅蜘蛛 · 乘魔法豆花",
+          "h": "夜间乘坐河中央的魔法豆花。",
+          "r": "魔法豆、钩爪"
+        },
+        "above_the_bridge": {
+          "n": "黄金骷髅蜘蛛 · 卓拉领地入口",
+          "h": "卓拉领地入口旁的西北墙上，仅限夜间。",
+          "r": "钩爪"
+        },
+        "bug_patch_near_the_bean_seller": {
+          "n": "黄金骷髅蜘蛛 · 虫洞",
+          "h": "魔法豆商人旁的虫洞里，重制版新增。",
+          "r": "瓶装虫子"
+        },
+        "behind_the_rocks_at_the_rivers_end": {
+          "n": "黄金骷髅蜘蛛 · 石柱",
+          "h": "河流尽头的石柱后，仅限夜间。"
+        }
+      }
+    },
+    "heart": {
+      "death_mountain_crater": {
+        "crater_grate_alcove": {
+          "n": "心之碎片 · 悬崖",
+          "h": "从登山道进入火山口，沿正前方悬崖上的网向下爬。"
+        },
+        "on_the_volcano": {
+          "n": "心之碎片 · 火山",
+          "h": "幼年时在传送台旁种下魔法豆，成年后乘花前往烟雾中的碎片处。",
+          "r": "魔法豆、火焰波莱罗舞曲"
+        },
+        "crater_business_scrub": {
+          "n": "心之碎片 · 德库商人",
+          "h": "向左侧下层平台上的德库商人购买。",
+          "r": "100 卢比"
+        }
+      },
+      "death_mountain_trail": {
+        "above_dodongo_cavern": {
+          "n": "心之碎片 · 多东哥洞窟上方",
+          "h": "在洞窟入口上方的开口处，乘坐洞外种下的魔法豆花到达。",
+          "r": "魔法豆"
+        }
+      },
+      "desert_colossus": {
+        "on_the_arch": {
+          "n": "心之碎片 · 岩石拱门",
+          "h": "在魂之神殿附近的岩石拱门上。幼年时种下魔法豆，成年后乘花到达。",
+          "r": "魔法豆、魂之安魂曲"
+        }
+      },
+      "gerudo_fortress": {
+        "horseback_archery": {
+          "n": "心之碎片 · 骑射",
+          "h": "在格鲁德骑射游戏中获得至少 1,000 分。",
+          "r": "伊波娜、妖精之弓"
+        },
+        "fortress_rooftop_chest": {
+          "n": "心之碎片 · 屋顶",
+          "h": "要塞最高处屋顶的宝箱里。",
+          "r": "长钩爪，或钩爪配合稻草人之歌"
+        }
+      },
+      "gerudo_valley": {
+        "waterfall": {
+          "n": "心之碎片 · 瀑布",
+          "h": "在瀑布后面。落到下方平台，沿小路向北走。"
+        },
+        "cliff_chest": {
+          "n": "心之碎片 · 岩台",
+          "h": "在桥左侧对面峭壁的小平台上。抓住一只鸡滑翔过去。",
+          "r": "鸡"
+        }
+      },
+      "goron_city": {
+        "spinning_pot": {
+          "n": "心之碎片 · 旋转大壶",
+          "h": "点燃大壶周围的火把，再从上方投入点燃的炸弹，让大壶停在正确的表情上。",
+          "r": "炸弹或炸弹花"
+        }
+      },
+      "graveyard": {
+        "dampes_race": {
+          "n": "心之碎片 · 丹培赛跑",
+          "h": "再次与丹培在墓中赛跑，用时不到一分钟即可。"
+        },
+        "heart_piece_grave_chest": {
+          "n": "心之碎片 · 坟墓",
+          "h": "夜里拉开右排最南端的墓碑，跳下去就能看到宝箱，无需演奏或战斗。"
+        },
+        "ledge_above_the_bean_soil": {
+          "n": "心之碎片 · 岩台",
+          "h": "在墓地高处的遗迹上。幼年时在土里种下魔法豆，成年后乘花上去。",
+          "r": "魔法豆"
+        },
+        "dampes_grave_visit": {
+          "n": "心之碎片 · 丹培挖坟",
+          "h": "夜间付钱让丹培在墓地的松软土壤上挖掘，直到挖到硬物。",
+          "r": "每次 10 卢比，挖到硬土需加钱"
+        }
+      },
+      "hyrule_field": {
+        "chest_under_the_rock_arch": {
+          "n": "心之碎片 · 隐藏宝箱",
+          "h": "格鲁德峡谷拱门旁巨石下的宝箱。先成年时阅读妖精笔记，再回到幼年领取。",
+          "r": "妖精笔记"
+        },
+        "field_business_scrub": {
+          "n": "心之碎片 · 德库商人",
+          "h": "炸开城下町外的隐藏洞口，向德库商人购买。成年时碎片已经卖出，先读树上的妖精笔记取得暗号，再回到幼年用暗号购买。",
+          "r": "成年时读到暗号，再以幼年林克带上炸弹和 100 卢比返回"
+        }
+      },
+      "kakariko_village": {
+        "skulltula_house": {
+          "n": "心之碎片 · 骷髅蜘蛛之家",
+          "h": "向受诅咒的一家人交出 50 枚黄金骷髅蜘蛛徽章。",
+          "r": "50 枚黄金骷髅蜘蛛徽章"
+        },
+        "man_on_the_roof": {
+          "n": "心之碎片 · 药店屋顶",
+          "h": "与风车旁蓝色屋顶上的男子交谈。可抓鸡滑翔过去，或用钩爪勾住藤蔓。",
+          "r": "鸡或钩爪"
+        },
+        "impas_house": {
+          "n": "心之碎片 · 屋顶",
+          "h": "猫头鹰带你飞下死亡之山后，在它放下你的屋顶上。"
+        },
+        "windmill": {
+          "n": "心之碎片 · 风车",
+          "h": "借助旋转平台抵达风车内的高台。",
+          "r": "钩爪（丹培赛跑获得）"
+        }
+      },
+      "lake_hylia": {
+        "lab_diving_test": {
+          "n": "心之碎片 · 湖畔研究所潜水",
+          "h": "潜到研究所水池底部，再与研究员交谈。",
+          "r": "黄金鳞片"
+        },
+        "on_the_lab_roof": {
+          "n": "心之碎片 · 研究所屋顶",
+          "h": "在研究所塔顶，乘坐屋外种下的魔法豆花到达。",
+          "r": "魔法豆"
+        },
+        "fishing_pond": {
+          "n": "心之碎片 · 钓鱼池",
+          "h": "钓到一条约 55 厘米或更长的大鱼，拿给老板看。",
+          "r": "10 卢比"
+        }
+      },
+      "lon_lon_ranch": {
+        "in_the_silo": {
+          "n": "心之碎片 · 高塔",
+          "h": "在牧场高塔里移开木箱，从缝隙爬进密室。"
+        }
+      },
+      "lost_wood": {
+        "skull_kids_ocarina_game": {
+          "n": "心之碎片 · 记忆游戏",
+          "h": "在靶子树旁连续通过三轮骷髅小子的陶笛记忆游戏。",
+          "r": "妖精陶笛"
+        },
+        "skull_kids_gift": {
+          "n": "心之碎片 · 骷髅小子",
+          "h": "站在科奇力森林入口附近的树桩上，给骷髅小子演奏萨莉亚之歌。",
+          "r": "妖精陶笛、萨莉亚之歌"
+        }
+      },
+      "market": {
+        "richard_the_lost_dog": {
+          "n": "心之碎片 · 走失的小狗",
+          "h": "夜间在城下町找到白狗理查德，带它回后巷找主人。"
+        },
+        "bombchu_bowling": {
+          "n": "心之碎片 · 炸弹鼠保龄球",
+          "h": "赢得第三轮即可获得心之碎片。店里会提供炸弹鼠。",
+          "r": "每局 10 卢比"
+        },
+        "treasure_chest_game": {
+          "n": "心之碎片 · 宝箱店",
+          "h": "夜间在宝箱店玩游戏赢得，使用真实之眼会容易许多。",
+          "r": "每局 10 卢比"
+        }
+      },
+      "zora_domain": {
+        "zora_domain_chest": {
+          "n": "心之碎片 · 火把",
+          "h": "点燃瀑布周围所有火把，让宝箱出现。",
+          "r": "德库树枝"
+        }
+      },
+      "zora_fountain": {
+        "bottom_of_zora_fountain": {
+          "n": "心之碎片 · 池底",
+          "h": "冰之洞窟入口附近的泉水底部。",
+          "r": "铁靴、卓拉服"
+        },
+        "on_an_iceberg": {
+          "n": "心之碎片 · 浮冰",
+          "h": "在冰封泉水中最远的浮冰上。"
+        }
+      },
+      "zora_river": {
+        "near_the_open_grotto": {
+          "n": "心之碎片 · 平台",
+          "h": "在河道中段的高台上。从海拉鲁平原一侧抓鸡滑翔过去。",
+          "r": "鸡"
+        },
+        "near_zora_domain": {
+          "n": "心之碎片 · 瀑布",
+          "h": "在上游瀑布附近的高台上。抱着鸡上去，再滑翔过去。",
+          "r": "鸡"
+        },
+        "frogs_in_the_rain": {
+          "n": "心之碎片 · 青蛙（风暴之歌）",
+          "h": "为圆木上的青蛙演奏风暴之歌。",
+          "r": "风暴之歌"
+        },
+        "frogs_the_six_song_chorus": {
+          "n": "心之碎片 · 青蛙陶笛游戏",
+          "h": "通过演奏让五只青蛙全部长大，再赢得它们的陶笛游戏。",
+          "r": "曲谱第一排的六首歌"
+        }
+      },
+      "dodongo_cavern": {
+        "king_dodongo": {
+          "n": "心之容器 · 多东哥王",
+          "h": "击败多东哥王后出现。"
+        }
+      },
+      "fire_temple": {
+        "volvagia": {
+          "n": "心之容器 · 瓦尔巴基亚",
+          "h": "击败瓦尔巴基亚后出现。"
+        }
+      },
+      "forest_temple": {
+        "phantom_ganon": {
+          "n": "心之容器 · 幻影盖侬",
+          "h": "击败幻影盖侬后出现。"
+        }
+      },
+      "inside_jabu_jabu_belly": {
+        "barinade": {
+          "n": "心之容器 · 巴里内德",
+          "h": "击败巴里内德后出现。"
+        }
+      },
+      "inside_the_deku_tree": {
+        "gohma": {
+          "n": "心之容器 · 哥马",
+          "h": "击败哥马后出现。"
+        }
+      },
+      "shadow_temple": {
+        "bongo_bongo": {
+          "n": "心之容器 · 邦戈邦戈",
+          "h": "击败邦戈邦戈后出现。"
+        }
+      },
+      "spirit_temple": {
+        "twinrova": {
+          "n": "心之容器 · 双生魔女",
+          "h": "击败双生魔女后出现。"
+        }
+      },
+      "water_temple": {
+        "morpha": {
+          "n": "心之容器 · 莫尔法",
+          "h": "击败莫尔法后出现。"
+        }
+      }
+    },
+    "place": {
+      "death_mountain_crater": {
+        "great_fairy_of_wisdom": {
+          "n": "智慧大妖精",
+          "h": "巨石后面。"
+        }
+      },
+      "death_mountain_trail": {
+        "great_fairy_of_din": {
+          "n": "迪恩大妖精",
+          "h": "可炸开的墙后面。"
+        }
+      },
+      "desert_colossus": {
+        "great_fairy_of_nayru": {
+          "n": "娜卢大妖精",
+          "h": "可炸开的墙后面。"
+        }
+      },
+      "ganon_castle": {
+        "great_fairy_of_courage": {
+          "n": "勇气大妖精",
+          "h": "用黄金手套举起巨柱，就在柱子后面。"
+        }
+      },
+      "gerudo_fortress": {
+        "gerudo_proving_grounds": {
+          "n": "格鲁德训练场",
+          "h": "格鲁德训练场的管理员旁。"
+        },
+        "horseback_archery": {
+          "n": "骑射",
+          "h": "在格鲁德要塞的骑射场骑着伊波娜射击靶子。"
+        }
+      },
+      "gerudo_valley": {
+        "running_man": {
+          "n": "马拉松选手",
+          "h": "和他赛跑，穿越海拉鲁平原。"
+        }
+      },
+      "goron_city": {
+        "goron_shop": {
+          "n": "鼓隆商店",
+          "h": "出售炸弹和鼓隆服。"
+        }
+      },
+      "graveyard": {
+        "dampes_race": {
+          "n": "丹培赛跑",
+          "h": "在丹培的墓里与他的幽灵赛跑。"
+        },
+        "grave_digging_tour": {
+          "n": "挖坟之旅",
+          "h": "丹培的心跳挖坟之旅。"
+        }
+      },
+      "hyrule_castle": {
+        "great_fairy_of_power": {
+          "n": "力量大妖精",
+          "h": "炸开墙壁，爬过后面的矮洞。"
+        }
+      },
+      "kakariko_village": {
+        "kakariko_shooting_gallery": {
+          "n": "卡卡利科射击场",
+          "h": "卡卡利科村的射击场，使用弓箭。"
+        },
+        "grannys_potion_shop": {
+          "n": "婆婆的药店",
+          "h": "婆婆在卡卡利科药店后面调制药水。"
+        },
+        "kakariko_bazaar": {
+          "n": "卡卡利科杂货店",
+          "h": "卡卡利科村的杂货店。"
+        },
+        "kakariko_potion_shop": {
+          "n": "卡卡利科药店",
+          "h": "卡卡利科村的药店。"
+        },
+        "house_of_skulltula": {
+          "n": "骷髅蜘蛛之家",
+          "h": "带来黄金骷髅蜘蛛徽章，为这家人解除诅咒并领取奖励。"
+        }
+      },
+      "kokiri_forest": {
+        "kokiri_shop": {
+          "n": "科奇力商店",
+          "h": "出售德库盾、德库果、德库树枝等物品。"
+        }
+      },
+      "lake_hylia": {
+        "fishing_pond": {
+          "n": "钓鱼池",
+          "h": "海利亚湖的钓鱼池。"
+        }
+      },
+      "lon_lon_ranch": {
+        "horse_race": {
+          "n": "赛马",
+          "h": "和英果绕荣蓉牧场赛马。"
+        },
+        "super_cucco_game": {
+          "n": "超级鸡游戏",
+          "h": "从鸡群中找出塔隆的超级鸡。"
+        }
+      },
+      "lost_wood": {
+        "forest_stage": {
+          "n": "森林舞台",
+          "h": "跳进地洞即可到达德库灌木的舞台。"
+        },
+        "skull_kid": {
+          "n": "骷髅小子",
+          "h": "在迷失森林的树桩上吹陶笛。"
+        }
+      },
+      "market": {
+        "ghost_shop": {
+          "n": "幽灵商店",
+          "h": "幽灵收购人收购装在瓶里的幽灵和大幽灵。"
+        },
+        "happy_mask_shop": {
+          "n": "幸福面具店",
+          "h": "借出面具，供你代为出售。"
+        },
+        "potion_shop": {
+          "n": "药店",
+          "h": "市场上的药店。"
+        },
+        "treasure_chest_game": {
+          "n": "开宝箱游戏",
+          "h": "选对宝箱可赢得心之碎片。"
+        },
+        "shooting_gallery": {
+          "n": "射击场",
+          "h": "市场上的射击场，使用弹弓。"
+        },
+        "bazaar": {
+          "n": "杂货店",
+          "h": "市场上的杂货店。"
+        },
+        "bombchu_bowling_alley": {
+          "n": "炸弹鼠保龄球馆",
+          "h": "让炸弹鼠穿过靶子赢取奖品。"
+        },
+        "bombchu_shop": {
+          "n": "炸弹鼠商店",
+          "h": "出售炸弹鼠。"
+        }
+      },
+      "zora_domain": {
+        "zora_shop": {
+          "n": "卓拉商店",
+          "h": "出售鱼、箭和卓拉服。"
+        },
+        "diving_game": {
+          "n": "潜水游戏",
+          "h": "潜水捡起卓拉人扔进水里的卢比。"
+        }
+      },
+      "zora_fountain": {
+        "great_fairy_of_farore": {
+          "n": "花柔大妖精",
+          "h": "可炸开的墙后面。"
+        }
+      },
+      "zora_river": {
+        "bean_seller": {
+          "n": "魔法豆商人",
+          "h": "出售魔法豆。"
+        },
+        "gossip_quest_rumor_65_frogs": {
+          "n": "传闻任务第 65 条 · 青蛙",
+          "h": "为圆木上的青蛙演奏歌曲。"
+        }
+      }
+    },
+    "fairy": {
+      "death_mountain_crater": {
+        "gift_of_doubled_magic": {
+          "n": "魔力加倍",
+          "h": "在大妖精之泉演奏塞尔达摇篮曲，与大妖精交谈。"
+        }
+      },
+      "death_mountain_trail": {
+        "dins_fire": {
+          "n": "迪恩之火",
+          "h": "在大妖精之泉演奏塞尔达摇篮曲，与大妖精交谈。"
+        }
+      },
+      "desert_colossus": {
+        "nayrus_love": {
+          "n": "娜卢之爱",
+          "h": "在大妖精之泉演奏塞尔达摇篮曲，与大妖精交谈。"
+        }
+      },
+      "ganon_castle": {
+        "gift_of_halved_damage": {
+          "n": "防御力加倍",
+          "h": "在大妖精之泉演奏塞尔达摇篮曲，与大妖精交谈。"
+        }
+      },
+      "hyrule_castle": {
+        "gift_of_improved_spin": {
+          "n": "回旋斩",
+          "h": "在大妖精之泉演奏塞尔达摇篮曲，与大妖精交谈。"
+        }
+      },
+      "zora_fountain": {
+        "farores_wind": {
+          "n": "花柔之风",
+          "h": "在大妖精之泉演奏塞尔达摇篮曲，与大妖精交谈。"
+        }
+      }
+    },
+    "minigame": {
+      "gerudo_fortress": {
+        "horseback_archery_quiver": {
+          "n": "箭袋扩容",
+          "h": "赢得骑射高分奖励。"
+        }
+      },
+      "kakariko_village": {
+        "kakariko_shooting_gallery": {
+          "n": "箭袋扩容",
+          "h": "赢得成年组射击游戏。"
+        },
+        "kakarikos_cucco_lady": {
+          "n": "空瓶 · 养鸡姑娘",
+          "h": "第一次获得红卢比奖励后，再次完成养鸡姑娘的抓鸡游戏即可获得空瓶。"
+        }
+      },
+      "lon_lon_ranch": {
+        "talons_super_cuccos": {
+          "n": "瓶子 · 塔隆",
+          "h": "首次赢得荣蓉牧场塔隆的超级鸡游戏，可获得一瓶牛奶。此后获胜只会给已有的瓶子装满牛奶。"
+        }
+      },
+      "market": {
+        "castle_town_shooting_gallery": {
+          "n": "德库种子袋扩容",
+          "h": "赢得儿童组射击游戏。"
+        },
+        "bombchu_bowling_level_1": {
+          "n": "炸弹袋扩容",
+          "h": "在炸弹鼠保龄球游戏中赢得炸弹袋奖品。"
+        }
+      },
+      "goron_city": {
+        "the_rolling_goron_bomb_bag": {
+          "n": "炸弹袋扩容",
+          "h": "在正确的位置用炸弹拦下滚动的鼓隆人，获得炸弹袋扩容。"
+        }
+      },
+      "lost_wood": {
+        "lost_woods_the_deku_scrubs_target": {
+          "n": "德库种子袋扩容",
+          "h": "在迷失森林连续三次正中靶心，获得种子袋扩容。"
+        }
+      }
+    },
+    "trade": {
+      "kakariko_village": {
+        "trade_5_of_12_odd_poultice": {
+          "n": "奇怪的药水",
+          "h": "在时限内将奇怪的蘑菇送给制药婆婆。"
+        },
+        "trade_3_of_12_cojiro": {
+          "n": "小次郎",
+          "h": "用口袋鸡叫醒塔隆，再把鸡交还给养鸡姑娘，换取小次郎。"
+        },
+        "trade_1_of_12_pocket_egg": {
+          "n": "口袋蛋",
+          "h": "成年后与养鸡姑娘交谈。"
+        }
+      },
+      "death_mountain_trail": {
+        "trade_12_of_12_biggoron_sword": {
+          "n": "大鼓隆之剑",
+          "h": "三天后带着取货凭证回到大鼓隆处领剑。"
+        },
+        "trade_11_of_12_biggoron_receipt": {
+          "n": "取货凭证",
+          "h": "在时限内把眼药水送给大鼓隆。"
+        },
+        "trade_8_of_12_prescription": {
+          "n": "药方",
+          "h": "把断剑带给大鼓隆。"
+        }
+      },
+      "gerudo_valley": {
+        "trade_7_of_12_broken_goron_sword": {
+          "n": "折断的鼓隆之剑",
+          "h": "用偷猎者的锯子与木匠交换。"
+        }
+      },
+      "lake_hylia": {
+        "trade_10_of_12_specialty_eye_drops": {
+          "n": "世界第一眼药水",
+          "h": "把眼球蛙送到湖畔研究所。"
+        }
+      },
+      "lost_wood": {
+        "trade_4_of_12_odd_mushroom": {
+          "n": "奇怪的蘑菇",
+          "h": "在迷失森林向树桩旁的男子展示小次郎，四分钟内将蘑菇送到卡卡利科村的老婆婆手中。"
+        },
+        "trade_6_of_12_poachers_saw": {
+          "n": "偷猎者的锯子",
+          "h": "把奇怪的药水带回迷失森林。"
+        }
+      },
+      "zora_domain": {
+        "trade_9_of_12_eyeball_frog": {
+          "n": "眼球蛙",
+          "h": "向解冻后的卓拉国王出示药方。"
+        }
+      }
+    },
+    "quest": {
+      "kakariko_village": {
+        "skulltula_house_20_tokens": {
+          "n": "回声宝石",
+          "h": "向受诅咒的一家人交出 20 枚黄金骷髅蜘蛛徽章。"
+        },
+        "skulltula_house_30_tokens": {
+          "n": "巨人钱包",
+          "h": "向受诅咒的一家人交出 30 枚黄金骷髅蜘蛛徽章。"
+        },
+        "skulltula_house_10_tokens": {
+          "n": "成人钱包",
+          "h": "向受诅咒的一家人交出 10 枚黄金骷髅蜘蛛徽章。"
+        }
+      }
+    },
+    "prize": {
+      "lake_hylia": {
+        "golden_scale": {
+          "n": "黄金鳞片",
+          "h": "成年后钓到足够大的鱼，拿给钓鱼池老板看。"
+        },
+        "fire_arrows": {
+          "n": "火箭",
+          "h": "站在海利亚湖的石台上，向初升的太阳射箭。"
+        },
+        "bottle_letter": {
+          "n": "瓶子 · 信件",
+          "h": "在海利亚湖水下找到装有信件的瓶子。"
+        }
+      },
+      "lost_wood": {
+        "deku_nut_capacity_upgrade": {
+          "n": "德库果扩容",
+          "h": "在森林舞台的观众面前戴上真实面具。"
+        },
+        "deku_stick_capacity_upgrade": {
+          "n": "德库树枝扩容",
+          "h": "在森林舞台的观众面前戴上骷髅面具。"
+        }
+      },
+      "market": {
+        "bottle_poe_collector": {
+          "n": "空瓶 · 幽灵收购人",
+          "h": "交付大幽灵后，幽灵收购人奖励的空瓶。"
+        },
+        "bottle": {
+          "n": "空瓶 · 市场",
+          "h": "在市场的瓶子教学中获得空瓶。"
+        },
+        "light_arrows": {
+          "n": "光箭",
+          "h": "唤醒贤者后返回时之神殿。标记在入口，物品在殿内。"
+        },
+        "master_sword": {
+          "n": "大师之剑",
+          "h": "在时之神殿内从剑座拔出大师之剑。标记在入口，物品在殿内。"
+        }
+      },
+      "zora_domain": {
+        "silver_scale": {
+          "n": "白银鳞片",
+          "h": "赢得潜水游戏，获得白银鳞片。"
+        },
+        "zora_tunic": {
+          "n": "卓拉服",
+          "h": "用蓝色火焰为卓拉国王解冻，再与他交谈。"
+        }
+      },
+      "gerudo_fortress": {
+        "gerudo_membership_card": {
+          "n": "格鲁德会员证",
+          "h": "救出被关押的木匠，获得格鲁德会员证。"
+        }
+      },
+      "goron_city": {
+        "giants_knife": {
+          "n": "巨人之刀",
+          "h": "向中鼓隆购买这把刀。"
+        },
+        "goron_tunic": {
+          "n": "鼓隆服",
+          "h": "拦下滚动的鼓隆人，向他询问鼓隆人和火之神殿的事。"
+        },
+        "gorons_bracelet": {
+          "n": "鼓隆手环",
+          "h": "为达尔尼亚演奏萨莉亚之歌，获得手环。"
+        }
+      },
+      "hyrule_field": {
+        "ocarina_of_time": {
+          "n": "时之笛",
+          "h": "在城下町外的水中捡起塞尔达留下的陶笛。"
+        }
+      },
+      "kokiri_forest": {
+        "fairy_ocarina": {
+          "n": "妖精陶笛",
+          "h": "离开科奇力森林时由萨莉亚赠送。"
+        }
+      }
+    },
+    "bean": {
+      "zora_river": {
+        "magic_beans_the_bean_seller": {
+          "n": "魔法豆",
+          "h": "向魔法豆商人购买魔法豆。"
+        },
+        "magic_bean_planted_zora_river": {
+          "n": "魔法豆种植点",
+          "h": "幼年时种下魔法豆，成年后可乘坐长出的花。在这里放出虫子还能找到黄金骷髅蜘蛛。"
+        }
+      },
+      "death_mountain_crater": {
+        "magic_bean_planted_crater": {
+          "n": "魔法豆种植点",
+          "h": "幼年时种下魔法豆，成年后可乘坐长出的花。在这里放出虫子还能找到黄金骷髅蜘蛛。"
+        }
+      },
+      "death_mountain_trail": {
+        "magic_bean_planted_death_mountain_trail": {
+          "n": "魔法豆种植点",
+          "h": "幼年时种下魔法豆，成年后可乘坐长出的花。在这里放出虫子还能找到黄金骷髅蜘蛛。"
+        }
+      },
+      "desert_colossus": {
+        "magic_bean_planted_colossus": {
+          "n": "魔法豆种植点",
+          "h": "幼年时种下魔法豆，成年后可乘坐长出的花。在这里放出虫子还能找到黄金骷髅蜘蛛。"
+        }
+      },
+      "gerudo_valley": {
+        "magic_bean_planted_gerudo_valley": {
+          "n": "魔法豆种植点",
+          "h": "幼年时种下魔法豆，成年后可乘坐长出的花。在这里放出虫子还能找到黄金骷髅蜘蛛。"
+        }
+      },
+      "graveyard": {
+        "magic_bean_planted_graveyard": {
+          "n": "魔法豆种植点",
+          "h": "幼年时种下魔法豆，成年后可乘坐长出的花。在这里放出虫子还能找到黄金骷髅蜘蛛。"
+        }
+      },
+      "kokiri_forest": {
+        "magic_bean_planted_kokiri_forest_behind_the_shop": {
+          "n": "魔法豆种植点",
+          "h": "幼年时种下魔法豆，成年后可乘坐长出的花。在这里放出虫子还能找到黄金骷髅蜘蛛。"
+        }
+      },
+      "lake_hylia": {
+        "magic_bean_planted_lake_hylia_lab": {
+          "n": "魔法豆种植点",
+          "h": "幼年时种下魔法豆，成年后可乘坐长出的花。在这里放出虫子还能找到黄金骷髅蜘蛛。"
+        }
+      },
+      "lost_wood": {
+        "magic_bean_planted_lost_woods_sacred_forest_meadow_stage": {
+          "n": "魔法豆种植点",
+          "h": "幼年时种下魔法豆，成年后可乘坐长出的花。在这里放出虫子还能找到黄金骷髅蜘蛛。"
+        },
+        "magic_bean_planted_lost_woods_bridge": {
+          "n": "魔法豆种植点",
+          "h": "幼年时种下魔法豆，成年后可乘坐长出的花。在这里放出虫子还能找到黄金骷髅蜘蛛。"
+        }
+      }
+    },
+    "chest": {
+      "bottom_of_the_well": {
+        "map_chest": {
+          "n": "大宝箱 · 迷宫地图"
+        },
+        "lenses_of_truth_chest": {
+          "n": "大宝箱 · 真实之眼"
+        },
+        "chest_down_below_front_center": {
+          "n": "宝箱 · 蓝卢比"
+        },
+        "underwater_chest_front": {
+          "n": "宝箱 · 蓝卢比"
+        },
+        "chest_behind_a_false_wall_bottom_right": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "chest_behind_a_false_wall_front_left": {
+          "n": "宝箱 · 红卢比"
+        },
+        "fire_keese_chest": {
+          "n": "宝箱 · 德库盾",
+          "h": "如果已经持有，则会换成其他物品。"
+        },
+        "central_skulltula_chest": {
+          "n": "宝箱 · 蓝卢比"
+        },
+        "chest_behind_a_false_wall_back_left": {
+          "n": "宝箱 · 红卢比"
+        },
+        "compass_chest": {
+          "n": "大宝箱 · 罗盘"
+        },
+        "chest_before_dead_hand": {
+          "n": "宝箱 · 德库商人的种子"
+        },
+        "invisible_chest": {
+          "n": "隐形宝箱 · 紫卢比",
+          "r": "真实之眼"
+        }
+      },
+      "death_mountain_crater": {
+        "dinolfos_grotto_chest": {
+          "n": "宝箱 · 紫卢比"
+        },
+        "upper_grotto_chest": {
+          "n": "宝箱 · 德库商人的种子"
+        }
+      },
+      "death_mountain_trail": {
+        "mountain_trail_chest": {
+          "n": "宝箱 · 德库商人的种子"
+        }
+      },
+      "desert_colossus": {
+        "grotto_chest": {
+          "n": "宝箱 · 紫卢比"
+        },
+        "silver_gauntlets_chest": {
+          "n": "大宝箱 · 白银手套"
+        },
+        "mirror_shield_chest": {
+          "n": "大宝箱 · 镜盾"
+        }
+      },
+      "dodongo_cavern": {
+        "hall_alcove_chest": {
+          "n": "宝箱 · 蓝卢比"
+        },
+        "map_chest": {
+          "n": "大宝箱 · 迷宫地图"
+        },
+        "lower_lizalfos_chest": {
+          "n": "宝箱 · 红卢比"
+        },
+        "compass_chest": {
+          "n": "大宝箱 · 罗盘"
+        },
+        "bomb_flower_platform_chest": {
+          "n": "宝箱 · 德库盾",
+          "h": "如果已经持有，则会换成其他物品。"
+        },
+        "end_of_bridge_chest": {
+          "n": "宝箱 · 德库盾",
+          "h": "如果已经持有，则会换成其他物品。"
+        },
+        "upper_lizalfos_chest": {
+          "n": "宝箱 · 德库商人的种子"
+        },
+        "bomb_bag_chest": {
+          "n": "大宝箱 · 炸弹袋"
+        },
+        "staircase_niche_chest": {
+          "n": "宝箱 · 德库商人的种子"
+        }
+      },
+      "fire_temple": {
+        "boss_key_chest": {
+          "n": "首领钥匙宝箱"
+        },
+        "flare_dancer_chest": {
+          "n": "宝箱 · 红卢比"
+        },
+        "chest_near_the_boss": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "big_lava_room_chest_behind_the_cracked_wall": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "big_lava_room_chest_open_lower_door": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "boulder_maze_shortcut_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "highest_goron_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "flame_wall_room_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "boulder_maze_side_room_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "compass_chest_red_room": {
+          "n": "大宝箱 · 罗盘"
+        },
+        "boulder_maze_lower_chest": {
+          "n": "大宝箱 · 迷宫地图"
+        },
+        "boulder_maze_upper_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "purple_rupee_chest_on_the_three_chest_ledge": {
+          "n": "宝箱 · 紫卢比"
+        },
+        "red_rupee_chest_on_the_three_chest_ledge_away_from_the_pillar": {
+          "n": "宝箱 · 红卢比"
+        },
+        "red_rupee_chest_on_the_three_chest_ledge_by_the_pillar": {
+          "n": "宝箱 · 红卢比"
+        },
+        "megaton_hammer_chest": {
+          "n": "大宝箱 · 百万吨大锤"
+        }
+      },
+      "forest_temple": {
+        "basement_chest": {
+          "n": "宝箱 · 箭 ×10"
+        },
+        "well_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "raised_island_courtyard_chest": {
+          "n": "大宝箱 · 迷宫地图"
+        },
+        "falling_ceiling_room_chest": {
+          "n": "宝箱"
+        },
+        "first_stalfos_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "floormaster_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "fairy_bow_chest": {
+          "n": "大宝箱 · 妖精之弓"
+        },
+        "red_poe_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "blue_poe_chest": {
+          "n": "大宝箱 · 罗盘"
+        },
+        "eye_switch_chest": {
+          "n": "宝箱 · 紫卢比"
+        },
+        "first_room_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "boss_key_chest": {
+          "n": "首领钥匙宝箱"
+        }
+      },
+      "gerudo_fortress": {
+        "grotto_chest": {
+          "n": "宝箱 · 红卢比"
+        }
+      },
+      "gerudo_training_ground": {
+        "maze_path_final_chest": {
+          "n": "宝箱 · 冰箭",
+          "h": "在格鲁德训练场内。此迷宫暂无地图，因此标在入口。"
+        }
+      },
+      "gerudo_valley": {
+        "song_of_storms_grotto_visible_chest": {
+          "n": "宝箱 · 绿卢比"
+        },
+        "song_of_storms_grotto_invisible_chest_adult": {
+          "n": "宝箱 · 红卢比",
+          "h": "需要真实之眼才能看见。"
+        },
+        "octorok_grotto_chest": {
+          "n": "宝箱 · 德库商人的种子"
+        },
+        "gerudo_valley_chest": {
+          "n": "宝箱 · 红卢比"
+        }
+      },
+      "goron_city": {
+        "goron_city_grotto_chest_2": {
+          "n": "宝箱 · 紫卢比",
+          "h": "按 3、5、1 的顺序砍断标牌。"
+        },
+        "goron_city_grotto_chest_1": {
+          "n": "宝箱 · 绿卢比",
+          "h": "按其他顺序砍断标牌。一个宝箱出现后，离开鼓隆城再返回即可取得另一个。"
+        },
+        "maze_left_chest": {
+          "n": "宝箱 · 红卢比"
+        },
+        "maze_center_side_chest": {
+          "n": "宝箱 · 蓝卢比"
+        },
+        "maze_center_chest": {
+          "n": "宝箱 · 蓝卢比"
+        },
+        "maze_right_chest": {
+          "n": "宝箱 · 紫卢比"
+        }
+      },
+      "graveyard": {
+        "shield_grave_chest": {
+          "n": "宝箱 · 海利亚盾",
+          "h": "若已有该装备，则会获得替代奖励。"
+        },
+        "hookshot_chest": {
+          "n": "宝箱 · 钩爪",
+          "h": "在丹培墓中。大地图未绘制内部，因此标在赛跑入口。"
+        }
+      },
+      "hounted_wasteland": {
+        "haunted_wasteland_chest": {
+          "n": "宝箱 · 德库商人的种子"
+        }
+      },
+      "hyrule_field": {
+        "redead_grotto_chest": {
+          "n": "宝箱 · 紫卢比"
+        },
+        "north_poe_chest": {
+          "n": "宝箱 · 红卢比"
+        },
+        "south_poe_chest": {
+          "n": "宝箱 · 红卢比"
+        },
+        "southwest_poe_chest": {
+          "n": "宝箱 · 红卢比"
+        }
+      },
+      "ice_cavern": {
+        "compass_chest": {
+          "n": "大宝箱 · 罗盘"
+        },
+        "block_ledge_chest": {
+          "n": "宝箱 · 红卢比"
+        },
+        "iron_boots_chest": {
+          "n": "宝箱 · 铁靴",
+          "h": "打开宝箱获得铁靴。之后希克会教你水之小夜曲。"
+        },
+        "map_chest": {
+          "n": "大宝箱 · 迷宫地图"
+        }
+      },
+      "inside_ganon_castle": {
+        "shadow_trial_golden_gauntlets_chest": {
+          "n": "宝箱 · 黄金手套",
+          "h": "在盖侬城堡内。此迷宫暂无地图，因此标在入口。"
+        }
+      },
+      "inside_jabu_jabu_belly": {
+        "map_chest": {
+          "n": "大宝箱 · 迷宫地图"
+        },
+        "pot_island_chest": {
+          "n": "宝箱 · 红卢比"
+        },
+        "compass_chest": {
+          "n": "大宝箱 · 罗盘"
+        },
+        "boomerang_chest": {
+          "n": "大宝箱 · 回旋镖"
+        }
+      },
+      "inside_the_deku_tree": {
+        "basement_chest": {
+          "n": "宝箱 · 德库树枝 ×3"
+        },
+        "map_chest": {
+          "n": "大宝箱 · 迷宫地图"
+        },
+        "fairy_slingshot_chest": {
+          "n": "大宝箱 · 妖精弹弓"
+        },
+        "slingshot_room_side_chest": {
+          "n": "宝箱 · 德库果 ×3"
+        },
+        "compass_chest": {
+          "n": "大宝箱 · 罗盘"
+        },
+        "compass_room_side_chest": {
+          "n": "宝箱 · 德库果 ×3"
+        }
+      },
+      "kakariko_village": {
+        "open_grotto_chest": {
+          "n": "宝箱 · 蓝卢比"
+        },
+        "kakariko_windmill_top_chest": {
+          "n": "宝箱 · 紫卢比"
+        }
+      },
+      "kokiri_forest": {
+        "song_of_storms_grotto_chest": {
+          "n": "宝箱 · 绿卢比"
+        },
+        "midos_chest_bottom_left": {
+          "n": "宝箱 · 绿卢比"
+        },
+        "midos_chest_bottom_right": {
+          "n": "宝箱 · 蓝卢比"
+        },
+        "midos_chest_top_right": {
+          "n": "宝箱 · 蓝卢比"
+        },
+        "midos_chest_top_left": {
+          "n": "宝箱 · 蓝卢比"
+        },
+        "kokiri_sword_chest": {
+          "n": "宝箱 · 科奇力之剑"
+        }
+      },
+      "lost_wood": {
+        "bridge_chest": {
+          "n": "宝箱 · 紫卢比"
+        }
+      },
+      "lake_hylia": {
+        "grotto_chest": {
+          "n": "宝箱 · 红卢比"
+        }
+      },
+      "lon_lon_ranch": {
+        "tower_chest": {
+          "n": "宝箱 · 德库商人的种子"
+        }
+      },
+      "sacred_forest_meadow": {
+        "wolfos_grotto_chest": {
+          "n": "宝箱 · 紫卢比"
+        },
+        "song_of_time_grotto_chest": {
+          "n": "宝箱 · 德库商人的种子"
+        }
+      },
+      "shadow_temple": {
+        "spiked_walls_room_left_chest": {
+          "n": "宝箱 · 大魔力瓶"
+        },
+        "invisible_floormaster_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "boss_key_chest": {
+          "n": "首领钥匙宝箱"
+        },
+        "wind_hint_chest": {
+          "n": "隐形宝箱 · 德库商人的种子",
+          "r": "真实之眼"
+        },
+        "chest_guarded_by_enemies_after_the_wind": {
+          "n": "宝箱 · 绿卢比"
+        },
+        "hidden_chest_after_the_wind": {
+          "n": "隐形宝箱 · 小钥匙",
+          "r": "真实之眼"
+        },
+        "falling_spikes_room_lower_chest": {
+          "n": "宝箱 · 红卢比"
+        },
+        "invisible_blades_room_visible_chest": {
+          "n": "宝箱 · 红卢比"
+        },
+        "invisible_blades_room_invisible_chest": {
+          "n": "隐形宝箱 · 红卢比",
+          "r": "真实之眼"
+        },
+        "falling_spikes_room_upper_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "first_silver_rupees_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "compass_chest": {
+          "n": "大宝箱 · 罗盘"
+        },
+        "hover_boots_chest": {
+          "n": "大宝箱 · 悬浮靴"
+        },
+        "map_chest": {
+          "n": "大宝箱 · 迷宫地图"
+        }
+      },
+      "spirit_temple": {
+        "starting_right_chest_as_an_adult": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "first_torches_chest_as_a_child": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "bridge_chest_as_a_child": {
+          "n": "宝箱 · 德库盾",
+          "h": "如果已经持有，则会换成其他物品。"
+        },
+        "compass_chest": {
+          "n": "大宝箱 · 罗盘"
+        },
+        "map_chest": {
+          "n": "大宝箱 · 迷宫地图"
+        },
+        "north_climb_chest_as_a_child": {
+          "n": "宝箱 · 炸弹鼠 ×5"
+        },
+        "first_mirror_left_chest": {
+          "n": "宝箱 · 炸弹 ×5"
+        },
+        "hand_chest_statue_room": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "chest_near_the_four_armos": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "corridor_invisible_chest_left": {
+          "n": "隐形宝箱 · 红卢比",
+          "r": "真实之眼"
+        },
+        "corridor_invisible_chest_right": {
+          "n": "隐形宝箱 · 红卢比",
+          "r": "真实之眼"
+        },
+        "sun_block_room_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "boss_key_chest": {
+          "n": "首领钥匙宝箱"
+        },
+        "topmost_chest": {
+          "n": "宝箱 · 炸弹 ×5"
+        }
+      },
+      "water_temple": {
+        "central_pillar_chest": {
+          "n": "宝箱 · 红卢比"
+        },
+        "torches_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "dragon_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "boss_key_chest": {
+          "n": "首领钥匙宝箱"
+        },
+        "compass_chest_like_like_room": {
+          "n": "大宝箱 · 罗盘"
+        },
+        "central_target_chest_bow": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "old_compass_room_key_chest": {
+          "n": "宝箱 · 小钥匙"
+        },
+        "map_chest": {
+          "n": "大宝箱 · 迷宫地图"
+        },
+        "longshot_chest": {
+          "n": "大宝箱 · 长钩爪"
+        }
+      },
+      "zora_fountain": {
+        "scarecrow_chest": {
+          "n": "宝箱 · 紫卢比"
+        }
+      },
+      "zora_river": {
+        "open_grotto_chest": {
+          "n": "宝箱 · 德库商人的种子"
+        }
+      }
+    },
+    "grotto": {
+      "death_mountain_crater": {
+        "upper_grotto": {
+          "in": {
+            "gossip": {
+              "h": "在此吹奏陶笛召唤妖精之灵。"
+            }
+          }
+        }
+      },
+      "death_mountain_trail": {
+        "grotto_2": {
+          "in": {
+            "cow": {
+              "h": "演奏伊波娜之歌获得牛奶。"
+            },
+            "gossip": {
+              "h": "在此吹奏陶笛召唤妖精之灵。"
+            }
+          }
+        }
+      },
+      "hyrule_castle": {
+        "song_of_storms_grotto": {
+          "in": {
+            "gossip": {
+              "h": "在此吹奏陶笛召唤妖精之灵。"
+            }
+          }
+        }
+      },
+      "hyrule_field": {
+        "fairy_thought": {
+          "in": {
+            "gossip": {
+              "h": "在此吹奏陶笛召唤妖精之灵。"
+            }
+          }
+        },
+        "grotto_3": {
+          "in": {
+            "cow": {
+              "h": "演奏伊波娜之歌获得牛奶。"
+            },
+            "gossip": {
+              "h": "在此吹奏陶笛召唤妖精之灵。"
+            }
+          }
+        },
+        "grotto_6": {
+          "in": {
+            "gossip": {
+              "h": "在此吹奏陶笛召唤妖精之灵。"
+            }
+          }
+        }
+      },
+      "kakariko_village": {
+        "grotto_1": {
+          "in": {
+            "gossip": {
+              "h": "在此吹奏陶笛召唤妖精之灵。"
+            }
+          }
+        },
+        "open_grotto": {
+          "in": {
+            "gossip": {
+              "h": "在此吹奏陶笛召唤妖精之灵。"
+            }
+          }
+        }
+      },
+      "sacred_forest_meadow": {
+        "song_of_time_grotto": {
+          "in": {
+            "gossip": {
+              "h": "在此吹奏陶笛召唤妖精之灵。"
+            }
+          }
+        }
+      },
+      "zora_river": {
+        "grotto_1": {
+          "in": {
+            "gossip": {
+              "h": "在此吹奏陶笛召唤妖精之灵。"
+            }
+          }
+        },
+        "open_grotto": {
+          "in": {
+            "gossip": {
+              "h": "在此吹奏陶笛召唤妖精之灵。"
+            }
+          }
+        }
+      }
+    },
+    "silver": {
+      "bottom_of_the_well": {
+        "silver_rupee": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_2": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_3": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_4": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_5": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        }
+      },
+      "ice_cavern": {
+        "silver_rupee": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_2": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_3": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_4": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_5": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_6": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_7": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_8": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_9": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_10": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        }
+      },
+      "shadow_temple": {
+        "silver_rupee": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_2": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_3": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_4": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_5": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_6": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_7": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_8": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_9": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_10": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_11": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_12": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_13": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_14": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_15": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        }
+      },
+      "spirit_temple": {
+        "silver_rupee": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_2": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_3": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_4": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_5": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_6": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_7": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_8": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_9": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_10": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_11": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_12": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_13": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_14": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        },
+        "silver_rupee_15": {
+          "n": "银卢比",
+          "h": "集齐房间里的五枚银卢比即可打开通路。"
+        }
+      }
+    },
+    "scrub": {
+      "bottom_of_the_well": {
+        "business_scrub": {
+          "n": "德库商人",
+          "h": "出售绿药水、小魔力瓶和德库商人的种子。"
+        }
+      },
+      "death_mountain_crater": {
+        "business_scrub": {
+          "n": "德库商人",
+          "h": "出售心之碎片。"
+        }
+      },
+      "dodongo_cavern": {
+        "business_scrub": {
+          "n": "德库商人"
+        }
+      },
+      "inside_jabu_jabu_belly": {
+        "business_scrub": {
+          "n": "德库商人"
+        }
+      },
+      "lost_wood": {
+        "business_scrub": {
+          "n": "德库商人",
+          "h": "出售回复之心和小魔力瓶。"
+        },
+        "business_scrub_2": {
+          "n": "德库商人"
+        },
+        "business_scrub_3": {
+          "n": "德库商人",
+          "h": "出售德库果扩容。"
+        },
+        "business_scrub_4": {
+          "n": "德库商人",
+          "h": "出售箭和小魔力瓶。"
+        },
+        "business_scrub_7": {
+          "n": "德库商人",
+          "h": "出售德库树枝扩容。"
+        }
+      },
+      "shadow_temple": {
+        "business_scrub": {
+          "n": "德库商人",
+          "h": "出售绿药水、小魔力瓶和德库商人的种子。"
+        }
+      },
+      "hyrule_field": {
+        "business_scrub": {
+          "n": "德库商人",
+          "h": "出售心之碎片。"
+        },
+        "business_scrub_3": {
+          "n": "德库商人",
+          "h": "出售德库种子和小魔力瓶。"
+        },
+        "business_scrub_4": {
+          "n": "德库商人",
+          "h": "出售德库果、虫子和德库商人的种子。"
+        },
+        "business_scrub_5": {
+          "n": "德库商人",
+          "h": "出售炸弹和炸弹鼠。"
+        }
+      }
+    },
+    "thought": {
+      "bottom_of_the_well": {
+        "fairy_thought": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        }
+      },
+      "death_mountain_trail": {
+        "fairy_thought": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        }
+      },
+      "desert_colossus": {
+        "fairy_thought": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        }
+      },
+      "fire_temple": {
+        "fairy_thought": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        }
+      },
+      "forest_temple": {
+        "fairy_thought": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        }
+      },
+      "graveyard": {
+        "fairy_thought": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        }
+      },
+      "hyrule_field": {
+        "fairy_thought": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        },
+        "fairy_thought_2": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        },
+        "fairy_thought_3": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        },
+        "fairy_thought_4": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        },
+        "fairy_thought_5": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        },
+        "fairy_thought_6": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声：“我最喜欢把卢比摆成漂亮的图案了！尤其喜欢让它们飘在水洼里，或是藏在地洞深处……摆好以后，就算被别人拿走我也不介意。我已经玩得很开心啦，也让别人享受一下吧！”"
+        },
+        "fairy_thought_7": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        },
+        "fairy_thought_8": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        },
+        "fairy_thought_9": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        }
+      },
+      "ice_cavern": {
+        "fairy_thought": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        }
+      },
+      "lake_hylia": {
+        "fairy_thought": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        }
+      },
+      "lon_lon_ranch": {
+        "fairy_thought": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        },
+        "fairy_thought_2": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        }
+      },
+      "shadow_temple": {
+        "fairy_thought": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        }
+      },
+      "water_temple": {
+        "fairy_thought": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        }
+      },
+      "zora_river": {
+        "fairy_thought": {
+          "n": "妖精的心声",
+          "h": "和娜薇一起在这里阅读妖精的心声。"
+        }
+      }
+    },
+    "warp": {
+      "death_mountain_crater": {
+        "warp_pad_bolero_of_fire": {
+          "n": "传送台 · 火焰波莱罗舞曲",
+          "h": "演奏火焰波莱罗舞曲传送至此。"
+        }
+      },
+      "desert_colossus": {
+        "warp_pad_requiem_of_spirit": {
+          "n": "传送台 · 魂之安魂曲",
+          "h": "演奏魂之安魂曲传送至此。"
+        }
+      },
+      "graveyard": {
+        "warp_pad_nocturne_of_shadow": {
+          "n": "传送台 · 暗影夜曲",
+          "h": "演奏暗影夜曲传送至此。"
+        }
+      },
+      "lake_hylia": {
+        "warp_pad_serenade_of_water": {
+          "n": "传送台 · 水之小夜曲",
+          "h": "演奏水之小夜曲传送至此。"
+        }
+      },
+      "market": {
+        "warp_pad_prelude_of_light": {
+          "n": "传送台 · 光之前奏曲",
+          "h": "位于时之神殿内。演奏光之前奏曲传送至此。"
+        }
+      },
+      "sacred_forest_meadow": {
+        "warp_pad_minuet_of_forest": {
+          "n": "传送台 · 森林小步舞曲",
+          "h": "演奏森林小步舞曲传送至此。"
+        }
+      }
+    },
+    "gossip": {
+      "death_mountain_crater": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "death_mountain_trail": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "desert_colossus": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "dodongo_cavern": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "gerudo_valley": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "goron_city": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        },
+        "gossip_stone_2": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "graveyard": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "hyrule_castle": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        },
+        "gossip_stone_2": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "kokiri_forest": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        },
+        "gossip_stone_2": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        },
+        "gossip_stone_3": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "lost_wood": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "lake_hylia": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        },
+        "gossip_stone_2": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "market": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        },
+        "gossip_stone_2": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        },
+        "gossip_stone_3": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        },
+        "gossip_stone_4": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "sacred_forest_meadow": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        },
+        "gossip_stone_2": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        },
+        "gossip_stone_3": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "zora_domain": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "zora_fountain": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        },
+        "gossip_stone_2": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      },
+      "zora_river": {
+        "gossip_stone": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        },
+        "gossip_stone_2": {
+          "n": "传闻石",
+          "h": "在此吹奏陶笛召唤妖精之灵。"
+        }
+      }
+    },
+    "song": {
+      "death_mountain_crater": {
+        "bolero_of_fire": {
+          "n": "火焰波莱罗舞曲",
+          "h": "在死亡之山火山口向希克学习这首传送曲。"
+        }
+      },
+      "desert_colossus": {
+        "requiem_of_spirit": {
+          "n": "魂之安魂曲",
+          "h": "离开魂之神殿后向希克学习这首传送曲。"
+        }
+      },
+      "graveyard": {
+        "suns_song": {
+          "n": "太阳之歌",
+          "h": "进入王家墓穴，阅读碑文即可学会。大地图未绘制内部，因此标在墓穴入口。"
+        }
+      },
+      "hyrule_castle": {
+        "zeldas_lullaby": {
+          "n": "塞尔达摇篮曲",
+          "h": "见过塞尔达公主后，由英帕传授。"
+        }
+      },
+      "hyrule_field": {
+        "song_of_time": {
+          "n": "时之歌",
+          "h": "找回时之笛，从塞尔达的留言中学会这首歌。"
+        }
+      },
+      "ice_cavern": {
+        "serenade_of_water": {
+          "n": "水之小夜曲",
+          "h": "在冰之洞窟获得铁靴后，向希克学习这首传送曲。"
+        }
+      },
+      "kakariko_village": {
+        "song_of_storms": {
+          "n": "风暴之歌",
+          "h": "成年后向风车里的乐师展示陶笛。"
+        },
+        "nocturne_of_shadow": {
+          "n": "暗影夜曲",
+          "h": "卡卡利科村失火事件后向希克学习这首传送曲。"
+        }
+      },
+      "lake_hylia": {
+        "scarecrows_song": {
+          "n": "稻草人之歌",
+          "h": "幼年时为海利亚湖的稻草人吹奏自创曲调，成年后再吹奏一次。"
+        }
+      },
+      "lon_lon_ranch": {
+        "eponas_song": {
+          "n": "伊波娜之歌",
+          "h": "在荣蓉牧场向玛隆展示陶笛，学会她的歌。"
+        }
+      },
+      "market": {
+        "prelude_of_light": {
+          "n": "光之前奏曲",
+          "h": "返回时之神殿，向希克学习这首传送曲。标记在入口，实际在殿内学习。"
+        }
+      },
+      "sacred_forest_meadow": {
+        "minuet_of_forest": {
+          "n": "森林小步舞曲",
+          "h": "在森林圣地向希克学习这首传送曲。"
+        },
+        "sarias_song": {
+          "n": "萨莉亚之歌",
+          "h": "在森林圣地向萨莉亚学习这首歌。"
+        }
+      }
+    },
+    "cow": {
+      "gerudo_fortress": {
+        "cow": {
+          "n": "奶牛",
+          "h": "演奏伊波娜之歌获得牛奶。"
+        }
+      },
+      "gerudo_valley": {
+        "cow": {
+          "n": "奶牛",
+          "h": "演奏伊波娜之歌获得牛奶。"
+        }
+      },
+      "kakariko_village": {
+        "cow": {
+          "n": "奶牛",
+          "h": "演奏伊波娜之歌获得牛奶。"
+        }
+      },
+      "kokiri_forest": {
+        "cow_links_house": {
+          "n": "奶牛 · 林克的家",
+          "h": "获得伊波娜后，打破玛隆的障碍赛纪录即可获得奶牛。演奏伊波娜之歌可获得牛奶。"
+        }
+      },
+      "hyrule_field": {
+        "cow": {
+          "n": "奶牛",
+          "h": "演奏伊波娜之歌获得牛奶。"
+        },
+        "cow_2": {
+          "n": "奶牛",
+          "h": "演奏伊波娜之歌获得牛奶。"
+        }
+      }
+    },
+    "poe": {
+      "hyrule_field": {
+        "big_poe_west_of_the_ranch": {
+          "n": "大幽灵 · 牧场西侧",
+          "h": "沿荣蓉牧场西墙外侧寻找，大致与牧场水塔平齐。骑着伊波娜跃过此处引出大幽灵，射倒后装进瓶里，卖给城下町的幽灵收购人。",
+          "r": "伊波娜、妖精之弓、空瓶"
+        },
+        "big_poe_east_of_the_ranch": {
+          "n": "大幽灵 · 牧场东侧",
+          "h": "在荣蓉牧场东侧发光的倒树旁，从南边靠近。骑着伊波娜跃过此处引出大幽灵，射倒后装进瓶里，卖给城下町的幽灵收购人。",
+          "r": "伊波娜、妖精之弓、空瓶"
+        },
+        "big_poe_hill_south_of_kokiri_forest": {
+          "n": "大幽灵 · 科奇力森林南坡",
+          "h": "通往科奇力森林的小路南边的山坡上。骑着伊波娜跃过此处引出大幽灵，射倒后装进瓶里，卖给城下町的幽灵收购人。",
+          "r": "伊波娜、妖精之弓、空瓶"
+        },
+        "big_poe_south_of_the_ranch": {
+          "n": "大幽灵 · 牧场南侧",
+          "h": "荣蓉牧场南边，围栏与德库灌木树林之间，挂着灯笼的诡异树枝旁。骑着伊波娜跃过此处引出大幽灵，射倒后装进瓶里，卖给城下町的幽灵收购人。",
+          "r": "伊波娜、妖精之弓、空瓶"
+        },
+        "big_poe_ranch_road": {
+          "n": "大幽灵 · 牧场小路",
+          "h": "沿荣蓉牧场小路向入口前进，在挂着紫色灯笼的围栏旁。骑着伊波娜跃过此处引出大幽灵，射倒后装进瓶里，卖给城下町的幽灵收购人。",
+          "r": "伊波娜、妖精之弓、空瓶"
+        },
+        "big_poe_southwest_of_the_ranch": {
+          "n": "大幽灵 · 牧场西南侧",
+          "h": "海拉鲁平原西南部旱地与草地交界处，靠近荣蓉牧场的残塔。骑着伊波娜跃过此处引出大幽灵，射倒后装进瓶里，卖给城下町的幽灵收购人。",
+          "r": "伊波娜、妖精之弓、空瓶"
+        },
+        "big_poe_gerudo_valley_incline": {
+          "n": "大幽灵 · 格鲁德峡谷斜坡",
+          "h": "格鲁德峡谷以东，通往入口的斜坡上发光的矮墙旁。附近有鸟盘旋。骑着伊波娜跃过此处引出大幽灵，射倒后装进瓶里，卖给城下町的幽灵收购人。",
+          "r": "伊波娜、妖精之弓、空瓶"
+        },
+        "big_poe_lake_hylia_wetlands": {
+          "n": "大幽灵 · 海利亚湖湿地",
+          "h": "海利亚湖入口以东，湿地附近的倒树旁。骑着伊波娜跃过此处引出大幽灵，射倒后装进瓶里，卖给城下町的幽灵收购人。",
+          "r": "伊波娜、妖精之弓、空瓶"
+        },
+        "big_poe_castle_moat": {
+          "n": "大幽灵 · 城堡护城河",
+          "h": "沿着护城河，在城下町出口右边。骑着伊波娜跃过此处引出大幽灵，射倒后装进瓶里，卖给城下町的幽灵收购人。",
+          "r": "伊波娜、妖精之弓、空瓶"
+        },
+        "big_poe_castle_road_sign": {
+          "n": "大幽灵 · 城堡路标",
+          "h": "城下町外通往荣蓉牧场的路上，海拉鲁石质路标后方。骑着伊波娜跃过此处引出大幽灵，射倒后装进瓶里，卖给城下町的幽灵收购人。",
+          "r": "伊波娜、妖精之弓、空瓶"
+        }
+      }
+    }
+  },
+  "page": {
+    "preset": {
+      "l": "预设",
+      "h": "快速选择一套图标。原版使用游戏自带地图。收集品显示尚未获得的黄金骷髅蜘蛛和心之碎片。全部显示所有图标。全收集助手只显示未完成目标。更改下方选项后会切换为自定义。",
+      "vanilla": "原版",
+      "collectibles": "收集品",
+      "everything": "全部",
+      "helper": "全收集助手",
+      "custom": "自定义"
+    },
+    "section": {
+      "filters": "图标筛选",
+      "collectibles": "收集品",
+      "treasure": "宝物",
+      "places": "地点",
+      "people": "人物与礼物",
+      "map": "地图",
+      "pins": "标记"
+    },
+    "sectionOn": "已开启 {on}/{all}",
+    "choices": {
+      "read": {
+        "0": "全部",
+        "1": "未阅读",
+        "2": "关闭"
+      },
+      "prizes": {
+        "0": "全部",
+        "1": "还有奖品",
+        "2": "关闭",
+        "3": "跟随游戏"
+      },
+      "collect": {
+        "0": "全部",
+        "1": "未收集",
+        "2": "关闭",
+        "3": "跟随游戏"
+      },
+      "defeat": {
+        "0": "全部",
+        "1": "未击败",
+        "2": "关闭",
+        "3": "跟随游戏"
+      },
+      "plant": {
+        "0": "全部",
+        "1": "未种植",
+        "2": "关闭"
+      },
+      "open": {
+        "0": "全部",
+        "1": "未开启",
+        "2": "关闭",
+        "3": "跟随游戏"
+      },
+      "clear": {
+        "0": "全部",
+        "1": "未完成",
+        "2": "关闭"
+      },
+      "learn": {
+        "0": "全部",
+        "1": "未学会",
+        "2": "关闭"
+      },
+      "get": {
+        "0": "全部",
+        "1": "未领取",
+        "2": "关闭"
+      },
+      "buy": {
+        "0": "全部",
+        "1": "未购买",
+        "2": "关闭"
+      },
+      "minimap": {
+        "0": "与大地图相同",
+        "1": "待完成",
+        "2": "仅标记",
+        "3": "关闭",
+        "4": "跟随游戏"
+      },
+      "navi": {
+        "0": "关闭",
+        "1": "提醒 1",
+        "2": "提醒 2",
+        "3": "提醒 3",
+        "4": "提醒 4",
+        "5": "提醒 5",
+        "6": "注意 1",
+        "7": "注意 2",
+        "8": "开心 1",
+        "9": "开心 2",
+        "10": "兴奋 1",
+        "11": "兴奋 2",
+        "12": "兴奋 3",
+        "13": "兴奋 4",
+        "14": "惊讶 1",
+        "15": "惊讶 2",
+        "16": "惊讶 3",
+        "17": "惊讶 4",
+        "18": "赞叹 1",
+        "19": "赞叹 2",
+        "20": "赞叹长音 1",
+        "21": "赞叹长音 2",
+        "22": "失望 1",
+        "23": "失望 2",
+        "24": "难过 1",
+        "25": "难过 2",
+        "26": "生气 1",
+        "27": "生气 2"
+      },
+      "tablets": {
+        "0": "开启",
+        "2": "关闭",
+        "3": "跟随游戏"
+      },
+      "pinhints": {
+        "0": "关闭",
+        "1": "接近时",
+        "2": "到达时",
+        "3": "接近和到达时"
+      },
+      "marks": {
+        "0": "两张地图",
+        "1": "仅大地图",
+        "2": "仅小地图",
+        "3": "关闭"
+      }
+    },
+    "opt": {
+      "hide_done": {
+        "l": "隐藏已完成目标",
+        "h": "隐藏已收集或已完成的目标，地点仍按各自的设置显示。"
+      },
+      "skulls": {
+        "l": "黄金骷髅蜘蛛",
+        "h": "跟随游戏时仅显示已收集目标的原版勾号。选择“未收集”只显示遗漏的目标。"
+      },
+      "hearts": {
+        "l": "心之碎片",
+        "h": "跟随游戏时仅显示已收集目标的原版勾号。选择“未收集”只显示遗漏的目标。"
+      },
+      "containers": {
+        "l": "心之容器",
+        "h": "各首领掉落的心之容器。选择“未收集”只显示尚未拾取的容器。"
+      },
+      "poes": {
+        "l": "大幽灵",
+        "h": "海拉鲁平原上大幽灵的出没地点。选择“未击败”只显示尚未捕获的目标。"
+      },
+      "beans": {
+        "l": "魔法豆种植点",
+        "h": "可种植魔法豆的松软土壤。选择“未种植”只显示尚未种豆的地点。"
+      },
+      "thoughts": {
+        "l": "妖精的心声",
+        "h": "娜薇有话要说的地点。选择“未阅读”只显示未读的内容。"
+      },
+      "silvers": {
+        "l": "银卢比",
+        "h": "迷宫里的银卢比。选择“未收集”只显示尚未拾取的卢比。"
+      },
+      "chests": {
+        "l": "宝箱",
+        "h": "包括迷宫在内的所有宝箱。跟随游戏时，取得迷宫罗盘后显示原版宝箱图标。选择“未开启”只显示尚未打开的宝箱。"
+      },
+      "grottos": {
+        "l": "地下洞穴",
+        "h": "指向洞口可查看洞内物品。选择“未完成”只显示还有目标的洞穴。"
+      },
+      "songs": {
+        "l": "歌曲",
+        "h": "林克学习歌曲的地点。选择“未学会”只显示尚未掌握的歌曲。"
+      },
+      "warps": {
+        "l": "传送台",
+        "h": "林克演奏传送曲后到达的地方。"
+      },
+      "fairies": {
+        "l": "大妖精之泉",
+        "h": "跟随游戏时只显示已发现的泉水。选择“还有奖品”只显示尚未领取礼物的泉水。"
+      },
+      "shops": {
+        "l": "商店",
+        "h": "商店和其他购物地点。跟随游戏时只显示已发现的地点。选择“还有奖品”只显示仍可购买面具、衣服、魔法豆等限购物品的商店。"
+      },
+      "minigames": {
+        "l": "小游戏",
+        "h": "射击、赛跑、钓鱼等小游戏。跟随游戏时只显示已发现的地点。选择“还有奖品”只显示仍有奖品可赢的游戏。"
+      },
+      "others": {
+        "l": "其他地点",
+        "h": "其他值得一去的地点。跟随游戏时只显示已发现的地点。选择“还有奖品”只显示还有物品可拿的地点。"
+      },
+      "gifts": {
+        "l": "赠礼人物",
+        "h": "指向人物可查看赠礼。选择“未领取”只显示还能送你礼物的人。"
+      },
+      "scrubs": {
+        "l": "德库商人",
+        "h": "指向商人可查看商品。选择“未购买”只显示还有限购物品出售的商人。"
+      },
+      "cows": {
+        "l": "奶牛",
+        "h": "能挤出牛奶的奶牛。"
+      },
+      "gossips": {
+        "l": "传闻石",
+        "h": "能听到传闻的石头。"
+      },
+      "hints": {
+        "l": "获取提示",
+        "h": "在地图信息栏显示每个目标的获取方法。"
+      },
+      "pins_hud": {
+        "l": "标记列表",
+        "h": "游玩时在左下角显示标记列表和前往目标的方向。"
+      },
+      "pins_marker": {
+        "l": "目标指示",
+        "h": "接近标记时在目标上方显示指示。"
+      },
+      "pin_marks": {
+        "l": "标记特效",
+        "h": "为已标记的图标添加光晕和娜薇。可在暂停地图、游戏小地图或两者上显示，也可全部关闭。"
+      },
+      "pins_auto": {
+        "l": "到达后移除标记",
+        "h": "到达标记地点或取得物品后自动移除标记。"
+      },
+      "pins_many": {
+        "l": "最多五个标记",
+        "h": "关闭后同时只能保留一个标记。"
+      },
+      "this_age": {
+        "l": "仅显示当前年龄可完成的目标",
+        "h": "隐藏只有另一年龄才能获取的目标。"
+      },
+      "minimap": {
+        "l": "小地图",
+        "h": "选择小地图显示的图标：与大地图相同、跟随游戏、仅待完成目标、仅标记或全部关闭。"
+      },
+      "totals": {
+        "l": "已收集 / 总数",
+        "h": "在世界地图和各区域标题处显示黄金骷髅蜘蛛和心之碎片的收集数量与总数，效果与通关后相同。"
+      },
+      "navi_near": {
+        "l": "接近标记时的娜薇语音",
+        "h": "选择接近标记时播放的语音。选择时可试听。"
+      },
+      "navi_arrive": {
+        "l": "到达标记时的娜薇语音",
+        "h": "选择到达标记时播放的语音。选择时可试听。"
+      },
+      "bosses": {
+        "l": "首领房间",
+        "h": "迷宫地图上的首领房间。跟随游戏时需取得罗盘。选择“未击败”时，无论有无罗盘都只显示未击败的首领。"
+      },
+      "tablets": {
+        "l": "水之神殿石碑",
+        "h": "在水之神殿演奏塞尔达摇篮曲改变水位的三处地点。跟随游戏时需取得罗盘。"
+      },
+      "pin_hints": {
+        "l": "标记提示",
+        "h": "选择在接近、到达或这两个时机显示标记的获取提示。"
+      }
+    }
+  },
+  "debug": {
+    "elsewhere": "按 F8 打开模组检查器，查看错误、日志和帧时间图。",
+    "report": {
+      "l": "将报告写入日志",
+      "h": "将本页内容集中写入游戏日志，便于反馈问题。不包含文件路径。",
+      "done": "已写入日志。",
+      "title": "英雄编年史报告"
+    },
+    "tabs": {
+      "map": "当前地图",
+      "data": "地图数据",
+      "pins": "标记"
+    },
+    "tile": {
+      "script": "脚本耗时",
+      "data": "地图数据",
+      "map": "当前地图",
+      "pins": "标记",
+      "navi": "娜薇",
+      "permissions": "权限"
+    },
+    "data": {
+      "ready": "就绪",
+      "reading": "正在读取 {done}%",
+      "failed": "失败",
+      "waiting": "尚未阅读",
+      "counts": "{rows} 行，{pages} 页",
+      "saved": "使用上次启动时保存的副本。",
+      "read": "本次启动时从游戏读取。",
+      "why": {
+        "none": "尚无已保存的副本。",
+        "game": "游戏、Longshot、语言或模组文件有变动。",
+        "mod": "模组的地图生成程序有变动。",
+        "broken": "已保存的副本不完整。",
+        "asked": "在本页手动请求。",
+        "unreadable": "Longshot 拒绝提供保存的副本。"
+      },
+      "partial": "游戏提供的数据不完整，仅本次使用，不予保存。",
+      "took": "读取耗时 {s} 秒。",
+      "stopped": "已停止：{error}",
+      "names": "游戏名称已读取 {read}/{all}。",
+      "namesReading": "游戏名称已读取 {read}/{all}，仍在读取。",
+      "unnamed": "无名称：{ids}",
+      "again": {
+        "l": "重新读取地图数据",
+        "h": "丢弃已保存的副本，像首次启动一样立即从游戏读取地图数据。"
+      },
+      "readingNow": "读取中"
+    },
+    "map": {
+      "none": "当前未打开地图。请打开暂停地图或进入游戏区域。",
+      "name": "{name}（{page}）",
+      "floor": "{name}，自下往上第 {n} 层",
+      "screen": {
+        "pause": "暂停地图",
+        "minimap": "小地图"
+      },
+      "icons": "{n} 个图标，{refused} 个被拒绝",
+      "refused": "Longshot 拒绝了此画面上次提交的标记。",
+      "head": {
+        "kind": "类别",
+        "page": "本页数量",
+        "shown": "已显示",
+        "done": "已完成",
+        "hidden": "已隐藏"
+      },
+      "game": "本页原版图标",
+      "gameNone": "游戏尚未提供本页图标。",
+      "gameIcon": "{kind}：显示 {shown}，隐藏 {hidden}",
+      "gameKinds": {
+        "chest": "宝箱",
+        "skull": "黄金骷髅蜘蛛",
+        "heart": "心之碎片",
+        "boss": "首领房间",
+        "tablet": "石碑",
+        "facility": "地点",
+        "other": "其他"
+      },
+      "totals": {
+        "on": "计数器：显示总数",
+        "off": "计数器：跟随游戏"
+      },
+      "refusals": "Longshot 拒绝的请求",
+      "noRefusals": "没有请求被拒绝。",
+      "every": {
+        "l": "列出本页全部图标",
+        "h": "列出本页最多 {n} 个图标及控制其显示的设置。"
+      },
+      "cols": {
+        "name": "名称",
+        "kind": "类别",
+        "floor": "楼层",
+        "done": "已完成",
+        "pinned": "已标记",
+        "setting": "对应设置"
+      },
+      "iconsOff": "模组图标已关闭",
+      "otherAge": "仅限另一年龄"
+    },
+    "pins": {
+      "head": {
+        "area": "区域",
+        "pins": "标记",
+        "done": "已完成"
+      },
+      "none": "没有标记。",
+      "dropped": "加载时移除了 {n} 个标记，对应页面或地点已不存在。",
+      "here": "当前区域有 {n} 个"
+    },
+    "navi": {
+      "ready": "就绪",
+      "waiting": "等待 {s} 秒",
+      "silent": "尚未发声"
+    },
+    "permissions": {
+      "held": "{held}/{all}",
+      "all": "已全部授权",
+      "missing": "缺少：{names}"
+    },
+    "more": "另有 {n} 项",
+    "yes": "是",
+    "no": "否",
+    "on": "开启",
+    "off": "关闭",
+    "kinds": {
+      "skull": "黄金骷髅蜘蛛",
+      "heart": "心之碎片",
+      "chest": "宝箱",
+      "grotto": "地下洞穴",
+      "scrub": "德库灌木",
+      "cow": "奶牛",
+      "gossip": "传闻石",
+      "bean": "种植点",
+      "poe": "大幽灵",
+      "song": "歌曲",
+      "warp": "传送",
+      "container": "心之容器",
+      "thought": "心声",
+      "silver": "银卢比",
+      "gift": "礼物",
+      "place": "地点"
+    },
+    "script": {
+      "measuring": "测量中…",
+      "ms": "{ms} 毫秒",
+      "sub": "平均 {average} 毫秒，最高 {most} 毫秒",
+      "limits": "超过 {warned} 毫秒警告，超过 {stopped} 毫秒停止",
+      "counted": "{limits}。本页打开时，绘制页面的时间也计入脚本耗时。"
+    }
+  },
+  "Hero's Chronicle icons on the map": "地图上的英雄编年史图标",
+  "Turns the mod's icons on the map on or off. Off: the game's own map. Pick which icons on the mod's own page.": "开启或关闭模组图标。关闭后恢复原版地图。可在模组页面选择图标。",
+  "Switch the icons on / off": "切换图标显示",
+  "Turns the mod's map icons on or off.": "显示或隐藏模组的地图图标。",
+  "Show / hide the pin list": "显示或隐藏标记列表",
+  "Shows or hides your pin list while you play.": "在游戏中切换标记列表的显示状态。"
+}
