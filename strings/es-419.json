@@ -1509,41 +1509,51 @@
     "chest": {
       "bottom_of_the_well": {
         "map_chest": {
-          "n": "Cofre grande - mapa del calabozo"
+          "n": "Cofre grande - mapa del calabozo",
+          "h": "En el sótano 2, junto a las charcas verdes. Vuela las rocas de la esquina del pasillo."
         },
         "lenses_of_truth_chest": {
-          "n": "Cofre grande - lentes de la verdad"
+          "n": "Cofre grande - lentes de la verdad",
+          "h": "En el extremo norte de la sala de la Mano Muerta, tras derrotarla."
         },
         "chest_down_below_front_center": {
-          "n": "Cofre - rupia azul"
+          "n": "Cofre - rupia azul",
+          "h": "En la sala principal, abajo, en el foso central."
         },
         "underwater_chest_front": {
-          "n": "Cofre - rupia azul"
+          "n": "Cofre - rupia azul",
+          "h": "Bajo el agua, al este, junto a la escalera y la puerta enrejada."
         },
         "chest_behind_a_false_wall_bottom_right": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "Cruza la pared falsa de abajo a la derecha, junto a un candelabro de calavera. Sin lentes."
         },
         "chest_behind_a_false_wall_front_left": {
-          "n": "Cofre - rupia roja"
+          "n": "Cofre - rupia roja",
+          "h": "Cruza la pared falsa del frente a la izquierda, junto a un candelabro de calavera. Sin lentes."
         },
         "fire_keese_chest": {
           "n": "Cofre - escudo deku",
           "h": "Guarda otra cosa si ya tienes uno."
         },
         "central_skulltula_chest": {
-          "n": "Cofre - rupia azul"
+          "n": "Cofre - rupia azul",
+          "h": "En la sala central, junto al candelabro de calavera. Derrota antes a la Skulltula gigante."
         },
         "chest_behind_a_false_wall_back_left": {
-          "n": "Cofre - rupia roja"
+          "n": "Cofre - rupia roja",
+          "h": "Cruza la pared falsa del fondo a la izquierda, junto a una cara tallada. Sin lentes."
         },
         "compass_chest": {
           "n": "Cofre grande - brújula"
         },
         "chest_before_dead_hand": {
-          "n": "Cofre - bulbo mercader"
+          "n": "Cofre - bulbo mercader",
+          "h": "En el extremo norte, junto a la cara tallada, antes de la sala de la Mano Muerta."
         },
         "invisible_chest": {
           "n": "Cofre invisible - rupia púrpura",
+          "h": "En la sala norte, sobre la reja del foso que brilla. Solo se ve con los lentes.",
           "r": "Lentes de la verdad"
         }
       },
@@ -1557,7 +1567,8 @@
       },
       "death_mountain_trail": {
         "mountain_trail_chest": {
-          "n": "Cofre - bulbo mercader"
+          "n": "Cofre - bulbo mercader",
+          "h": "Tras la pared agrietada, en lo alto del inicio del sendero, del lado de Kakariko."
         }
       },
       "desert_colossus": {
@@ -1565,24 +1576,30 @@
           "n": "Cofre - rupia púrpura"
         },
         "silver_gauntlets_chest": {
-          "n": "Cofre grande - guantes de plata"
+          "n": "Cofre grande - guantes de plata",
+          "h": "Afuera, en la mano derecha de la estatua. Pasa al nudillo de hierro de la parte de niño."
         },
         "mirror_shield_chest": {
-          "n": "Cofre grande - escudo espejo"
+          "n": "Cofre grande - escudo espejo",
+          "h": "Afuera, en la mano izquierda de la estatua. Pasa al nudillo de hierro de la parte adulta."
         }
       },
       "dodongo_cavern": {
         "hall_alcove_chest": {
-          "n": "Cofre - rupia azul"
+          "n": "Cofre - rupia azul",
+          "h": "En la cornisa oeste de la sala principal. Rompe la segunda pared agrietada con una flor bomba."
         },
         "map_chest": {
-          "n": "Cofre grande - mapa del calabozo"
+          "n": "Cofre grande - mapa del calabozo",
+          "h": "En la cornisa oeste de la sala de lava. Rompe con una flor bomba la pared que vigila el Beamos."
         },
         "lower_lizalfos_chest": {
-          "n": "Cofre - rupia roja"
+          "n": "Cofre - rupia roja",
+          "h": "En la plataforma lateral de la primera arena, junto a la lava. Derrota a los dos Lizalfos."
         },
         "compass_chest": {
-          "n": "Cofre grande - brújula"
+          "n": "Cofre grande - brújula",
+          "h": "En la sala oeste de los Armos. Una flor bomba en el Armos vivo rompe la pared."
         },
         "bomb_flower_platform_chest": {
           "n": "Cofre - escudo deku",
@@ -1593,101 +1610,132 @@
           "h": "Guarda otra cosa si ya tienes uno."
         },
         "upper_lizalfos_chest": {
-          "n": "Cofre - bulbo mercader"
+          "n": "Cofre - bulbo mercader",
+          "h": "Derrota a los dos Lizalfos del piso superior: el cofre aparece en su pedestal."
         },
         "bomb_bag_chest": {
-          "n": "Cofre grande - saco de bombas"
+          "n": "Cofre grande - saco de bombas",
+          "h": "En el piso superior, tras las dos plataformas de fuego. Dispara a los ojos y salta."
         },
         "staircase_niche_chest": {
-          "n": "Cofre - bulbo mercader"
+          "n": "Cofre - bulbo mercader",
+          "h": "Sobre la escalera junto a los peldaños gigantes. Sube con una bomba y rompe la pared."
         }
       },
       "fire_temple": {
         "boss_key_chest": {
-          "n": "Cofre de la gran llave"
+          "n": "Cofre de la gran llave",
+          "h": "En la celda del último goron, en la planta baja, al norte de la entrada."
         },
         "flare_dancer_chest": {
-          "n": "Cofre - rupia roja"
+          "n": "Cofre - rupia roja",
+          "h": "En la planta baja, al norte. Derrota al bailafuego."
         },
         "chest_near_the_boss": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la celda goron de la sala de lava con la puerta del jefe, al oeste de la entrada."
         },
         "big_lava_room_chest_behind_the_cracked_wall": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la celda goron del sureste de la gran sala de lava, tras una pared agrietada."
         },
         "big_lava_room_chest_open_lower_door": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la celda goron del noreste de la gran sala de lava, tras la puerta baja abierta."
         },
         "boulder_maze_shortcut_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la celda goron del lado este del laberinto de rocas."
         },
         "highest_goron_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la celda del goron que está más arriba, en el lado oeste."
         },
         "flame_wall_room_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la celda goron de la sala de los muros de fuego."
         },
         "boulder_maze_side_room_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la celda goron de la sala lateral norte del laberinto, tras una pared agrietada."
         },
         "compass_chest_red_room": {
-          "n": "Cofre grande - brújula"
+          "n": "Cofre grande - brújula",
+          "h": "En la sala roja tras la puerta tallada con cerradura, al nivel del laberinto de rocas."
         },
         "boulder_maze_lower_chest": {
-          "n": "Cofre grande - mapa del calabozo"
+          "n": "Cofre grande - mapa del calabozo",
+          "h": "En el hueco del extremo sur del laberinto de rocas, en el nivel inferior."
         },
         "boulder_maze_upper_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la celda goron del nivel superior del laberinto de rocas."
         },
         "purple_rupee_chest_on_the_three_chest_ledge": {
-          "n": "Cofre - rupia púrpura"
+          "n": "Cofre - rupia púrpura",
+          "h": "En la sala superior, pisa el interruptor y engánchate al pilar que sube. Cofre oeste."
         },
         "red_rupee_chest_on_the_three_chest_ledge_away_from_the_pillar": {
-          "n": "Cofre - rupia roja"
+          "n": "Cofre - rupia roja",
+          "h": "En la sala superior, pisa el interruptor y engánchate al pilar que sube. Cofre este."
         },
         "red_rupee_chest_on_the_three_chest_ledge_by_the_pillar": {
-          "n": "Cofre - rupia roja"
+          "n": "Cofre - rupia roja",
+          "h": "En la sala superior, pisa el interruptor y engánchate al pilar que sube. Cofre sur."
         },
         "megaton_hammer_chest": {
-          "n": "Cofre grande - Martillo Megatón"
+          "n": "Cofre grande - Martillo Megatón",
+          "h": "En el último piso, en el extremo oeste, junto a las estatuas."
         }
       },
       "forest_temple": {
         "basement_chest": {
-          "n": "Cofre - 10 flechas"
+          "n": "Cofre - 10 flechas",
+          "h": "En la sala redonda de vitrales del sótano 2, tras las cuatro Poes. Resuelve el ojo helado."
         },
         "well_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En el sótano 1, al final del pasillo del pozo, junto a la escalera."
         },
         "raised_island_courtyard_chest": {
-          "n": "Cofre grande - mapa del calabozo"
+          "n": "Cofre grande - mapa del calabozo",
+          "h": "En la isla elevada del estanque del patio, a la salida del pozo. El blanco está a la izquierda."
         },
         "falling_ceiling_room_chest": {
-          "n": "Cofre"
+          "n": "Cofre",
+          "h": "En la sala del techo que cae, en el ala este de la planta baja."
         },
         "first_stalfos_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la sala al final de la escalera, al norte del salón central. Derrota a los dos Stalfos."
         },
         "floormaster_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En el balcón del ala oeste, la primera puerta a la derecha. Derrota al Floormaster."
         },
         "fairy_bow_chest": {
-          "n": "Cofre grande - Arco de las Hadas"
+          "n": "Cofre grande - Arco de las Hadas",
+          "h": "Arriba, al norte, entre las salas de Jo y Beth. Derrota a las oleadas de Stalfos."
         },
         "red_poe_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "Arriba, al noroeste, en la sala de Jo. Dispara a los tres cuadros y derrótala."
         },
         "blue_poe_chest": {
-          "n": "Cofre grande - brújula"
+          "n": "Cofre grande - brújula",
+          "h": "Arriba, al noreste, en la sala de Beth. Dispara a los tres cuadros y derrótala."
         },
         "eye_switch_chest": {
-          "n": "Cofre - rupia púrpura"
+          "n": "Cofre - rupia púrpura",
+          "h": "En la sala oeste del bloque. Dispara al ojo tras la reja y baja por la escalera."
         },
         "first_room_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la primera sala, en la cornisa sobre las enredaderas a la izquierda de la entrada."
         },
         "boss_key_chest": {
-          "n": "Cofre de la gran llave"
+          "n": "Cofre de la gran llave",
+          "h": "En el pasillo retorcido, arriba al noroeste, una vez enderezado. Dispara al ojo."
         }
       },
       "gerudo_fortress": {
@@ -1713,7 +1761,8 @@
           "n": "Cofre - bulbo mercader"
         },
         "gerudo_valley_chest": {
-          "n": "Cofre - rupia roja"
+          "n": "Cofre - rupia roja",
+          "h": "Pasando el puente, en el lado sur. Rompe las rocas que lo rodean."
         }
       },
       "goron_city": {
@@ -1726,16 +1775,20 @@
           "h": "Corta los carteles en cualquier otro orden. Cuando salga un cofre, sal de Ciudad Goron y vuelve por el otro."
         },
         "maze_left_chest": {
-          "n": "Cofre - rupia roja"
+          "n": "Cofre - rupia roja",
+          "h": "En el extremo sur del laberinto de rocas de arriba. Rompe las rocas con el Martillo Megatón."
         },
         "maze_center_side_chest": {
-          "n": "Cofre - rupia azul"
+          "n": "Cofre - rupia azul",
+          "h": "En el laberinto de rocas de arriba. Vuela la pared junto a la piedra chismosa: el del sur."
         },
         "maze_center_chest": {
-          "n": "Cofre - rupia azul"
+          "n": "Cofre - rupia azul",
+          "h": "En el laberinto de rocas de arriba. Vuela la pared junto a la piedra chismosa: el del norte."
         },
         "maze_right_chest": {
-          "n": "Cofre - rupia púrpura"
+          "n": "Cofre - rupia púrpura",
+          "h": "En el extremo norte del laberinto de rocas de arriba. Levanta las rocas plateadas."
         }
       },
       "graveyard": {
@@ -1750,7 +1803,8 @@
       },
       "hounted_wasteland": {
         "haunted_wasteland_chest": {
-          "n": "Cofre - bulbo mercader"
+          "n": "Cofre - bulbo mercader",
+          "h": "Enciende los dos candelabros y el cofre caerá."
         }
       },
       "hyrule_field": {
@@ -1761,7 +1815,8 @@
           "n": "Cofre - rupia roja"
         },
         "south_poe_chest": {
-          "n": "Cofre - rupia roja"
+          "n": "Cofre - rupia roja",
+          "h": "Junto a los árboles del extremo sur de la llanura, donde aparece un Poe."
         },
         "southwest_poe_chest": {
           "n": "Cofre - rupia roja"
@@ -1769,17 +1824,20 @@
       },
       "ice_cavern": {
         "compass_chest": {
-          "n": "Cofre grande - brújula"
+          "n": "Cofre grande - brújula",
+          "h": "En la salita al este de las cuchillas giratorias. Derrite el hielo rojo con fuego azul."
         },
         "block_ledge_chest": {
-          "n": "Cofre - rupia roja"
+          "n": "Cofre - rupia roja",
+          "h": "En la cornisa de la sala de los bloques deslizantes. Cruza el puente de bloques del tiempo."
         },
         "iron_boots_chest": {
           "n": "Cofre - botas de hierro",
           "h": "Abre el cofre para conseguir las botas de hierro. Después, Sheik te enseña la Serenata del agua."
         },
         "map_chest": {
-          "n": "Cofre grande - mapa del calabozo"
+          "n": "Cofre grande - mapa del calabozo",
+          "h": "En el camino de arriba, pasando el primer fuego azul. Derrite el hielo rojo que lo cubre."
         }
       },
       "inside_ganon_castle": {
@@ -1790,36 +1848,46 @@
       },
       "inside_jabu_jabu_belly": {
         "map_chest": {
-          "n": "Cofre grande - mapa del calabozo"
+          "n": "Cofre grande - mapa del calabozo",
+          "h": "En la cornisa este de la gran poza del sótano 1. Pisa el interruptor para subir el agua."
         },
         "pot_island_chest": {
-          "n": "Cofre - rupia roja"
+          "n": "Cofre - rupia roja",
+          "h": "En la isla de vasijas, al oeste del sótano 1. Aturde la plataforma eléctrica para cruzar."
         },
         "compass_chest": {
-          "n": "Cofre grande - brújula"
+          "n": "Cofre grande - brújula",
+          "h": "En la sala del extremo norte de la planta baja. Revienta los 9 Shaboms."
         },
         "boomerang_chest": {
-          "n": "Cofre grande - búmeran"
+          "n": "Cofre grande - búmeran",
+          "h": "Rama izquierda del pasillo. Deja a Ruto en el interruptor y derrota a los 4 stinger."
         }
       },
       "inside_the_deku_tree": {
         "basement_chest": {
-          "n": "Cofre - tres palos deku"
+          "n": "Cofre - tres palos deku",
+          "h": "En el sótano 1, en la cornisa de la antorcha, a la derecha de la reja. Quema las telarañas."
         },
         "map_chest": {
-          "n": "Cofre grande - mapa del calabozo"
+          "n": "Cofre grande - mapa del calabozo",
+          "h": "En la cornisa del piso 1, sobre la gran telaraña. Trepa las enredaderas y ve a la derecha."
         },
         "fairy_slingshot_chest": {
-          "n": "Cofre grande - resortera de las Hadas"
+          "n": "Cofre grande - resortera de las Hadas",
+          "h": "En el piso 1, pasando la sala del matorral deku. Salta a la plataforma del fondo."
         },
         "slingshot_room_side_chest": {
-          "n": "Cofre - tres nueces deku"
+          "n": "Cofre - tres nueces deku",
+          "h": "En el piso 1, en la sala de la resortera. Trepa las enredaderas de la pared derecha."
         },
         "compass_chest": {
-          "n": "Cofre grande - brújula"
+          "n": "Cofre grande - brújula",
+          "h": "En el piso 2, golpea el interruptor junto a la puerta: suben plataformas. Salta por ellas."
         },
         "compass_room_side_chest": {
-          "n": "Cofre - tres nueces deku"
+          "n": "Cofre - tres nueces deku",
+          "h": "En el piso 2, en la sala de la brújula. Trepa las enredaderas de la pared derecha."
         }
       },
       "kakariko_village": {
@@ -1852,7 +1920,8 @@
       },
       "lost_wood": {
         "bridge_chest": {
-          "n": "Cofre - rupia púrpura"
+          "n": "Cofre - rupia púrpura",
+          "h": "Ve dos veces a la izquierda. De adulto, sube con la planta a la cornisa sobre el mercader."
         }
       },
       "lake_hylia": {
@@ -1862,7 +1931,8 @@
       },
       "lon_lon_ranch": {
         "tower_chest": {
-          "n": "Cofre - bulbo mercader"
+          "n": "Cofre - bulbo mercader",
+          "h": "En lo alto de la torre en ruinas del suroeste."
         }
       },
       "sacred_forest_meadow": {
@@ -1875,79 +1945,101 @@
       },
       "shadow_temple": {
         "spiked_walls_room_left_chest": {
-          "n": "Cofre - frasco mágico grande"
+          "n": "Cofre - frasco mágico grande",
+          "h": "En la sala de las paredes de púas, a la izquierda."
         },
         "invisible_floormaster_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la sala sur del laberinto de muros invisibles. Derrota al Floormaster."
         },
         "boss_key_chest": {
-          "n": "Cofre de la gran llave"
+          "n": "Cofre de la gran llave",
+          "h": "Tras la puerta encadenada junto al laberinto de muros invisibles. Quema la pared de púas."
         },
         "wind_hint_chest": {
           "n": "Cofre invisible - bulbo mercader",
+          "h": "El cofre es invisible. Búscalo con los lentes.",
           "r": "Lentes de la verdad"
         },
         "chest_guarded_by_enemies_after_the_wind": {
-          "n": "Cofre - rupia verde"
+          "n": "Cofre - rupia verde",
+          "h": "En la sala tras el pasillo de los ventiladores. Derrota a los dos Gibdos: el cofre oeste."
         },
         "hidden_chest_after_the_wind": {
           "n": "Cofre invisible - llave pequeña",
+          "h": "En la sala tras los ventiladores, al este. Rompe la roca agrietada: es invisible.",
           "r": "Lentes de la verdad"
         },
         "falling_spikes_room_lower_chest": {
-          "n": "Cofre - rupia roja"
+          "n": "Cofre - rupia roja",
+          "h": "En la sala de las púas que caen, abajo."
         },
         "invisible_blades_room_visible_chest": {
-          "n": "Cofre - rupia roja"
+          "n": "Cofre - rupia roja",
+          "h": "Después del Like like, en el lado norte."
         },
         "invisible_blades_room_invisible_chest": {
           "n": "Cofre invisible - rupia roja",
+          "h": "Después del Like like, en el lado sur. Solo se ve con los lentes.",
           "r": "Lentes de la verdad"
         },
         "falling_spikes_room_upper_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la sala de las púas que caen. Encaja debajo el bloque invisible y sube al interruptor."
         },
         "first_silver_rupees_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En el sureste de la sala de la guadaña. Recoge las cinco rupias plateadas."
         },
         "compass_chest": {
-          "n": "Cofre grande - brújula"
+          "n": "Cofre grande - brújula",
+          "h": "En la sala del Beamos, tras la pared falsa de la derecha. Derrota a los dos Gibdos."
         },
         "hover_boots_chest": {
-          "n": "Cofre grande - botas voladoras"
+          "n": "Cofre grande - botas voladoras",
+          "h": "Al oeste de la sala de la Mano Muerta, tras derrotarla. Una bomba en su sombra la hace salir."
         },
         "map_chest": {
-          "n": "Cofre grande - mapa del calabozo"
+          "n": "Cofre grande - mapa del calabozo",
+          "h": "En la sala tras la pared falsa. Derrota al Redead y a los Keese."
         }
       },
       "spirit_temple": {
         "starting_right_chest_as_an_adult": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "Por la puerta derecha. Recoge las rupias plateadas entre las rocas rodantes y sigue."
         },
         "first_torches_chest_as_a_child": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la sala de rupias plateadas. Recógelas para bajar el puente y enciende las antorchas."
         },
         "bridge_chest_as_a_child": {
           "n": "Cofre - escudo deku",
           "h": "Guarda otra cosa si ya tienes uno."
         },
         "compass_chest": {
-          "n": "Cofre grande - brújula"
+          "n": "Cofre grande - brújula",
+          "h": "En la sala de arena, puerta izquierda. Toca el Arrullo de Zelda sobre la Trifuerza."
         },
         "map_chest": {
-          "n": "Cofre grande - mapa del calabozo"
+          "n": "Cofre grande - mapa del calabozo",
+          "h": "Al pie de la estatua de la diosa. Enciende las antorchas que tiene delante."
         },
         "north_climb_chest_as_a_child": {
-          "n": "Cofre - cinco bombuchus"
+          "n": "Cofre - cinco bombuchus",
+          "h": "En la sala oeste del Lizalfos. Derrótalo y golpea el cristal de arriba."
         },
         "first_mirror_left_chest": {
-          "n": "Cofre - cinco bombas"
+          "n": "Cofre - cinco bombas",
+          "h": "En la sala del espejo. Gira el espejo hacia el interruptor solar de la izquierda."
         },
         "hand_chest_statue_room": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la palma oeste de la estatua. Toca el Arrullo de Zelda en la marca de la otra."
         },
         "chest_near_the_four_armos": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En el piso 3, en la sala este de los cuatro Armos. Refleja la luz al interruptor solar."
         },
         "corridor_invisible_chest_left": {
           "n": "Cofre invisible - rupia roja",
@@ -1958,47 +2050,59 @@
           "r": "Lentes de la verdad"
         },
         "sun_block_room_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En el piso 3, sala oeste del Beamos. Recoge las rupias y empuja el bloque solar a la luz."
         },
         "boss_key_chest": {
-          "n": "Cofre de la gran llave"
+          "n": "Cofre de la gran llave",
+          "h": "Tras la puerta que abre el Arrullo de Zelda. La pared falsa de la izquierda oculta un ojo."
         },
         "topmost_chest": {
-          "n": "Cofre - cinco bombas"
+          "n": "Cofre - cinco bombas",
+          "h": "En las salas de espejos. Ilumina el interruptor solar sobre el primer hueco de la pared."
         }
       },
       "water_temple": {
         "central_pillar_chest": {
-          "n": "Cofre - rupia roja"
+          "n": "Cofre - rupia roja",
+          "h": "Bajo el agua, en la base del pilar central."
         },
         "torches_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "Tras la puerta este con dos antorchas, con el agua baja. Enciéndelas y vence a los enemigos."
         },
         "dragon_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En el oeste del sótano. Golpea la gema en la boca de la estatua del dragón."
         },
         "boss_key_chest": {
           "n": "Cofre de la gran llave"
         },
         "compass_chest_like_like_room": {
-          "n": "Cofre grande - brújula"
+          "n": "Cofre grande - brújula",
+          "h": "Al fondo de la sala oeste del Like like, tras un interruptor."
         },
         "central_target_chest_bow": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la sala norte de las cascadas. Dispara al blanco del centro."
         },
         "old_compass_room_key_chest": {
-          "n": "Cofre - llave pequeña"
+          "n": "Cofre - llave pequeña",
+          "h": "En la sala este junto a la fuente, al nivel de la entrada."
         },
         "map_chest": {
-          "n": "Cofre grande - mapa del calabozo"
+          "n": "Cofre grande - mapa del calabozo",
+          "h": "En la sala azul del este, junto a la lápida de la Trifuerza. Tras ver a Ruto, dale a los blancos."
         },
         "longshot_chest": {
-          "n": "Cofre grande - supergancho"
+          "n": "Cofre grande - supergancho",
+          "h": "En el noroeste, pasando a Link oscuro, tras la puerta de brillo turquesa."
         }
       },
       "zora_fountain": {
         "scarecrow_chest": {
-          "n": "Cofre - rupia púrpura"
+          "n": "Cofre - rupia púrpura",
+          "h": "Sobre el agua, junto a los pilares. Llama al espantapájaros y engánchate a él."
         }
       },
       "zora_river": {

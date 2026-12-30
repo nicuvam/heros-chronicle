@@ -1503,41 +1503,51 @@
     "chest": {
       "bottom_of_the_well": {
         "map_chest": {
-          "n": "Large Chest - Dungeon Map"
+          "n": "Large Chest - Dungeon Map",
+          "h": "On basement 2, by the murky green pools. Bomb the rocks in the passage's corner."
         },
         "lenses_of_truth_chest": {
-          "n": "Large Chest - Lens of Truth"
+          "n": "Large Chest - Lens of Truth",
+          "h": "At the north end of Dead Hand's room, once it's defeated."
         },
         "chest_down_below_front_center": {
-          "n": "Chest - Blue Rupee"
+          "n": "Chest - Blue Rupee",
+          "h": "In the main room, down in the central pit."
         },
         "underwater_chest_front": {
-          "n": "Chest - Blue Rupee"
+          "n": "Chest - Blue Rupee",
+          "h": "Underwater on the east side, by the ladder and the barred gate."
         },
         "chest_behind_a_false_wall_bottom_right": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "Walk through the fake wall at the bottom right, by a skull candlestick. No Lens needed."
         },
         "chest_behind_a_false_wall_front_left": {
-          "n": "Chest - Red Rupee"
+          "n": "Chest - Red Rupee",
+          "h": "Walk through the fake wall at the front left, by a skull candlestick. No Lens needed."
         },
         "fire_keese_chest": {
           "n": "Chest - Deku Shield",
           "h": "Holds something else if you already have one."
         },
         "central_skulltula_chest": {
-          "n": "Chest - Blue Rupee"
+          "n": "Chest - Blue Rupee",
+          "h": "In the middle room, by the skull candlestick. Defeat the giant Skulltula first."
         },
         "chest_behind_a_false_wall_back_left": {
-          "n": "Chest - Red Rupee"
+          "n": "Chest - Red Rupee",
+          "h": "Walk through the fake wall at the back left, by a carved face. No Lens needed."
         },
         "compass_chest": {
           "n": "Large Chest - Compass"
         },
         "chest_before_dead_hand": {
-          "n": "Chest - Business Scrub Seed"
+          "n": "Chest - Business Scrub Seed",
+          "h": "At the north end, by the carved face, just before Dead Hand's room."
         },
         "invisible_chest": {
           "n": "Invisible Chest - Purple Rupee",
+          "h": "In the north room, on the grate over the glowing pit. Only the Lens shows it.",
           "r": "Lens of Truth"
         }
       },
@@ -1551,7 +1561,8 @@
       },
       "death_mountain_trail": {
         "mountain_trail_chest": {
-          "n": "Chest - Business Scrub Seed"
+          "n": "Chest - Business Scrub Seed",
+          "h": "Behind the cracked wall high above the start of the trail, on the Kakariko side."
         }
       },
       "desert_colossus": {
@@ -1559,24 +1570,30 @@
           "n": "Chest - Purple Rupee"
         },
         "silver_gauntlets_chest": {
-          "n": "Large Chest - Silver Gauntlets"
+          "n": "Large Chest - Silver Gauntlets",
+          "h": "On the statue's right hand, outside. Pass the Iron Knuckle in the temple's child half."
         },
         "mirror_shield_chest": {
-          "n": "Large Chest - Mirror Shield"
+          "n": "Large Chest - Mirror Shield",
+          "h": "On the statue's left hand, outside. Pass the Iron Knuckle in the temple's adult half."
         }
       },
       "dodongo_cavern": {
         "hall_alcove_chest": {
-          "n": "Chest - Blue Rupee"
+          "n": "Chest - Blue Rupee",
+          "h": "On the west ledge of the main hall. Break the second cracked wall with a Bomb Flower."
         },
         "map_chest": {
-          "n": "Large Chest - Dungeon Map"
+          "n": "Large Chest - Dungeon Map",
+          "h": "On the west ledge of the lava room. Use a Bomb Flower on the wall the Beamos guards."
         },
         "lower_lizalfos_chest": {
-          "n": "Chest - Red Rupee"
+          "n": "Chest - Red Rupee",
+          "h": "On the side platform of the first arena by the lava. Defeat the two Lizalfos."
         },
         "compass_chest": {
-          "n": "Large Chest - Compass"
+          "n": "Large Chest - Compass",
+          "h": "In the west Armos room with a ladder. A Bomb Flower on the live Armos breaks the wall."
         },
         "bomb_flower_platform_chest": {
           "n": "Chest - Deku Shield",
@@ -1587,101 +1604,132 @@
           "h": "Holds something else if you already have one."
         },
         "upper_lizalfos_chest": {
-          "n": "Chest - Business Scrub Seed"
+          "n": "Chest - Business Scrub Seed",
+          "h": "Defeat both Lizalfos on the upper floor: the chest appears on its pedestal."
         },
         "bomb_bag_chest": {
-          "n": "Large Chest - Bomb Bag"
+          "n": "Large Chest - Bomb Bag",
+          "h": "On the upper floor, past the two fire platforms. Shoot the eyes, then jump across."
         },
         "staircase_niche_chest": {
-          "n": "Chest - Business Scrub Seed"
+          "n": "Chest - Business Scrub Seed",
+          "h": "At the top of the ladder by the giant stairs. Carry a bomb up and break the cracked wall."
         }
       },
       "fire_temple": {
         "boss_key_chest": {
-          "n": "Boss Key Chest"
+          "n": "Boss Key Chest",
+          "h": "In the last Goron's cell, on the ground floor north of the entrance."
         },
         "flare_dancer_chest": {
-          "n": "Chest - Red Rupee"
+          "n": "Chest - Red Rupee",
+          "h": "On the ground floor, to the north. Defeat the Flare Dancer."
         },
         "chest_near_the_boss": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the Goron cell of the lava room with the boss door, west of the entrance."
         },
         "big_lava_room_chest_behind_the_cracked_wall": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the southeast Goron cell of the big lava room, behind a cracked wall."
         },
         "big_lava_room_chest_open_lower_door": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the northeast Goron cell of the big lava room, behind the open lower door."
         },
         "boulder_maze_shortcut_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the Goron cell on the east side of the boulder maze."
         },
         "highest_goron_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the highest Goron's cell, on the west side."
         },
         "flame_wall_room_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the Goron cell of the room with the walls of flame."
         },
         "boulder_maze_side_room_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the Goron cell of the boulder maze's north side room, behind a cracked wall."
         },
         "compass_chest_red_room": {
-          "n": "Large Chest - Compass"
+          "n": "Large Chest - Compass",
+          "h": "In the red room behind the carved locked door, on the boulder maze's level."
         },
         "boulder_maze_lower_chest": {
-          "n": "Large Chest - Dungeon Map"
+          "n": "Large Chest - Dungeon Map",
+          "h": "In the alcove at the south end of the boulder maze, on its lower level."
         },
         "boulder_maze_upper_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the Goron cell on the upper level of the boulder maze."
         },
         "purple_rupee_chest_on_the_three_chest_ledge": {
-          "n": "Chest - Purple Rupee"
+          "n": "Chest - Purple Rupee",
+          "h": "In the top room, step on the switch and hook onto the pillar that rises. The west chest."
         },
         "red_rupee_chest_on_the_three_chest_ledge_away_from_the_pillar": {
-          "n": "Chest - Red Rupee"
+          "n": "Chest - Red Rupee",
+          "h": "In the top room, step on the switch and hook onto the pillar that rises. The east chest."
         },
         "red_rupee_chest_on_the_three_chest_ledge_by_the_pillar": {
-          "n": "Chest - Red Rupee"
+          "n": "Chest - Red Rupee",
+          "h": "In the top room, step on the switch and hook onto the pillar that rises. The south chest."
         },
         "megaton_hammer_chest": {
-          "n": "Large Chest - Megaton Hammer"
+          "n": "Large Chest - Megaton Hammer",
+          "h": "On the top floor, at the west end, by the statues."
         }
       },
       "forest_temple": {
         "basement_chest": {
-          "n": "Chest - 10 Arrows"
+          "n": "Chest - 10 Arrows",
+          "h": "In the round stained-glass room on basement 2, after the four Poes. Solve the frozen eye."
         },
         "well_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "On basement 1, at the end of the well's corridor, by the ladder."
         },
         "raised_island_courtyard_chest": {
-          "n": "Large Chest - Dungeon Map"
+          "n": "Large Chest - Dungeon Map",
+          "h": "On the raised island in the courtyard pond, by the well's exit. The target is on the left."
         },
         "falling_ceiling_room_chest": {
-          "n": "Chest"
+          "n": "Chest",
+          "h": "In the room with the falling ceiling, in the ground floor's east wing."
         },
         "first_stalfos_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the room at the end of the stairs, north of the central hall. Defeat the two Stalfos."
         },
         "floormaster_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "Off the west wing's balcony, first door on the right. Defeat the Floormaster."
         },
         "fairy_bow_chest": {
-          "n": "Large Chest - Fairy Bow"
+          "n": "Large Chest - Fairy Bow",
+          "h": "Upstairs in the north, between Jo's and Beth's rooms. Defeat the waves of Stalfos."
         },
         "red_poe_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "Upstairs in the northwest, in Jo's room. Shoot the three paintings, then defeat her."
         },
         "blue_poe_chest": {
-          "n": "Large Chest - Compass"
+          "n": "Large Chest - Compass",
+          "h": "Upstairs in the northeast, in Beth's room. Shoot the three paintings, then defeat her."
         },
         "eye_switch_chest": {
-          "n": "Chest - Purple Rupee"
+          "n": "Chest - Purple Rupee",
+          "h": "In the west room with the push block. Shoot the eye behind the grille, go down the ladder."
         },
         "first_room_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the first room, on the ledge at the top of the vines left of the entrance."
         },
         "boss_key_chest": {
-          "n": "Boss Key Chest"
+          "n": "Boss Key Chest",
+          "h": "In the twisted corridor, upper floor northwest, once it's set straight. Shoot the eye."
         }
       },
       "gerudo_fortress": {
@@ -1707,7 +1755,8 @@
           "n": "Chest - Business Scrub Seed"
         },
         "gerudo_valley_chest": {
-          "n": "Chest - Red Rupee"
+          "n": "Chest - Red Rupee",
+          "h": "Past the bridge, on the south side. Break the rocks around it."
         }
       },
       "goron_city": {
@@ -1720,16 +1769,20 @@
           "h": "Cut the signs in any other order. Once one chest is out, leave Goron City and come back for the other."
         },
         "maze_left_chest": {
-          "n": "Chest - Red Rupee"
+          "n": "Chest - Red Rupee",
+          "h": "At the south end of the rock maze upstairs. Smash the rocks with the Megaton Hammer."
         },
         "maze_center_side_chest": {
-          "n": "Chest - Blue Rupee"
+          "n": "Chest - Blue Rupee",
+          "h": "In the rock maze upstairs. Blow up the wall by the Gossip Stone: the south one of the two."
         },
         "maze_center_chest": {
-          "n": "Chest - Blue Rupee"
+          "n": "Chest - Blue Rupee",
+          "h": "In the rock maze upstairs. Blow up the wall by the Gossip Stone: the north one of the two."
         },
         "maze_right_chest": {
-          "n": "Chest - Purple Rupee"
+          "n": "Chest - Purple Rupee",
+          "h": "At the north end of the rock maze upstairs. Lift the silver rocks around it."
         }
       },
       "graveyard": {
@@ -1744,7 +1797,8 @@
       },
       "hounted_wasteland": {
         "haunted_wasteland_chest": {
-          "n": "Chest - Business Scrub Seed"
+          "n": "Chest - Business Scrub Seed",
+          "h": "Light both candlesticks and the chest drops down."
         }
       },
       "hyrule_field": {
@@ -1755,7 +1809,8 @@
           "n": "Chest - Red Rupee"
         },
         "south_poe_chest": {
-          "n": "Chest - Red Rupee"
+          "n": "Chest - Red Rupee",
+          "h": "By the trees in the far south of the field, where a Poe appears."
         },
         "southwest_poe_chest": {
           "n": "Chest - Red Rupee"
@@ -1763,17 +1818,20 @@
       },
       "ice_cavern": {
         "compass_chest": {
-          "n": "Large Chest - Compass"
+          "n": "Large Chest - Compass",
+          "h": "In the small room east of the spinning blades. Melt the red ice with Blue Fire."
         },
         "block_ledge_chest": {
-          "n": "Chest - Red Rupee"
+          "n": "Chest - Red Rupee",
+          "h": "On the ledge in the sliding-block room. Cross the bridge of Time Blocks."
         },
         "iron_boots_chest": {
           "n": "Chest - Iron Boots",
           "h": "Open the chest for the Iron Boots. Sheik teaches the Serenade of Water afterward."
         },
         "map_chest": {
-          "n": "Large Chest - Dungeon Map"
+          "n": "Large Chest - Dungeon Map",
+          "h": "On the upper path, past the first Blue Fire. Melt the red ice around it."
         }
       },
       "inside_ganon_castle": {
@@ -1784,36 +1842,46 @@
       },
       "inside_jabu_jabu_belly": {
         "map_chest": {
-          "n": "Large Chest - Dungeon Map"
+          "n": "Large Chest - Dungeon Map",
+          "h": "On the east ledge of the big pool on basement 1. Step on the switch to raise the water."
         },
         "pot_island_chest": {
-          "n": "Chest - Red Rupee"
+          "n": "Chest - Red Rupee",
+          "h": "On the island of pots by the electric platform, west on basement 1. Stun it to cross."
         },
         "compass_chest": {
-          "n": "Large Chest - Compass"
+          "n": "Large Chest - Compass",
+          "h": "In the room at the north end of the ground floor. Pop all 9 Shaboms."
         },
         "boomerang_chest": {
-          "n": "Large Chest - Boomerang"
+          "n": "Large Chest - Boomerang",
+          "h": "The corridor's left branch. Put Ruto on the switch outside and defeat the 4 Stingers."
         }
       },
       "inside_the_deku_tree": {
         "basement_chest": {
-          "n": "Chest - Three Deku Sticks"
+          "n": "Chest - Three Deku Sticks",
+          "h": "On basement 1, on the ledge by a torch, right of the grate. Burn the webs first."
         },
         "map_chest": {
-          "n": "Large Chest - Dungeon Map"
+          "n": "Large Chest - Dungeon Map",
+          "h": "On the 1st floor ledge above the big web. Climb the vines, then go right."
         },
         "fairy_slingshot_chest": {
-          "n": "Large Chest - Fairy Slingshot"
+          "n": "Large Chest - Fairy Slingshot",
+          "h": "On the 1st floor, past the Deku Scrub's room. Jump onto the platform at the back."
         },
         "slingshot_room_side_chest": {
-          "n": "Chest - Three Deku Nuts"
+          "n": "Chest - Three Deku Nuts",
+          "h": "On the 1st floor, in the slingshot's room. Climb the vines on the right wall."
         },
         "compass_chest": {
-          "n": "Large Chest - Compass"
+          "n": "Large Chest - Compass",
+          "h": "On the 2nd floor, hit the switch by the door to raise the platforms, then jump across."
         },
         "compass_room_side_chest": {
-          "n": "Chest - Three Deku Nuts"
+          "n": "Chest - Three Deku Nuts",
+          "h": "On the 2nd floor, in the compass's room. Climb the vines on the right wall."
         }
       },
       "kakariko_village": {
@@ -1846,7 +1914,8 @@
       },
       "lost_wood": {
         "bridge_chest": {
-          "n": "Chest - Purple Rupee"
+          "n": "Chest - Purple Rupee",
+          "h": "Go left twice. As an adult, ride the bean plant to the ledge above the Business Scrub."
         }
       },
       "lake_hylia": {
@@ -1856,7 +1925,8 @@
       },
       "lon_lon_ranch": {
         "tower_chest": {
-          "n": "Chest - Business Scrub Seed"
+          "n": "Chest - Business Scrub Seed",
+          "h": "At the top of the ruined tower in the southwest."
         }
       },
       "sacred_forest_meadow": {
@@ -1869,79 +1939,101 @@
       },
       "shadow_temple": {
         "spiked_walls_room_left_chest": {
-          "n": "Chest - Large Magic Jar"
+          "n": "Chest - Large Magic Jar",
+          "h": "In the room of spiked walls, on the left."
         },
         "invisible_floormaster_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the south room of the maze of invisible walls. Defeat the Floormaster."
         },
         "boss_key_chest": {
-          "n": "Boss Key Chest"
+          "n": "Boss Key Chest",
+          "h": "Behind the chained door by the maze of invisible walls. Burn the spiked wall."
         },
         "wind_hint_chest": {
           "n": "Invisible Chest - Business Scrub Seed",
+          "h": "The chest is invisible. Look for it through the Lens.",
           "r": "Lens of Truth"
         },
         "chest_guarded_by_enemies_after_the_wind": {
-          "n": "Chest - Green Rupee"
+          "n": "Chest - Green Rupee",
+          "h": "In the room past the fan corridor. Defeat the two Gibdos: the west chest."
         },
         "hidden_chest_after_the_wind": {
           "n": "Invisible Chest - Small Key",
+          "h": "In the room past the fan corridor, east side. Break the cracked rock: it's invisible.",
           "r": "Lens of Truth"
         },
         "falling_spikes_room_lower_chest": {
-          "n": "Chest - Red Rupee"
+          "n": "Chest - Red Rupee",
+          "h": "In the room of falling spikes, on the lower level."
         },
         "invisible_blades_room_visible_chest": {
-          "n": "Chest - Red Rupee"
+          "n": "Chest - Red Rupee",
+          "h": "After the Like Like, on the north side."
         },
         "invisible_blades_room_invisible_chest": {
           "n": "Invisible Chest - Red Rupee",
+          "h": "After the Like Like, on the south side. Only the Lens shows it.",
           "r": "Lens of Truth"
         },
         "falling_spikes_room_upper_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the room of falling spikes. Push the invisible block under them and climb to the switch."
         },
         "first_silver_rupees_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the southeast of the scythe room. Collect the five Silver Rupees."
         },
         "compass_chest": {
-          "n": "Large Chest - Compass"
+          "n": "Large Chest - Compass",
+          "h": "In the Beamos room, through the fake wall on the right. Defeat the two Gibdos."
         },
         "hover_boots_chest": {
-          "n": "Large Chest - Hover Boots"
+          "n": "Large Chest - Hover Boots",
+          "h": "On the west side of Dead Hand's room, once it's defeated. A bomb on its shadow lures it out."
         },
         "map_chest": {
-          "n": "Large Chest - Dungeon Map"
+          "n": "Large Chest - Dungeon Map",
+          "h": "In the room behind the fake wall. Defeat the ReDead and the Keese."
         }
       },
       "spirit_temple": {
         "starting_right_chest_as_an_adult": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "Through the right door. Collect the Silver Rupees among the rolling boulders, then go on."
         },
         "first_torches_chest_as_a_child": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the Silver Rupee room. Collect them to lower the bridge, then light the torches."
         },
         "bridge_chest_as_a_child": {
           "n": "Chest - Deku Shield",
           "h": "Holds something else if you already have one."
         },
         "compass_chest": {
-          "n": "Large Chest - Compass"
+          "n": "Large Chest - Compass",
+          "h": "In the sand room, through the left door. Play Zelda's Lullaby on the Triforce mark."
         },
         "map_chest": {
-          "n": "Large Chest - Dungeon Map"
+          "n": "Large Chest - Dungeon Map",
+          "h": "At the foot of the goddess statue. Light the torches in front of it."
         },
         "north_climb_chest_as_a_child": {
-          "n": "Chest - Five Bombchus"
+          "n": "Chest - Five Bombchus",
+          "h": "In the west Lizalfos room. Defeat it, then hit the crystal switch high up."
         },
         "first_mirror_left_chest": {
-          "n": "Chest - Five Bombs"
+          "n": "Chest - Five Bombs",
+          "h": "In the mirror room. Turn the mirror toward the leftmost sun switch."
         },
         "hand_chest_statue_room": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the statue's west palm. Play Zelda's Lullaby on the mark in the other one."
         },
         "chest_near_the_four_armos": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the 3rd floor's east room with four Armos. Reflect the light onto the sun switch."
         },
         "corridor_invisible_chest_left": {
           "n": "Invisible Chest - Red Rupee",
@@ -1952,47 +2044,59 @@
           "r": "Lens of Truth"
         },
         "sun_block_room_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the 3rd floor's west Beamos room. Collect the Silver Rupees, push the sun block to the light."
         },
         "boss_key_chest": {
-          "n": "Boss Key Chest"
+          "n": "Boss Key Chest",
+          "h": "Behind the door Zelda's Lullaby opens. The fake wall on the left hides an eye to shoot."
         },
         "topmost_chest": {
-          "n": "Chest - Five Bombs"
+          "n": "Chest - Five Bombs",
+          "h": "In the mirror rooms. Light the sun switch above the first hole in the wall."
         }
       },
       "water_temple": {
         "central_pillar_chest": {
-          "n": "Chest - Red Rupee"
+          "n": "Chest - Red Rupee",
+          "h": "Underwater, at the base of the central pillar."
         },
         "torches_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "Behind the east door with two torches, water lowered. Light them, defeat the enemies."
         },
         "dragon_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the west of the basement. Hit the gem in the dragon statue's mouth."
         },
         "boss_key_chest": {
           "n": "Boss Key Chest"
         },
         "compass_chest_like_like_room": {
-          "n": "Large Chest - Compass"
+          "n": "Large Chest - Compass",
+          "h": "At the back of the Like Like's room in the west, past a switch."
         },
         "central_target_chest_bow": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the north room with the waterfalls. Shoot the target in the middle."
         },
         "old_compass_room_key_chest": {
-          "n": "Chest - Small Key"
+          "n": "Chest - Small Key",
+          "h": "In the east room by the fountain, on the entrance's level."
         },
         "map_chest": {
-          "n": "Large Chest - Dungeon Map"
+          "n": "Large Chest - Dungeon Map",
+          "h": "In the blue-lit room to the east, by the Triforce tablet. After Ruto, hit the targets."
         },
         "longshot_chest": {
-          "n": "Large Chest - Longshot"
+          "n": "Large Chest - Longshot",
+          "h": "In the northwest, past Dark Link, behind the door with a turquoise glow."
         }
       },
       "zora_fountain": {
         "scarecrow_chest": {
-          "n": "Chest - Purple Rupee"
+          "n": "Chest - Purple Rupee",
+          "h": "Above the water, by the pillars. Call the scarecrow beside the chest and hook onto it."
         }
       },
       "zora_river": {
