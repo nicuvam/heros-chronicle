@@ -4,6 +4,7 @@ import { action } from "longshot/input";
 import { state as playerState } from "longshot/player";
 import { save } from "longshot/storage";
 import { Box, Canvas, createCanvas, mount, styles, World, type CanvasHandle, type Mounted } from "longshot/ui";
+import { areaNameShows } from "./area-name.ts";
 import { areaLine } from "./areas.ts";
 import { cached } from "./cached.ts";
 import { blockLine } from "./describe.ts";
@@ -243,11 +244,12 @@ export function updatePins({ frame: n }: Frame) {
       m.mounted.unmount();
       markers.delete(key);
     }
+  const naming = areaNameShows(st.mode);
   const why = !play ? `not in play (mode ${st.mode}, paused ${gamePaused()}, a save's map ahead ${loadedSaveMapAhead})`
     : !isOn("pins_hud") ? "Pins in a list off" : !listWanted ? "hidden by its key" : !rows.length ? "no pins"
-      : busy ? "its pins being read" : toSay ? "a notice first" : "";
+      : busy ? "its pins being read" : toSay ? "a notice first" : naming ? "the area's name first" : "";
   noteListWhy(why);
-  if (!play || !isOn("pins_hud") || !listWanted || !rows.length)
+  if (!play || !isOn("pins_hud") || !listWanted || !rows.length || naming)
     return hidePinList();
   if (!busy && !toSay)
     showPinList(rows, guides, warns);
