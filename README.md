@@ -19,7 +19,7 @@ givers), the done badges, Navi by your pins, the info panel pictures and the pin
 - Point at an icon to see what it holds, what you need to get it, and a tip.
 - Pin up to five icons: a list shows the way, and Navi calls out when you're close.
 - Skulltula and heart totals from the start.
-- English and Russian.
+- English, Russian, Latin American Spanish and Simplified Chinese.
 
 | | |
 |:-:|:-:|
@@ -41,7 +41,7 @@ code, so it isn't tied to one game version.
 
 ## Versions
 
-- **2.1.3** is the current release, for Longshot 4.3.0 or newer, or nightly-1742 or newer: get it from the mods list
+- **2.2.0** is the current release, for Longshot 4.3.0 or newer, or nightly-1742 or newer: get it from the mods list
   in the launcher, or download the `.lsmod` file from the
   [releases page](https://github.com/nicuvam/heros-chronicle/releases) and use **Add mods**, then **Add a file**. Its map data comes from your game through Longshot and its Progress catalogue,
   with the game's own pictures everywhere.
