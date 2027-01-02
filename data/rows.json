@@ -41,19 +41,19 @@
    "age": 1
   },
   "skulltula.dodongo_cavern.back_room": {
-   "age": 1
+   "age": 3
   },
   "skulltula.dodongo_cavern.side_room_near_the_lower_lizalfos": {
-   "age": 1
+   "age": 3
   },
   "skulltula.dodongo_cavern.scarecrow": {
    "age": 2
   },
   "skulltula.dodongo_cavern.two_dodongo_room_upper_floor": {
-   "age": 1
+   "age": 3
   },
   "skulltula.dodongo_cavern.vines_above_the_staircase": {
-   "age": 1
+   "age": 3
   },
   "skulltula.fire_temple.boss_key_loop": {
    "age": 2
@@ -228,7 +228,7 @@
    "night": 1
   },
   "skulltula.lon_lon_ranch.tree_next_to_the_super_cuccos_building_lon_lon": {
-   "age": 1
+   "age": 3
   },
   "skulltula.lon_lon_ranch.southwest_ruins_lon_lon": {
    "age": 3,
@@ -286,7 +286,7 @@
    "age": 2
   },
   "skulltula.spirit_temple.corridor_after_the_sun_block_room": {
-   "age": 3
+   "age": 1
   },
   "skulltula.water_temple.behind_the_grate": {
    "age": 2
@@ -777,10 +777,10 @@
    "age": 2
   },
   "chest.death_mountain_crater.upper_grotto_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.death_mountain_trail.mountain_trail_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.desert_colossus.grotto_chest": {
    "age": 2
@@ -792,31 +792,31 @@
    "age": 2
   },
   "chest.dodongo_cavern.hall_alcove_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.dodongo_cavern.map_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.dodongo_cavern.lower_lizalfos_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.dodongo_cavern.compass_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.dodongo_cavern.bomb_flower_platform_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.dodongo_cavern.end_of_bridge_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.dodongo_cavern.upper_lizalfos_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.dodongo_cavern.bomb_bag_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.dodongo_cavern.staircase_niche_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.fire_temple.boss_key_chest": {
    "age": 2
@@ -909,7 +909,7 @@
    "age": 2
   },
   "chest.gerudo_valley.song_of_storms_grotto_visible_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.gerudo_valley.song_of_storms_grotto_invisible_chest_adult": {
    "age": 3
@@ -930,25 +930,25 @@
    "age": 2
   },
   "chest.goron_city.maze_center_side_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.goron_city.maze_center_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.goron_city.maze_right_chest": {
    "age": 2
   },
   "chest.graveyard.shield_grave_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.graveyard.hookshot_chest": {
    "age": 2
   },
   "chest.hounted_wasteland.haunted_wasteland_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.hyrule_field.redead_grotto_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.hyrule_field.north_poe_chest": {
    "age": 2
@@ -1002,13 +1002,13 @@
    "age": 1
   },
   "chest.kakariko_village.open_grotto_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.kakariko_village.kakariko_windmill_top_chest": {
    "age": 2
   },
   "chest.kokiri_forest.song_of_storms_grotto_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.lost_wood.bridge_chest": {
    "age": 2,
@@ -1016,22 +1016,22 @@
    "area": "LostWood"
   },
   "chest.kokiri_forest.midos_chest_bottom_left": {
-   "age": 1
+   "age": 3
   },
   "chest.kokiri_forest.midos_chest_bottom_right": {
-   "age": 1
+   "age": 3
   },
   "chest.kokiri_forest.midos_chest_top_right": {
-   "age": 1
+   "age": 3
   },
   "chest.kokiri_forest.midos_chest_top_left": {
-   "age": 1
+   "age": 3
   },
   "chest.kokiri_forest.kokiri_sword_chest": {
    "age": 1
   },
   "chest.lake_hylia.grotto_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.hyrule_field.southwest_poe_chest": {
    "age": 2
@@ -1040,7 +1040,7 @@
    "age": 2
   },
   "chest.sacred_forest_meadow.wolfos_grotto_chest": {
-   "age": 1
+   "age": 3
   },
   "chest.sacred_forest_meadow.song_of_time_grotto_chest": {
    "age": 2
@@ -1088,46 +1088,46 @@
    "age": 2
   },
   "chest.spirit_temple.starting_right_chest_as_an_adult": {
-   "age": 3
+   "age": 2
   },
   "chest.spirit_temple.first_torches_chest_as_a_child": {
-   "age": 3
+   "age": 1
   },
   "chest.spirit_temple.bridge_chest_as_a_child": {
-   "age": 3
+   "age": 1
   },
   "chest.spirit_temple.compass_chest": {
-   "age": 3
+   "age": 2
   },
   "chest.spirit_temple.map_chest": {
    "age": 3
   },
   "chest.spirit_temple.north_climb_chest_as_a_child": {
-   "age": 3
+   "age": 1
   },
   "chest.spirit_temple.first_mirror_left_chest": {
-   "age": 3
+   "age": 2
   },
   "chest.spirit_temple.hand_chest_statue_room": {
-   "age": 3
+   "age": 2
   },
   "chest.spirit_temple.chest_near_the_four_armos": {
-   "age": 3
+   "age": 2
   },
   "chest.spirit_temple.corridor_invisible_chest_left": {
-   "age": 3
+   "age": 2
   },
   "chest.spirit_temple.corridor_invisible_chest_right": {
-   "age": 3
+   "age": 2
   },
   "chest.spirit_temple.sun_block_room_chest": {
    "age": 3
   },
   "chest.spirit_temple.boss_key_chest": {
-   "age": 3
+   "age": 2
   },
   "chest.spirit_temple.topmost_chest": {
-   "age": 3
+   "age": 2
   },
   "chest.water_temple.central_pillar_chest": {
    "age": 2
@@ -1160,7 +1160,7 @@
    "age": 2
   },
   "chest.zora_river.open_grotto_chest": {
-   "age": 1
+   "age": 3
   },
   "grotto.death_mountain_crater.upper_grotto": {
    "inside": {
@@ -1650,13 +1650,13 @@
    "song": 10
   },
   "heart.dodongo_cavern.king_dodongo": {
-   "age": 1
+   "age": 3
   },
   "gossip.dodongo_cavern.gossip_stone": {
-   "age": 1
+   "age": 3
   },
   "scrub.dodongo_cavern.business_scrub": {
-   "age": 1,
+   "age": 3,
    "sells": [
     {
      "item": "Shop_DekuNutBundle_01",
@@ -2162,34 +2162,34 @@
    "age": 2
   },
   "silver.spirit_temple.silver_rupee": {
-   "age": 3
+   "age": 1
   },
   "silver.spirit_temple.silver_rupee_2": {
-   "age": 3
+   "age": 1
   },
   "silver.spirit_temple.silver_rupee_3": {
-   "age": 3
+   "age": 1
   },
   "silver.spirit_temple.silver_rupee_4": {
-   "age": 3
+   "age": 1
   },
   "silver.spirit_temple.silver_rupee_5": {
-   "age": 3
+   "age": 1
   },
   "silver.spirit_temple.silver_rupee_6": {
-   "age": 3
+   "age": 2
   },
   "silver.spirit_temple.silver_rupee_7": {
-   "age": 3
+   "age": 2
   },
   "silver.spirit_temple.silver_rupee_8": {
-   "age": 3
+   "age": 2
   },
   "silver.spirit_temple.silver_rupee_9": {
-   "age": 3
+   "age": 2
   },
   "silver.spirit_temple.silver_rupee_10": {
-   "age": 3
+   "age": 2
   },
   "silver.spirit_temple.group_1": {
    "age": 3
