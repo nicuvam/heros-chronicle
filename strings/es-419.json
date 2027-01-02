@@ -211,7 +211,8 @@
       "InsideGanonCastle_IsAllBarrierClear": "superar las seis pruebas",
       "HavePlayedEvent": {
         "Dm_Deku_BossOut": "completar el Gran Árbol Deku",
-        "Dm_WaterTemple_BossOut": "completar el Templo del Agua"
+        "Dm_WaterTemple_BossOut": "completar el Templo del Agua",
+        "Dm_LakeHrl_0020": "completar el Templo del Agua"
       }
     },
     "only": {
@@ -315,7 +316,7 @@
         "vines_above_the_staircase": {
           "n": "Skulltula dorada - sala de la escalera",
           "h": "En la pared de la sala de la escalera de flores bomba.",
-          "r": "Resortera de las Hadas"
+          "r": "Bombas"
         }
       },
       "fire_temple": {
@@ -686,7 +687,7 @@
         "hall": {
           "n": "Skulltula dorada - saliente del espantapájaros",
           "h": "En el saliente junto al espantapájaros, en la sala del coloso.",
-          "r": "Son del espantapájaros, gancho"
+          "r": "Supergancho"
         },
         "corridor_after_the_sun_block_room": {
           "n": "Skulltula dorada - pasillo",
@@ -1747,6 +1748,9 @@
         "maze_path_final_chest": {
           "n": "Cofre - flecha de hielo",
           "h": "Dentro del centro de entrenamiento gerudo. Se muestra en la entrada porque este calabozo todavía no tiene dibujo en el mapa."
+        },
+        "trapped_chest_behind_the_big_block": {
+          "h": "Al fondo de la sala de los Like like. Es una trampa: cuenta al romper el cofre."
         }
       },
       "gerudo_valley": {
@@ -1844,6 +1848,18 @@
         "shadow_trial_golden_gauntlets_chest": {
           "n": "Cofre - guantes de oro",
           "h": "Dentro del Castillo de Ganondorf. Se muestra en la entrada porque este calabozo todavía no tiene dibujo en el mapa."
+        },
+        "water_trial_left_trapped_chest": {
+          "h": "En la primera sala de la prueba, a la izquierda. Es una trampa: cuenta al romper el cofre."
+        },
+        "light_trial_trapped_chest_1": {
+          "h": "En el círculo de cofres, el primero a la derecha. Es una trampa: cuenta al romper el cofre."
+        },
+        "light_trial_trapped_chest_2": {
+          "h": "En el círculo de cofres, el segundo a la izquierda. Es una trampa: cuenta al romper el cofre."
+        },
+        "light_trial_trapped_chest_3": {
+          "h": "En el círculo de cofres, el tercero a la derecha. Es una trampa: cuenta al romper el cofre."
         }
       },
       "inside_jabu_jabu_belly": {
@@ -2060,6 +2076,9 @@
         "topmost_chest": {
           "n": "Cofre - cinco bombas",
           "h": "En las salas de espejos. Ilumina el interruptor solar sobre el primer hueco de la pared."
+        },
+        "first_mirror_trapped_chest": {
+          "h": "Gira el espejo al interruptor solar de la derecha. Es una trampa: cuenta al romper el cofre."
         }
       },
       "water_temple": {

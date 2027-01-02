@@ -205,7 +205,8 @@
       "InsideGanonCastle_IsAllBarrierClear": "all six trials cleared",
       "HavePlayedEvent": {
         "Dm_Deku_BossOut": "the Great Deku Tree completed",
-        "Dm_WaterTemple_BossOut": "the Water Temple completed"
+        "Dm_WaterTemple_BossOut": "the Water Temple completed",
+        "Dm_LakeHrl_0020": "the Water Temple completed"
       }
     },
     "only": {
@@ -309,7 +310,7 @@
         "vines_above_the_staircase": {
           "n": "Gold Skulltula - Stairs Room",
           "h": "On the wall of the Bomb Flower staircase room.",
-          "r": "Fairy Slingshot"
+          "r": "Bombs"
         }
       },
       "fire_temple": {
@@ -680,7 +681,7 @@
         "hall": {
           "n": "Gold Skulltula - Scarecrow Ledge",
           "h": "On the ledge by the Scarecrow in the Colossus room.",
-          "r": "Scarecrow's Song, Hookshot"
+          "r": "Longshot"
         },
         "corridor_after_the_sun_block_room": {
           "n": "Gold Skulltula - Hallway",
@@ -1741,6 +1742,9 @@
         "maze_path_final_chest": {
           "n": "Chest - Ice Arrow",
           "h": "Inside the Gerudo Training Ground. Shown at the entrance because this dungeon does not yet have map artwork."
+        },
+        "trapped_chest_behind_the_big_block": {
+          "h": "At the very back of the Like Likes' room. It's a trap: break the chest for it to count."
         }
       },
       "gerudo_valley": {
@@ -1838,6 +1842,18 @@
         "shadow_trial_golden_gauntlets_chest": {
           "n": "Chest - Golden Gauntlets",
           "h": "Inside Ganon's Castle. Shown at the entrance because this dungeon does not yet have map artwork."
+        },
+        "water_trial_left_trapped_chest": {
+          "h": "In the trial's first room, on the left. It's a trap: break the chest for it to count."
+        },
+        "light_trial_trapped_chest_1": {
+          "h": "In the ring of chests, first on the right. It's a trap: break the chest for it to count."
+        },
+        "light_trial_trapped_chest_2": {
+          "h": "In the ring of chests, second on the left. It's a trap: break the chest for it to count."
+        },
+        "light_trial_trapped_chest_3": {
+          "h": "In the ring of chests, third on the right. It's a trap: break the chest for it to count."
         }
       },
       "inside_jabu_jabu_belly": {
@@ -2054,6 +2070,9 @@
         "topmost_chest": {
           "n": "Chest - Five Bombs",
           "h": "In the mirror rooms. Light the sun switch above the first hole in the wall."
+        },
+        "first_mirror_trapped_chest": {
+          "h": "Turn the mirror toward the rightmost sun switch. It's a trap: break the chest for it to count."
         }
       },
       "water_temple": {

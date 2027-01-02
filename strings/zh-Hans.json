@@ -205,7 +205,8 @@
       "InsideGanonCastle_IsAllBarrierClear": "通过全部六项试炼",
       "HavePlayedEvent": {
         "Dm_Deku_BossOut": "通关德库树长老体内",
-        "Dm_WaterTemple_BossOut": "通关水之神殿"
+        "Dm_WaterTemple_BossOut": "通关水之神殿",
+        "Dm_LakeHrl_0020": "通关水之神殿"
       }
     },
     "only": {
@@ -309,7 +310,7 @@
         "vines_above_the_staircase": {
           "n": "黄金骷髅蜘蛛 · 楼梯房间",
           "h": "炸弹花楼梯所在房间的墙上。",
-          "r": "妖精弹弓"
+          "r": "炸弹"
         }
       },
       "fire_temple": {
@@ -680,7 +681,7 @@
         "hall": {
           "n": "黄金骷髅蜘蛛 · 稻草人平台",
           "h": "巨像大厅里稻草人旁的平台上。",
-          "r": "稻草人之歌、钩索"
+          "r": "长钩索"
         },
         "corridor_after_the_sun_block_room": {
           "n": "黄金骷髅蜘蛛 · 走廊",
@@ -1741,6 +1742,9 @@
         "maze_path_final_chest": {
           "n": "宝箱 · 冰箭",
           "h": "在格鲁德训练场内。此迷宫暂无地图，因此标在入口。"
+        },
+        "trapped_chest_behind_the_big_block": {
+          "h": "莱克莱克房间的最深处。这是陷阱，打碎宝箱后才算完成。"
         }
       },
       "gerudo_valley": {
@@ -1838,6 +1842,18 @@
         "shadow_trial_golden_gauntlets_chest": {
           "n": "宝箱 · 金手套",
           "h": "在加侬多夫城堡内。此迷宫暂无地图，因此标在入口。"
+        },
+        "water_trial_left_trapped_chest": {
+          "h": "试炼第一个房间的左侧。这是陷阱，打碎宝箱后才算完成。"
+        },
+        "light_trial_trapped_chest_1": {
+          "h": "一圈宝箱中，右侧第一个。这是陷阱，打碎宝箱后才算完成。"
+        },
+        "light_trial_trapped_chest_2": {
+          "h": "一圈宝箱中，左侧第二个。这是陷阱，打碎宝箱后才算完成。"
+        },
+        "light_trial_trapped_chest_3": {
+          "h": "一圈宝箱中，右侧第三个。这是陷阱，打碎宝箱后才算完成。"
         }
       },
       "inside_jabu_jabu_belly": {
@@ -2054,6 +2070,9 @@
         "topmost_chest": {
           "n": "宝箱 · 炸弹 ×5",
           "h": "镜子房间。照亮墙上第一个洞口上方的太阳开关。"
+        },
+        "first_mirror_trapped_chest": {
+          "h": "把镜子转向最右边的太阳开关。这是陷阱，打碎宝箱后才算完成。"
         }
       },
       "water_temple": {
